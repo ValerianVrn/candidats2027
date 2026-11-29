@@ -24,7 +24,7 @@ const potentialCount = activeCandidates.filter((c) => c.status === 'potentiel').
   <div class="intro">
     <h1>Candidats à l'élection présidentielle 2027</h1>
     <!-- prettier-ignore -->
-    <p>{declaredCount} candidats déclarés et {potentialCount} candidatures évoquées · premier tour le {formatDay(election.firstRound.slice(0, 10))}, second tour le {formatDay(election.secondRound.slice(0, 10))} · <a href="/candidats">voir la liste complète</a></p>
+    <p>{declaredCount} candidats déclarés et {potentialCount} candidatures évoquées · premier tour le {formatDay(election.firstRound.slice(0, 10))}, second tour le {formatDay(election.secondRound.slice(0, 10))} · <a href="/candidats">voir la liste complète</a> · <a href="/guide-electeur">comment voter ?</a></p>
   </div>
   <QuizLens />
   <DebateStrip />

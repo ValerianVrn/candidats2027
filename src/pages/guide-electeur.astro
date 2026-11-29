@@ -1,0 +1,127 @@
+---
+/**
+ * « Guide de l'électeur »: how to register, check, vote by proxy, vote, and how candidates get on the ballot.
+ * Text from src/data/guide.json (official sources), dates from election.json. Numbered citations for the page.
+ */
+import Base from '../layouts/Base.astro';
+import Cite from '../components/Cite.astro';
+import { election, guide } from '../lib/data';
+import { CitationRegistry } from '../lib/citations';
+import { formatDay } from '../lib/dates';
+import { breadcrumbLd } from '../lib/seo';
+
+const reg = new CitationRegistry();
+const id = 'guide';
+const firstDay = formatDay(election.firstRound.slice(0, 10));
+const secondDay = formatDay(election.secondRound.slice(0, 10));
+const overseas = election.milestones.find((m) => m.label.toLowerCase().includes('ultramarins'));
+const jsonLd = breadcrumbLd(Astro.site!, [
+  { name: 'Accueil', path: '/' },
+  { name: 'Guide de l’électeur', path: '/guide-electeur' },
+]);
+---
+
+<Base
+  title="Guide de l'électeur : voter à la présidentielle 2027"
+  description={`Présidentielle 2027 (${firstDay} et ${secondDay}) : s'inscrire sur les listes électorales, vérifier son bureau de vote, voter par procuration, pièces d'identité, vote depuis l'étranger et parrainages. Avec sources officielles.`}
+  support
+  jsonLd={jsonLd}
+>
+  <article class="page prose">
+    <nav class="crumbs" aria-label="Fil d'Ariane">
+      <a href="/">Accueil</a> › Guide de l’électeur
+    </nav>
+    <h1>Guide de l’électeur : voter à la présidentielle 2027</h1>
+
+    <nav class="toc" aria-label="Sommaire">
+      <ol>
+        <li>
+          <a href="#dates">Les dates du scrutin</a>
+        </li>
+        {guide.map((s) => (
+          <li>
+            <a href={`#${s.id}`}>{s.title}</a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+
+    <section id="dates">
+      <h2>Les dates du scrutin</h2>
+      <p>
+        Le premier tour a lieu le {firstDay} et le second tour le {secondDay}.
+        <Cite numbers={reg.cite(election.sources)} idPrefix={id} />
+      </p>
+      {overseas && (
+        <p>
+          {overseas.label} : le {formatDay(overseas.date)}.
+          <Cite numbers={reg.cite(overseas.sources)} idPrefix={id} />
+        </p>
+      )}
+      <!-- prettier-ignore -->
+      <p class="more">Toutes les dates de la campagne : <a href="/calendrier">calendrier</a>.</p>
+    </section>
+
+    {guide.map((s) => (
+      <section id={s.id}>
+        <h2>{s.title}</h2>
+        {s.paragraphs.map((p) => (
+          <p>
+            {p.text}
+            <Cite numbers={reg.cite(p.sources)} idPrefix={id} />
+          </p>
+        ))}
+        {s.id === 'candidats' && (
+          <p class="more">
+            Qui sont les candidats aujourd’hui : <a href="/candidats">la liste</a>, et comment le site les
+            présente : <a href="/methode">la méthode</a>.
+          </p>
+        )}
+      </section>
+    ))}
+
+    <section class="sources">
+      <h2>Sources</h2>
+      <ol>
+        {reg.list.map((s, i) => (
+          <li id={`${id}-src-${i + 1}`}>
+            <a href={s.url} target="_blank" rel="noopener">
+              {s.outlet}
+              {s.title ? ` : ${s.title}` : ''}
+            </a>{' '}
+            <span>({formatDay(s.date)})</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .crumbs {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .prose h2 {
+    margin: 28px 0 8px;
+    font-size: 20px;
+  }
+  .prose p {
+    line-height: 1.6;
+  }
+  .toc ol {
+    margin: 12px 0 8px;
+    padding-left: 22px;
+    line-height: 1.8;
+  }
+  .more {
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .sources ol {
+    font-size: 13px;
+    color: var(--muted);
+    padding-left: 22px;
+  }
+</style>

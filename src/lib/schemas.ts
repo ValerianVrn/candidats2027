@@ -156,6 +156,16 @@ export const electionSchema = z.object({
 });
 export type Election = z.infer<typeof electionSchema>;
 
+/** « Guide de l'électeur »: practical sections, each paragraph with official sources. */
+export const guideSchema = z.array(
+  z.object({
+    id: z.string().regex(/^[a-z0-9-]+$/),
+    title: z.string().min(1),
+    paragraphs: z.array(z.object({ text: z.string().min(1), sources })).min(1),
+  }),
+);
+export type GuideSection = z.infer<typeof guideSchema>[number];
+
 /** Voluntary contributions received and the costs they pay for (filled by the owner, ADR 0006). */
 export const fundingSchema = z.object({
   received: z

@@ -16,7 +16,8 @@ French-language static site about the 2027 French presidential election. Code, c
 - `src/pages/`: routes (incl. `/programmes/[theme]` and `/calendrier`, built from the same data; the chronology
   comes from `src/lib/chronology.ts`). A withdrawn candidate needs `withdrawal: { date, sources }`. `src/components/`: Astro components. `src/lib/`: pure, unit-tested TS.
 - `src/data/`: all content as JSON (schemas in `src/lib/schemas.ts`); debates and broadcasts are shared in
-  `src/data/events.json`.
+  `src/data/events.json`; the voter's guide (`/guide-electeur`) in `src/data/guide.json` (official sources, checked
+  weekly by the routine). `/faq` answers are computed from the data (`src/lib/faq.ts`).
 - `docs/adr/`: decisions. `docs/research-brief.md`: rules for writing candidate data.
 - `docs/daily-update-prompt.md`: the daily routine (cloud agent) prompt; `npm run diff-guard` decides whether its
   PR may merge without the owner.
