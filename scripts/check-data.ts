@@ -17,6 +17,7 @@ import {
   electionSchema,
   eventSchema,
   fundingSchema,
+  guideSchema,
   partySchema,
   siteSchema,
   type Candidate,
@@ -25,6 +26,7 @@ import {
 import {
   checkCandidate,
   checkEvent,
+  checkGuide,
   checkParty,
   checkQuiz,
   type Allowlist,
@@ -102,6 +104,11 @@ if (election) {
 }
 parse(siteSchema, readJson(join(dataDir, 'site.json')), 'site.json');
 parse(fundingSchema, readJson(join(dataDir, 'funding.json')), 'funding.json');
+const guide = parse(guideSchema, readJson(join(dataDir, 'guide.json')), 'guide.json');
+if (guide) {
+  issues.push(...checkGuide(guide, allowlist));
+  collectUrls(guide);
+}
 const eventList = parse(z.array(eventSchema), readJson(join(dataDir, 'events.json')), 'events.json');
 if (eventList) {
   const slugSet = new Set(candidates.map((c) => c.slug));

@@ -9,6 +9,7 @@ import { parisDay } from '../lib/freshness';
 import { formatDay, formatDeclarationDate } from '../lib/dates';
 import { FAMILLE_LABEL, statusLabel } from '../lib/labels';
 import { itemListLd } from '../lib/seo';
+import { candidateSearchText } from '../lib/search';
 import type { Candidate } from '../lib/schemas';
 
 const byName = (a: Candidate, b: Candidate) =>
@@ -18,9 +19,11 @@ const declared = activeCandidates
   .toSorted(byName);
 const potential = activeCandidates.filter((c) => c.status === 'potentiel').toSorted(byName);
 const groups = [
-  { id: 'declares', title: `Candidats déclarés (${declared.length})`, list: declared },
-  { id: 'potentiels', title: `Candidatures évoquées (${potential.length})`, list: potential },
+  { id: 'declares', title: 'Candidats déclarés', list: declared },
+  { id: 'potentiels', title: 'Candidatures évoquées', list: potential },
 ];
+/** Text the search matches: name, party or political family. */
+const searchText = (c: Candidate) => candidateSearchText(c, partyOf(c), FAMILLE_LABEL[familleOf(c)]);
 const retired = candidates.filter((c) => c.status === 'retire').toSorted(byName);
 /** Latest source of the withdrawal (status sources are about the current status). */
 const withdrawal = (c: Candidate) => c.statusSources.toSorted((a, b) => b.date.localeCompare(a.date))[0]!;
@@ -51,14 +54,30 @@ const jsonLd = itemListLd(
     <!-- prettier-ignore -->
     <p class="muted">Seuls figureront sur le bulletin les candidats retenus par le Conseil constitutionnel, après vérification des 500 parrainages. Ordre alphabétique ; voir la <a href="/methode">méthode</a>.</p>
 
+    <div class="search">
+      <label for="recherche">Rechercher un candidat ou un parti</label>
+      <input
+        id="recherche"
+        type="search"
+        autocomplete="off"
+        placeholder="Ex. : Mélenchon, Les Républicains"
+        data-search-input
+      />
+      <p class="empty" data-search-empty hidden>
+        Aucun candidat ne correspond.
+      </p>
+    </div>
+
     {groups.map((g) => (
-      <section aria-labelledby={g.id}>
-        <h2 id={g.id}>{g.title}</h2>
+      <section aria-labelledby={g.id} data-search-section>
+        <h2 id={g.id}>
+          {g.title} (<span data-search-count>{g.list.length}</span>)
+        </h2>
         <ul class="list">
           {g.list.map((c) => {
             const party = partyOf(c);
             return (
-              <li>
+              <li data-search-text={searchText(c)}>
                 <a href={`/candidat/${c.slug}`}>{fullName(c)}</a>
                 <span class="meta">
                   {party ? party.name : FAMILLE_LABEL[familleOf(c)]} · {statusLabel(c)}
@@ -73,13 +92,15 @@ const jsonLd = itemListLd(
     ))}
 
     {retired.length > 0 && (
-      <section aria-labelledby="retires">
-        <h2 id="retires">Retraits et renoncements ({retired.length})</h2>
+      <section aria-labelledby="retires" data-search-section>
+        <h2 id="retires">
+          Retraits et renoncements (<span data-search-count>{retired.length}</span>)
+        </h2>
         <ul class="list">
           {retired.map((c) => {
             const src = withdrawal(c);
             return (
-              <li>
+              <li data-search-text={searchText(c)}>
                 <a href={`/candidat/${c.slug}`}>{fullName(c)}</a>
                 <span class="meta">
                   {statusLabel(c)} ·{' '}
@@ -96,7 +117,60 @@ const jsonLd = itemListLd(
   </article>
 </Base>
 
+<script>
+  import { matchesQuery } from '../lib/search';
+
+  const input = document.querySelector<HTMLInputElement>('[data-search-input]');
+  const empty = document.querySelector<HTMLElement>('[data-search-empty]');
+  const sections = [...document.querySelectorAll<HTMLElement>('[data-search-section]')];
+  input?.addEventListener('input', () => {
+    let total = 0;
+    for (const section of sections) {
+      const items = [...section.querySelectorAll<HTMLElement>('[data-search-text]')];
+      let shown = 0;
+      for (const li of items) {
+        const match = matchesQuery(li.dataset.searchText ?? '', input.value);
+        li.hidden = !match;
+        if (match) shown++;
+      }
+      section.querySelector('[data-search-count]')!.textContent = String(shown);
+      section.hidden = shown === 0;
+      total += shown;
+    }
+    if (empty) empty.hidden = total > 0;
+  });
+</script>
+
 <style>
+  [hidden] {
+    display: none !important;
+  }
+  .search {
+    margin: 20px 0 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .search label {
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .search input {
+    font: inherit;
+    max-width: 420px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .search input:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  .empty {
+    color: var(--muted);
+  }
   .lead {
     font-size: 16px;
   }

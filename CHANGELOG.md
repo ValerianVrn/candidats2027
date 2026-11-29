@@ -7,6 +7,35 @@ Daily content updates are not listed here; they appear on the site's public "Jou
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-11-29
+
+### Changed
+
+- Header menu: « Comment voter » (voter's guide) and « FAQ » join the top menu; on phones the menu scrolls
+  sideways.
+- Sharing is a single share icon next to the candidate's name, on the profile page and in the home drawer: the
+  system share sheet on phones (with the story image when files can be shared), « Lien copié » elsewhere. No
+  download buttons any more; the share block is removed.
+- Search on the home page: a field next to the filters dims the candidates that don't match (name, party,
+  family), combined with the active filter.
+
+### Fixed
+
+- Share cards are generated for withdrawn candidates too (their page pointed to a missing image).
+
+### Added
+
+- « Partager » block on candidate pages and the home page: native share sheet (or « Copier le lien ») and
+  downloadable images, including a new 1080×1920 story card per candidate (`/og/story/<slug>.png`). No third-party
+  buttons or tracking.
+- Search on `/candidats`: by name, party or political family, ignoring accents and case, with live counts.
+
+- « Guide de l'électeur » (`/guide-electeur`): dates, registration (deadline 12 March 2027), checking one's
+  polling station, proxy voting, ID on voting day, voting from abroad, how candidates get on the ballot; every
+  paragraph cites Service-Public.fr or the Conseil constitutionnel (`src/data/guide.json`, checked by `check-data`).
+- FAQ (`/faq`): answers computed from the data (dates, counts, declared candidates, withdrawals) and the guide;
+  JSON-LD `FAQPage`. Links in the footer, the home intro and the calendar.
+
 ## [1.8.0] - 2026-11-26
 
 ### Added

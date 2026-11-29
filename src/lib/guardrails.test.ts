@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkCandidate, checkEvent, checkQuiz, matchDomain } from './guardrails';
+import { checkCandidate, checkEvent, checkGuide, checkQuiz, matchDomain } from './guardrails';
 import { isFeatured } from './criteria';
 import type { Candidate, Party } from './schemas';
 
@@ -270,5 +270,24 @@ describe('checkEvent', () => {
         new Set(['a-b']),
       ).length,
     ).toBe(1);
+  });
+});
+
+describe('checkGuide', () => {
+  it('accepts official sources and rejects others and duplicate ids', () => {
+    const ok = {
+      id: 'a',
+      title: 'A',
+      paragraphs: [{ text: 't', sources: [src('https://www.service-public.gouv.fr/x')] }],
+    };
+    expect(checkGuide([ok], allowlist)).toEqual([]);
+    const bad = {
+      id: 'a',
+      title: 'B',
+      paragraphs: [{ text: 't', sources: [src('https://blog.example.com/x')] }],
+    };
+    const paths = checkGuide([ok, bad], allowlist).map((i) => i.message);
+    expect(paths).toContain('duplicate section id');
+    expect(paths.some((m) => m.includes('not on the allowlist'))).toBe(true);
   });
 });
