@@ -1,6 +1,7 @@
 ---
 import Avatar from './Avatar.astro';
-import { familleOf, fullName } from '../lib/data';
+import { familleOf, fullName, partyOf } from '../lib/data';
+import { candidateSearchText } from '../lib/search';
 import { layoutCloud, ROW_HEIGHT } from '../lib/cloud';
 import { FAMILLE_LABEL, hasActiveProcedure, statusLabel } from '../lib/labels';
 import type { Candidate, Famille } from '../lib/schemas';
@@ -39,6 +40,14 @@ const famillesPresent = [...new Set(candidates.map(familleOf))] as Famille[];
 ---
 
 <div class="toolbar">
+  <input
+    class="search"
+    type="search"
+    autocomplete="off"
+    aria-label="Rechercher un candidat ou un parti"
+    placeholder="Rechercher un candidat ou un parti"
+    data-cloud-search
+  />
   <div class="filters" role="group" aria-label="Filtrer les candidats">
     <button type="button" class="chip" data-filter="all" aria-pressed="true">
       Tous · {counts.all}
@@ -84,6 +93,7 @@ const famillesPresent = [...new Set(candidates.map(familleOf))] as Famille[];
           style={`--c6:${w.col};--r6:${w.row.toFixed(3)};--c4:${m.col};--r4:${m.row.toFixed(3)};--phase:${w.phase}s;--ring:var(--f-${famille})`}
           data-status={c.status}
           data-risque={hasActiveProcedure(c) ? 'true' : 'false'}
+          data-search-text={candidateSearchText(c, partyOf(c), FAMILLE_LABEL[famille])}
         >
           <a
             class="card"
@@ -133,7 +143,11 @@ const famillesPresent = [...new Set(candidates.map(familleOf))] as Famille[];
 </section>
 
 <script>
+  import { matchesQuery } from '../lib/search';
+
   const chips = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+  const search = document.querySelector<HTMLInputElement>('[data-cloud-search]');
+  let activeFilter = 'all';
   const cells = document.querySelectorAll<HTMLElement>('[data-status]');
   function matches(cell: HTMLElement, filter: string): boolean {
     const s = cell.dataset.status;
@@ -150,17 +164,23 @@ const famillesPresent = [...new Set(candidates.map(familleOf))] as Famille[];
         return true;
     }
   }
+  /** A card stays lit when it matches both the active chip and the search text (cloud and other row). */
+  function apply() {
+    const query = search?.value ?? '';
+    cells.forEach((cell) => {
+      const on = matches(cell, activeFilter) && matchesQuery(cell.dataset.searchText ?? '', query);
+      cell.toggleAttribute('data-dim', !on);
+      cell.querySelector('a')!.tabIndex = on ? 0 : -1;
+    });
+  }
   chips.forEach((chip) =>
     chip.addEventListener('click', () => {
-      const filter = chip.dataset.filter!;
+      activeFilter = chip.dataset.filter!;
       chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
-      cells.forEach((cell) => {
-        const on = matches(cell, filter);
-        cell.toggleAttribute('data-dim', !on);
-        cell.querySelector('a')!.tabIndex = on ? 0 : -1;
-      });
+      apply();
     }),
   );
+  search?.addEventListener('input', apply);
 </script>
 
 <style>
@@ -176,6 +196,27 @@ const famillesPresent = [...new Set(candidates.map(familleOf))] as Famille[];
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+  }
+  .search {
+    font: inherit;
+    font-size: 14px;
+    flex: 1 1 260px;
+    max-width: 360px;
+    padding: 9px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .search:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  @media (max-width: 720px) {
+    .search {
+      max-width: none;
+      flex-basis: 100%;
+    }
   }
   .cloud {
     position: relative;

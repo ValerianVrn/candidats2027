@@ -13,7 +13,7 @@ import { canonicalPath, serializeLd, type JsonLd } from '../lib/seo';
 interface Props {
   title?: string;
   description?: string;
-  section?: 'candidats' | 'programmes' | 'quiz' | 'journal' | 'calendrier' | null;
+  section?: 'candidats' | 'programmes' | 'quiz' | 'journal' | 'calendrier' | 'guide' | 'faq' | null;
   /** Load the ad script (and consent message). Only the home page and the journal set it. */
   ads?: boolean;
   /** schema.org structured data for this page. */

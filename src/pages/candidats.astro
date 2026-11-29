@@ -9,6 +9,7 @@ import { parisDay } from '../lib/freshness';
 import { formatDay, formatDeclarationDate } from '../lib/dates';
 import { FAMILLE_LABEL, statusLabel } from '../lib/labels';
 import { itemListLd } from '../lib/seo';
+import { candidateSearchText } from '../lib/search';
 import type { Candidate } from '../lib/schemas';
 
 const byName = (a: Candidate, b: Candidate) =>
@@ -22,10 +23,7 @@ const groups = [
   { id: 'potentiels', title: 'Candidatures évoquées', list: potential },
 ];
 /** Text the search matches: name, party or political family. */
-const searchText = (c: Candidate) => {
-  const party = partyOf(c);
-  return `${fullName(c)} ${party ? `${party.name} ${party.short ?? ''}` : ''} ${FAMILLE_LABEL[familleOf(c)]}`;
-};
+const searchText = (c: Candidate) => candidateSearchText(c, partyOf(c), FAMILLE_LABEL[familleOf(c)]);
 const retired = candidates.filter((c) => c.status === 'retire').toSorted(byName);
 /** Latest source of the withdrawal (status sources are about the current status). */
 const withdrawal = (c: Candidate) => c.statusSources.toSorted((a, b) => b.date.localeCompare(a.date))[0]!;

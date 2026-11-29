@@ -3,7 +3,7 @@ import { election, site } from '../lib/data';
 import { countdown, formatDateTime, formatDay, relativeAgo } from '../lib/dates';
 
 interface Props {
-  section: 'candidats' | 'programmes' | 'quiz' | 'journal' | 'calendrier' | null;
+  section: 'candidats' | 'programmes' | 'quiz' | 'journal' | 'calendrier' | 'guide' | 'faq' | null;
 }
 const { section } = Astro.props;
 
@@ -15,6 +15,8 @@ const links = [
   { id: 'candidats', href: '/', label: 'Candidats' },
   { id: 'programmes', href: '/programmes', label: 'Programmes' },
   { id: 'calendrier', href: '/calendrier', label: 'Calendrier' },
+  { id: 'guide', href: '/guide-electeur', label: 'Comment voter' },
+  { id: 'faq', href: '/faq', label: 'FAQ' },
   { id: 'quiz', href: '/quiz', label: 'Quiz' },
 ] as const;
 ---
@@ -69,6 +71,13 @@ const links = [
 
 <script>
   import { countdown, relativeAgo } from '../lib/dates';
+
+  // Phone width: the menu scrolls sideways; bring the current page's item into view.
+  const nav = document.querySelector<HTMLElement>('.nav');
+  const current = nav?.querySelector<HTMLElement>('[aria-current="page"]');
+  if (nav && current && nav.scrollWidth > nav.clientWidth) {
+    nav.scrollLeft = current.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
+  }
 
   function tick() {
     const now = new Date();
@@ -135,7 +144,8 @@ const links = [
     background: var(--surface);
   }
   .nav a {
-    padding: 9px 18px;
+    white-space: nowrap;
+    padding: 9px 16px;
     border-radius: 999px;
     color: var(--ink);
     text-decoration: none;
@@ -196,13 +206,23 @@ const links = [
     .top {
       justify-content: center;
     }
+    /* Six items don't fit at phone width: the row scrolls sideways, with a fade showing there is more. */
     .nav {
       order: 3;
       width: 100%;
-      justify-content: center;
+      justify-content: flex-start;
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+      scrollbar-width: none;
+      -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+      mask-image: linear-gradient(to right, #000 85%, transparent);
+    }
+    .nav::-webkit-scrollbar {
+      display: none;
     }
     .nav a {
       padding: 9px 12px;
+      scroll-snap-align: start;
     }
   }
 </style>

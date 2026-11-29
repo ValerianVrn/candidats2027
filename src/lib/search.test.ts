@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { matchesQuery, normalizeSearch } from './search';
+import { candidateSearchText, matchesQuery, normalizeSearch } from './search';
 
 describe('matchesQuery', () => {
   it('ignores accents, case and punctuation', () => {
@@ -13,5 +13,18 @@ describe('matchesQuery', () => {
     expect(matchesQuery('Marine Le Pen Rassemblement national', 'pen insoumise')).toBe(false);
     expect(matchesQuery('Marine Le Pen', '')).toBe(true);
     expect(matchesQuery('Marine Le Pen', 'zz')).toBe(false);
+  });
+});
+
+describe('candidateSearchText', () => {
+  it('joins name, party, short name and family', () => {
+    const text = candidateSearchText(
+      { firstName: 'Bruno', lastName: 'Retailleau' },
+      { name: 'Les Républicains', short: 'LR' },
+      'Droite',
+    );
+    expect(text).toBe('Bruno Retailleau Les Républicains LR Droite');
+    expect(matchesQuery(text, 'lr')).toBe(true);
+    expect(candidateSearchText({ firstName: 'A', lastName: 'B' }, null, 'Divers')).toBe('A B Divers');
   });
 });

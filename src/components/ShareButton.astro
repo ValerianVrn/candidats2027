@@ -1,0 +1,111 @@
+---
+/**
+ * Share icon: system share sheet on phones (with the story image attached when the browser can share files),
+ * copy the link elsewhere. Never downloads anything. Same button for every candidate.
+ */
+interface Props {
+  /** Page path to share, e.g. /candidat/marine-le-pen */
+  path: string;
+  title: string;
+  /** Image attached when files can be shared, e.g. /og/story/<slug>.png */
+  image?: string;
+}
+const { path, title, image } = Astro.props;
+const url = new URL(path, Astro.site).href;
+---
+
+<span class="share">
+  <button
+    type="button"
+    class="icon"
+    aria-label="Partager"
+    title="Partager"
+    data-share-url={url}
+    data-share-title={title}
+    data-share-image={image}
+  >
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="18" cy="5" r="3"></circle>
+      <circle cx="6" cy="12" r="3"></circle>
+      <circle cx="18" cy="19" r="3"></circle>
+      <line x1="8.6" y1="13.5" x2="15.4" y2="17.5"></line>
+      <line x1="15.4" y1="6.5" x2="8.6" y2="10.5"></line>
+    </svg>
+  </button>
+  <span class="done" role="status" aria-live="polite" data-share-status></span>
+</span>
+
+<script>
+  /** One listener for every share button, including those inside the home drawer. */
+  document.addEventListener('click', async (e) => {
+    const button = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-share-url]');
+    if (!button) return;
+    const url = button.dataset.shareUrl!;
+    const title = button.dataset.shareTitle!;
+    const status = button.parentElement?.querySelector<HTMLElement>('[data-share-status]');
+    if (navigator.share) {
+      const data: ShareData = { title, url };
+      const image = button.dataset.shareImage;
+      if (image && navigator.canShare) {
+        try {
+          const blob = await (await fetch(image)).blob();
+          const file = new File([blob], image.split('/').pop() ?? 'candidat.png', { type: 'image/png' });
+          if (navigator.canShare({ files: [file] })) data.files = [file];
+        } catch {
+          // Image unavailable: share the link alone.
+        }
+      }
+      try {
+        await navigator.share(data);
+      } catch {
+        // Cancelled by the reader.
+      }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      if (status) status.textContent = 'Lien copié';
+    } catch {
+      if (status) status.textContent = url;
+    }
+    if (status) setTimeout(() => (status.textContent = ''), 2500);
+  });
+</script>
+
+<style>
+  .share {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .icon:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .done {
+    font-size: 13px;
+    color: var(--muted);
+  }
+</style>

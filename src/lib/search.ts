@@ -14,3 +14,12 @@ export function matchesQuery(text: string, query: string): boolean {
   const hay = normalizeSearch(text);
   return words.every((w) => hay.includes(w));
 }
+
+/** What the search matches for a candidate: full name, party (name and short name) and political family. */
+export function candidateSearchText(
+  c: { firstName: string; lastName: string },
+  party: { name: string; short?: string } | null,
+  familleLabel: string,
+): string {
+  return [c.firstName, c.lastName, party?.name, party?.short, familleLabel].filter(Boolean).join(' ');
+}
