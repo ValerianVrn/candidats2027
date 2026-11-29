@@ -109,6 +109,8 @@ const jsonLd: JsonLd[] = [
     <p class="lead">
       Premier tour le {formatDay(firstDay)}, second tour le {formatDay(secondDay)}.
     </p>
+    <!-- prettier-ignore -->
+    <p class="howto">S'inscrire, voter par procuration, pièces à présenter : le <a href="/guide-electeur">guide de l'électeur</a>.</p>
 
     <div class="filters" role="group" aria-label="Filtrer" data-filters hidden>
       {FILTERS.map((f, i) => (
@@ -235,6 +237,10 @@ const jsonLd: JsonLd[] = [
   }
   .lead {
     font-size: 18px;
+  }
+  .howto {
+    font-size: 14px;
+    color: var(--muted);
   }
   .filters {
     display: flex;

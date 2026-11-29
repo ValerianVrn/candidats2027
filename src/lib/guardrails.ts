@@ -2,7 +2,7 @@
  * Content guardrails (pure functions, no I/O). Run by scripts/check-data.ts in CI.
  * The site publishes without human review, so these rules block a merge when broken.
  */
-import type { CampaignEvent, Candidate, Party, Source } from './schemas.ts';
+import type { CampaignEvent, Candidate, GuideSection, Party, Source } from './schemas.ts';
 import type { Quiz } from './quiz-schema.ts';
 
 export interface Allowlist {
@@ -161,6 +161,20 @@ export function checkQuiz(
 }
 
 /** Debates and broadcasts: two independent outlets, known candidates only. */
+/** « Guide de l'électeur »: every paragraph cites an allowlisted source (official sites are on the allowlist). */
+export function checkGuide(sections: readonly GuideSection[], allowlist: Allowlist): Issue[] {
+  const ctx: CheckContext = { allow: [...allowlist.media, ...allowlist.official], issues: [] };
+  const ids = new Set<string>();
+  for (const s of sections) {
+    if (ids.has(s.id)) ctx.issues.push({ file: 'guide.json', path: s.id, message: 'duplicate section id' });
+    ids.add(s.id);
+    s.paragraphs.forEach((p, i) =>
+      checkSources(ctx, 'guide.json', `${s.id}.paragraphs[${i}].sources`, p.sources),
+    );
+  }
+  return ctx.issues;
+}
+
 export function checkEvent(e: CampaignEvent, allowlist: Allowlist, slugs: ReadonlySet<string>): Issue[] {
   const ctx: CheckContext = { allow: [...allowlist.media, ...allowlist.official], issues: [] };
   const file = 'events.json';

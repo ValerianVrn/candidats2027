@@ -118,6 +118,8 @@ What to look for:
   (« je ne suis pas candidat », « je ne serai pas candidat »; two independent outlets, not a « pas pour
   l'instant ») gets `status: retire` and `withdrawal: { date of the statement, sources }`: the site then shows « A
   renoncé ». Label that PR `needs-human`: the owner checks it before it merges. Never delete a candidate file.
+- The voter's guide (`src/data/guide.json`): once a week (Mondays), open each official source it cites and
+  check the text still matches (deadlines, procedure). Fix it with the same sources, or a newer official page.
 - Quiz positions in `src/data/quiz.json` when a candidate states a new position, following
   `docs/quiz-research-brief.md` (strict matching, two outlets, nothing inferred).
 

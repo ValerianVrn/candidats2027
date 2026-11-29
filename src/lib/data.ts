@@ -5,6 +5,7 @@ import {
   electionSchema,
   eventSchema,
   fundingSchema,
+  guideSchema,
   partySchema,
   siteSchema,
   type CampaignEvent,
@@ -18,6 +19,7 @@ import changelogJson from '../data/changelog.json';
 import siteJson from '../data/site.json';
 import eventsJson from '../data/events.json';
 import fundingJson from '../data/funding.json';
+import guideJson from '../data/guide.json';
 import { isFeatured } from './criteria';
 
 function parse<T>(schema: z.ZodType<T>, value: unknown, where: string): T {
@@ -31,6 +33,7 @@ function parse<T>(schema: z.ZodType<T>, value: unknown, where: string): T {
 export const election = parse(electionSchema, electionJson, 'src/data/election.json');
 export const site = parse(siteSchema, siteJson, 'src/data/site.json');
 export const funding = parse(fundingSchema, fundingJson, 'src/data/funding.json');
+export const guide = parse(guideSchema, guideJson, 'src/data/guide.json');
 export const changelog = parse(changelogSchema, changelogJson, 'src/data/changelog.json').toSorted((a, b) =>
   b.date.localeCompare(a.date),
 );

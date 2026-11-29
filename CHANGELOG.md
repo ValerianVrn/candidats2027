@@ -7,6 +7,14 @@ Daily content updates are not listed here; they appear on the site's public "Jou
 
 ## [Unreleased]
 
+### Added
+
+- « Guide de l'électeur » (`/guide-electeur`): dates, registration (deadline 12 March 2027), checking one's
+  polling station, proxy voting, ID on voting day, voting from abroad, how candidates get on the ballot; every
+  paragraph cites Service-Public.fr or the Conseil constitutionnel (`src/data/guide.json`, checked by `check-data`).
+- FAQ (`/faq`): answers computed from the data (dates, counts, declared candidates, withdrawals) and the guide;
+  JSON-LD `FAQPage`. Links in the footer, the home intro and the calendar.
+
 ## [1.8.0] - 2026-11-26
 
 ### Added

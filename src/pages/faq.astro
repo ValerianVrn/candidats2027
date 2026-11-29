@@ -1,0 +1,75 @@
+---
+/**
+ * FAQ: answers computed from the data (src/lib/faq.ts), so counts and dates stay true every day.
+ * JSON-LD FAQPage (valid markup; Google only shows FAQ rich results for some sites).
+ */
+import Base from '../layouts/Base.astro';
+import { candidates, election, guide } from '../lib/data';
+import { buildFaq } from '../lib/faq';
+import { breadcrumbLd } from '../lib/seo';
+
+const faq = buildFaq(election, candidates, guide);
+const site = Astro.site!;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  },
+  breadcrumbLd(site, [
+    { name: 'Accueil', path: '/' },
+    { name: 'Questions fréquentes', path: '/faq' },
+  ]),
+];
+---
+
+<Base
+  title="Présidentielle 2027 : questions fréquentes"
+  description="Date de l'élection présidentielle 2027, nombre de candidats, candidats déclarés, parrainages, inscription sur les listes électorales : les réponses, mises à jour chaque jour."
+  support
+  jsonLd={jsonLd}
+>
+  <article class="page prose">
+    <nav class="crumbs" aria-label="Fil d'Ariane">
+      <a href="/">Accueil</a> › Questions fréquentes
+    </nav>
+    <h1>Présidentielle 2027 : questions fréquentes</h1>
+    {faq.map((f) => (
+      <section id={f.id}>
+        <h2>{f.question}</h2>
+        <p>{f.answer}</p>
+        <p class="links">
+          {f.links.map((l, i) => (
+            <>
+              {i > 0 && ' · '}
+              <a href={l.href}>{l.label}</a>
+            </>
+          ))}
+        </p>
+      </section>
+    ))}
+  </article>
+</Base>
+
+<style>
+  .crumbs {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .prose h2 {
+    margin: 28px 0 6px;
+    font-size: 19px;
+  }
+  .prose p {
+    line-height: 1.6;
+    margin: 4px 0;
+  }
+  .links {
+    font-size: 14px;
+  }
+</style>

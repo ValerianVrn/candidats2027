@@ -1,0 +1,192 @@
+[
+  {
+    "id": "inscription",
+    "title": "S'inscrire sur les listes électorales",
+    "paragraphs": [
+      {
+        "text": "Pour voter, il faut être inscrit sur une liste électorale. Peuvent être électeurs les personnes de nationalité française, âgées d'au moins 18 ans la veille du scrutin et jouissant de leurs droits civils et politiques.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+            "outlet": "Service-Public.fr",
+            "title": "Listes électorales : en cas de première inscription",
+            "date": "2026-03-03"
+          }
+        ]
+      },
+      {
+        "text": "Un Français qui atteint 18 ans est inscrit automatiquement s'il a fait son recensement citoyen à partir de 16 ans.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+            "outlet": "Service-Public.fr",
+            "title": "Listes électorales : en cas de première inscription",
+            "date": "2026-03-03"
+          }
+        ]
+      },
+      {
+        "text": "Pour voter à l'élection présidentielle de 2027, il faut s'inscrire au plus tard le 12 mars 2027. Ce délai est reporté au 8 avril 2027 pour les jeunes de 18 ans, après un déménagement récent, une acquisition de la nationalité française ou un droit de vote récemment recouvré.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
+            "outlet": "Service-Public.fr",
+            "title": "Jusqu'à quelle date peut-on s'inscrire sur les listes électorales pour pouvoir voter à l'élection présidentielle de 2027 ?",
+            "date": "2026-11-20"
+          }
+        ]
+      },
+      {
+        "text": "L'inscription peut se faire en ligne, avec la version numérisée d'un justificatif d'identité et d'un justificatif de domicile de moins de 3 mois, ou à la mairie avec ces mêmes justificatifs et le formulaire cerfa n°12669.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+            "outlet": "Service-Public.fr",
+            "title": "Listes électorales : en cas de première inscription",
+            "date": "2026-03-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verifier",
+    "title": "Vérifier son inscription et son bureau de vote",
+    "paragraphs": [
+      {
+        "text": "Un service en ligne permet de connaître la liste électorale sur laquelle on est inscrit, l'adresse de son bureau de vote, son numéro national d'électeur et les procurations en cours.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34687",
+            "outlet": "Service-Public.fr",
+            "title": "Liste électorale, bureau de vote... : comment vérifier son inscription ?",
+            "date": "2025-10-08"
+          }
+        ]
+      },
+      {
+        "text": "La carte électorale prouve l'inscription et indique l'adresse du bureau de vote. Elle est généralement envoyée par courrier.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1962",
+            "outlet": "Service-Public.fr",
+            "title": "Carte électorale",
+            "date": "2026-09-29"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "procuration",
+    "title": "Voter par procuration",
+    "paragraphs": [
+      {
+        "text": "Un électeur absent le jour du vote peut charger un autre électeur de voter à sa place dans son bureau de vote. Aucun justificatif d'absence n'est demandé. Faire la démarche au plus tôt permet de s'assurer de pouvoir voter par procuration le jour du vote.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
+            "outlet": "Service-Public.fr",
+            "title": "Vote par procuration",
+            "date": "2026-02-02"
+          }
+        ]
+      },
+      {
+        "text": "La demande peut notamment se faire en ligne sur le téléservice Maprocuration, avec FranceConnect, puis en se présentant à la police ou à la gendarmerie.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
+            "outlet": "Service-Public.fr",
+            "title": "Vote par procuration",
+            "date": "2026-02-02"
+          }
+        ]
+      },
+      {
+        "text": "La procuration peut valoir pour une élection (le premier tour, le second ou les deux) ou pour une durée déterminée. Le jour du vote, un électeur ne peut détenir qu'une seule procuration établie en France.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
+            "outlet": "Service-Public.fr",
+            "title": "Vote par procuration",
+            "date": "2026-02-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jour-du-vote",
+    "title": "Le jour du vote",
+    "paragraphs": [
+      {
+        "text": "En France, un électeur français doit prouver son identité, par exemple avec une carte nationale d'identité ou un passeport, valides ou périmés depuis moins de 5 ans, ou avec une carte Vitale avec photographie.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1361",
+            "outlet": "Service-Public.fr",
+            "title": "Élections : papiers d'identité à présenter pour voter",
+            "date": "2026-09-21"
+          }
+        ]
+      },
+      {
+        "text": "Dans les communes de moins de 1 000 habitants, la pièce d'identité n'est pas obligatoire, mais le président du bureau de vote peut demander de prouver son identité. La carte électorale n'est pas une pièce d'identité et n'est pas obligatoire pour voter.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1361",
+            "outlet": "Service-Public.fr",
+            "title": "Élections : papiers d'identité à présenter pour voter",
+            "date": "2026-09-21"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "etranger",
+    "title": "Voter depuis l'étranger",
+    "paragraphs": [
+      {
+        "text": "Un Français qui vit à l'étranger peut s'inscrire soit sur une liste électorale consulaire, soit sur la liste électorale d'une mairie.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+            "outlet": "Service-Public.fr",
+            "title": "Listes électorales : en cas de première inscription",
+            "date": "2026-03-03"
+          }
+        ]
+      },
+      {
+        "text": "Une procuration peut être faite en France ou depuis l'étranger. Un électeur inscrit sur une liste électorale consulaire peut aussi faire sa procuration en France.",
+        "sources": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
+            "outlet": "Service-Public.fr",
+            "title": "Vote par procuration",
+            "date": "2026-02-02"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "candidats",
+    "title": "Comment un candidat accède au scrutin",
+    "paragraphs": [
+      {
+        "text": "Peut être candidat tout électeur français qui n'entre dans aucun cas d'inéligibilité. Il doit réunir au moins 500 parrainages d'élus, venant d'au moins 30 départements ou collectivités d'outre-mer différents, dans la limite de 10 % (soit 50) par département ou collectivité. Ce sont les règles présentées par le Conseil constitutionnel pour l'élection de 2022.",
+        "sources": [
+          {
+            "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-candidats/etre-candidat/etre-candidat-e-a-lelection-presidentielle.html",
+            "outlet": "Conseil constitutionnel",
+            "title": "Qui peut être candidat à l'élection présidentielle ?",
+            "date": "2022-05-09"
+          }
+        ]
+      }
+    ]
+  }
+]

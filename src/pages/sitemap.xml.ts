@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { candidates, changelog, events, site as siteData } from '../lib/data';
 import { THEME_IDS } from '../lib/themes';
+import { guide } from '../lib/data';
 import { parisDay } from '../lib/freshness';
 import { sitemapXml } from '../lib/seo';
 
@@ -8,6 +9,11 @@ import { sitemapXml } from '../lib/seo';
 export const GET: APIRoute = ({ site }) => {
   const checked = parisDay(siteData.lastChecked);
   const lastChange = changelog[0]?.date ?? checked;
+  const guideDate =
+    guide
+      .flatMap((s) => s.paragraphs.flatMap((p) => p.sources.map((x) => x.date)))
+      .toSorted()
+      .at(-1) ?? null;
   const lastEvent =
     events
       .flatMap((e) => e.sources.map((s) => s.date))
@@ -19,6 +25,8 @@ export const GET: APIRoute = ({ site }) => {
     { path: '/programmes', lastmod: checked },
     ...THEME_IDS.map((t) => ({ path: `/programmes/${t}`, lastmod: checked })),
     { path: '/calendrier', lastmod: lastEvent },
+    { path: '/guide-electeur', lastmod: guideDate },
+    { path: '/faq', lastmod: checked },
     { path: '/quiz', lastmod: lastChange },
     { path: '/journal', lastmod: lastChange },
     { path: '/methode', lastmod: null },
