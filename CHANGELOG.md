@@ -7,6 +7,8 @@ Daily content updates are not listed here; they appear on the site's public "Jou
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-11-29
+
 ### Changed
 
 - Header menu: « Comment voter » (voter's guide) and « FAQ » join the top menu; on phones the menu scrolls

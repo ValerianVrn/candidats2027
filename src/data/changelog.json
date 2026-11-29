@@ -1,11 +1,19 @@
 [
   {
     "date": "2026-11-29",
-    "summary": "Réunion publique ajoutée pour Bruno Retailleau.",
+    "summary": "Réunion publique ajoutée pour Bruno Retailleau ; ajout d'un guide de l'électeur et d'une foire aux questions.",
     "changes": [
       {
         "candidate": "bruno-retailleau",
         "text": "Réunion publique ajoutée : Bressuire (Deux-Sèvres), le 27 novembre 2026."
+      },
+      {
+        "candidate": null,
+        "text": "Ajout d'un « Guide de l'électeur » : dates du scrutin, inscription sur les listes électorales (au plus tard le 12 mars 2027), vérification de son bureau de vote, vote par procuration, pièces d'identité, vote depuis l'étranger et accès des candidats au scrutin (500 parrainages), d'après Service-Public.fr et le Conseil constitutionnel."
+      },
+      {
+        "candidate": null,
+        "text": "Ajout d'une page « Questions fréquentes » dont les réponses (dates, nombre de candidats, candidats déclarés, renoncements) sont calculées à partir des données du site."
       }
     ],
     "sources": [
@@ -14,6 +22,48 @@
         "outlet": "France 3 Nouvelle-Aquitaine (franceinfo)",
         "title": "\"Attal et Philippe, je les battrai\", assure Bruno Retailleau, en campagne pour convaincre sur la primaire avant la présidentielle 2027",
         "date": "2026-11-28"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367",
+        "outlet": "Service-Public.fr",
+        "title": "Listes électorales : en cas de première inscription",
+        "date": "2026-03-03"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
+        "outlet": "Service-Public.fr",
+        "title": "Jusqu'à quelle date peut-on s'inscrire sur les listes électorales pour pouvoir voter à l'élection présidentielle de 2027 ?",
+        "date": "2026-11-20"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34687",
+        "outlet": "Service-Public.fr",
+        "title": "Liste électorale, bureau de vote... : comment vérifier son inscription ?",
+        "date": "2025-10-08"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1962",
+        "outlet": "Service-Public.fr",
+        "title": "Carte électorale",
+        "date": "2026-09-29"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
+        "outlet": "Service-Public.fr",
+        "title": "Vote par procuration",
+        "date": "2026-02-02"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1361",
+        "outlet": "Service-Public.fr",
+        "title": "Élections : papiers d'identité à présenter pour voter",
+        "date": "2026-09-21"
+      },
+      {
+        "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-candidats/etre-candidat/etre-candidat-e-a-lelection-presidentielle.html",
+        "outlet": "Conseil constitutionnel",
+        "title": "Qui peut être candidat à l'élection présidentielle ?",
+        "date": "2022-05-09"
       }
     ]
   },
