@@ -2,6 +2,7 @@
 import Avatar from './Avatar.astro';
 import { familleOf, fullName, partyOf } from '../lib/data';
 import { FAMILLE_LABEL, hasActiveProcedure, statusLabel } from '../lib/labels';
+import { candidateSearchText } from '../lib/search';
 import type { Candidate } from '../lib/schemas';
 
 interface Props {
@@ -27,6 +28,7 @@ const { candidates } = Astro.props;
         return (
           <li
             data-status={c.status}
+            data-search-text={candidateSearchText(c, party, FAMILLE_LABEL[famille])}
             data-risque={hasActiveProcedure(c) ? 'true' : 'false'}
             style={`--ring:var(--f-${famille})`}
           >

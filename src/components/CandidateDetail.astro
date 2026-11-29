@@ -7,6 +7,7 @@
  */
 import Avatar from './Avatar.astro';
 import Cite from './Cite.astro';
+import ShareButton from './ShareButton.astro';
 import VideoFacade from './VideoFacade.astro';
 import { CitationRegistry } from '../lib/citations';
 import { eventsOf, familleOf, fullName, partyOf } from '../lib/data';
@@ -57,6 +58,13 @@ const H = mode === 'page' ? 'h2' : 'h3';
         <span class={`pill pill--${c.status}`}>{statusLabel(c)}</span>
         <Cite numbers={reg.cite(c.statusSources)} idPrefix={id} />
       </p>
+    </div>
+    <div class="head-share">
+      <ShareButton
+        path={`/candidat/${c.slug}`}
+        title={`${fullName(c)} : présidentielle 2027`}
+        image={`/og/story/${c.slug}.png`}
+      />
     </div>
   </header>
 
@@ -338,6 +346,10 @@ const H = mode === 'page' ? 'h2' : 'h3';
     display: flex;
     align-items: center;
     gap: 14px;
+  }
+  .head-share {
+    margin-left: auto;
+    align-self: flex-start;
   }
   .ring {
     border-radius: 50%;

@@ -7,6 +7,16 @@ Daily content updates are not listed here; they appear on the site's public "Jou
 
 ## [Unreleased]
 
+### Changed
+
+- Header menu: « Comment voter » (voter's guide) and « FAQ » join the top menu; on phones the menu scrolls
+  sideways.
+- Sharing is a single share icon next to the candidate's name, on the profile page and in the home drawer: the
+  system share sheet on phones (with the story image when files can be shared), « Lien copié » elsewhere. No
+  download buttons any more; the share block is removed.
+- Search on the home page: a field next to the filters dims the candidates that don't match (name, party,
+  family), combined with the active filter.
+
 ### Fixed
 
 - Share cards are generated for withdrawn candidates too (their page pointed to a missing image).
