@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-29",
+    "summary": "Réunion publique ajoutée pour Bruno Retailleau.",
+    "changes": [
+      {
+        "candidate": "bruno-retailleau",
+        "text": "Réunion publique ajoutée : Bressuire (Deux-Sèvres), le 27 novembre 2026."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/deux-sevres/niort/attal-et-philippe-je-les-battrai-assure-bruno-retailleau-en-campagne-pour-convaincre-sur-la-primaire-avant-la-presidentielle-2027-3457502.html",
+        "outlet": "France 3 Nouvelle-Aquitaine (franceinfo)",
+        "title": "\"Attal et Philippe, je les battrai\", assure Bruno Retailleau, en campagne pour convaincre sur la primaire avant la présidentielle 2027",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "summary": "Deux procédures judiciaires ajoutées pour Éric Zemmour ; proposition sur les outre-mer ajoutée pour Marine Le Pen.",
     "changes": [
