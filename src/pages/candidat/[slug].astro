@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CandidateDetail from '../../components/CandidateDetail.astro';
+import SharePanel from '../../components/SharePanel.astro';
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { candidates, fullName, partyOf } from '../../lib/data';
@@ -81,6 +82,14 @@ const description = `${fullName(candidate)}${party ? ` (${party.name})` : ''}, $
     <div class="card">
       <CandidateDetail candidate={candidate} mode="page" />
     </div>
+    <SharePanel
+      path={`/candidat/${candidate.slug}`}
+      title={`${fullName(candidate)} : présidentielle 2027`}
+      images={[
+        { href: `/og/story/${candidate.slug}.png`, label: 'Image pour une story' },
+        { href: `/og/${candidate.slug}.png`, label: 'Image pour un post' },
+      ]}
+    />
   </div>
 </Base>
 

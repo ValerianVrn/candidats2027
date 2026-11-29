@@ -6,6 +6,7 @@ import QuizLens from '../components/QuizLens.astro';
 import OtherCandidates from '../components/OtherCandidates.astro';
 import AdSlot from '../components/AdSlot.astro';
 import SupportBlock from '../components/SupportBlock.astro';
+import SharePanel from '../components/SharePanel.astro';
 import DebateStrip from '../components/DebateStrip.astro';
 import LatestStrip from '../components/LatestStrip.astro';
 import RetiredCandidates from '../components/RetiredCandidates.astro';
@@ -35,6 +36,13 @@ const potentialCount = activeCandidates.filter((c) => c.status === 'potentiel').
 
   <AdSlot placement="home" />
   <SupportBlock />
+  <div class="share-home">
+    <SharePanel
+      path="/"
+      title="Candidats à la présidentielle 2027"
+      images={[{ href: '/og/accueil.png', label: 'Image pour un post' }]}
+    />
+  </div>
 
   <!-- Candidate details: a wide drawer (native modal dialog: focus trap, Escape, backdrop, inert page). -->
   <dialog class="drawer" aria-label="Détail du candidat" data-drawer>
@@ -138,6 +146,9 @@ const potentialCount = activeCandidates.filter((c) => c.status === 'potentiel').
 </script>
 
 <style>
+  .share-home {
+    margin: 0 var(--gutter) 24px;
+  }
   .intro {
     padding: 18px var(--gutter) 0;
   }
