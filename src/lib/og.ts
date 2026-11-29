@@ -96,3 +96,49 @@ export function homeCardSvg(declared: number, potential: number, firstRound: str
   <text x="80" y="370" font-family="${FONT}" font-size="36" fill="#c9d0e0">${declared} candidats déclarés · ${potential} candidatures évoquées</text>
   <text x="80" y="430" font-family="${FONT}" font-size="36" fill="#c9d0e0">Premier tour le ${escapeXml(firstRound)}</text>`);
 }
+
+export const STORY_WIDTH = 1080;
+export const STORY_HEIGHT = 1920;
+
+/**
+ * Vertical card (1080 × 1920) for stories (Instagram, TikTok, WhatsApp): same facts as the 1200 × 630 card,
+ * no score or ranking, the site address at the bottom.
+ */
+export function storyCardSvg(c: CandidateCard): string {
+  const ring = FAMILLE_COLOR[c.famille];
+  const lines = nameLines(c.name, 16);
+  const cx = STORY_WIDTH / 2;
+  const photo = c.portrait
+    ? `<image href="${c.portrait}" x="${cx - 300}" y="420" width="600" height="600" preserveAspectRatio="xMidYMin slice" clip-path="url(#story-circle)"/>`
+    : `<circle cx="${cx}" cy="720" r="300" fill="#26326a"/><text x="${cx}" y="780" text-anchor="middle" font-family="${FONT}" font-size="190" font-weight="700" fill="#e8ecf6">${escapeXml(c.initials)}</text>`;
+  const badge = {
+    declare: ['#173a2a', '#6fe3a5'],
+    officiel: ['#173a2a', '#6fe3a5'],
+    potentiel: ['#222b4f', '#c9d0e0'],
+    retire: ['#2b1d24', '#f0a3b4'],
+  }[c.statusKind];
+  const nameTop = 1150;
+  const after = nameTop + lines.length * 96;
+  const statusWidth = 60 + c.status.length * 26;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${STORY_WIDTH}" height="${STORY_HEIGHT}" viewBox="0 0 ${STORY_WIDTH} ${STORY_HEIGHT}">
+  <defs>
+    <radialGradient id="story-glow" cx="50%" cy="35%" r="80%">
+      <stop offset="0" stop-color="#1c2858"/><stop offset="1" stop-color="#0b1020"/>
+    </radialGradient>
+    <clipPath id="story-circle"><circle cx="${cx}" cy="720" r="300"/></clipPath>
+  </defs>
+  <rect width="${STORY_WIDTH}" height="${STORY_HEIGHT}" fill="url(#story-glow)"/>
+  <rect x="0" y="0" width="360" height="14" fill="#3d6bff"/>
+  <rect x="360" y="0" width="360" height="14" fill="#f4f6fb"/>
+  <rect x="720" y="0" width="360" height="14" fill="#ff4d5e"/>
+  <text x="${cx}" y="300" text-anchor="middle" font-family="${FONT}" font-size="40" font-weight="700" letter-spacing="5" fill="#9db8ff">PRÉSIDENTIELLE 2027</text>
+  ${photo}
+  <circle cx="${cx}" cy="720" r="306" fill="none" stroke="${ring}" stroke-width="12"/>
+  ${lines.map((l, i) => `<text x="${cx}" y="${nameTop + i * 96}" text-anchor="middle" font-family="${FONT}" font-size="84" font-weight="700" fill="#ffffff">${escapeXml(l)}</text>`).join('\n  ')}
+  <text x="${cx}" y="${after + 10}" text-anchor="middle" font-family="${FONT}" font-size="44" fill="#c9d0e0">${escapeXml(c.party)}</text>
+  <rect x="${cx - statusWidth / 2}" y="${after + 60}" rx="32" width="${statusWidth}" height="64" fill="${badge[0]}"/>
+  <text x="${cx}" y="${after + 104}" text-anchor="middle" font-family="${FONT}" font-size="34" font-weight="700" fill="${badge[1]}">${escapeXml(c.status)}</text>
+  <text x="${cx}" y="1740" text-anchor="middle" font-family="${FONT}" font-size="38" fill="#a3acc2">Programme, agenda et procédures, avec sources</text>
+  <text x="${cx}" y="1810" text-anchor="middle" font-family="${FONT}" font-size="46" font-weight="700" fill="#ffffff">liste-candidats-2027.fr</text>
+</svg>`;
+}

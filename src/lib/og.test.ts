@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { candidateCardSvg, escapeXml, homeCardSvg, nameLines } from './og';
+import { candidateCardSvg, escapeXml, homeCardSvg, nameLines, storyCardSvg } from './og';
 
 describe('nameLines', () => {
   it('keeps short names on one line and splits long ones on a word', () => {
@@ -50,5 +50,16 @@ describe('homeCardSvg', () => {
 describe('escapeXml', () => {
   it('escapes quotes too', () => {
     expect(escapeXml('a"b')).toBe('a&quot;b');
+  });
+});
+
+describe('storyCardSvg', () => {
+  it('is 1080 × 1920 with the name, party, status and site address', () => {
+    const svg = storyCardSvg({ ...base, portrait: null });
+    expect(svg).toContain('width="1080" height="1920"');
+    expect(svg).toContain('>Anne Durand<');
+    expect(svg).toContain('Parti &lt;Exemple&gt; &amp; Co');
+    expect(svg).toContain('liste-candidats-2027.fr');
+    expect(svg).toContain('>AD<');
   });
 });

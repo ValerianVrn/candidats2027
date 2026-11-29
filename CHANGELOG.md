@@ -7,7 +7,16 @@ Daily content updates are not listed here; they appear on the site's public "Jou
 
 ## [Unreleased]
 
+### Fixed
+
+- Share cards are generated for withdrawn candidates too (their page pointed to a missing image).
+
 ### Added
+
+- « Partager » block on candidate pages and the home page: native share sheet (or « Copier le lien ») and
+  downloadable images, including a new 1080×1920 story card per candidate (`/og/story/<slug>.png`). No third-party
+  buttons or tracking.
+- Search on `/candidats`: by name, party or political family, ignoring accents and case, with live counts.
 
 - « Guide de l'électeur » (`/guide-electeur`): dates, registration (deadline 12 March 2027), checking one's
   polling station, proxy voting, ID on voting day, voting from abroad, how candidates get on the ballot; every
