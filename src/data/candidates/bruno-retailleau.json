@@ -158,7 +158,21 @@
       ]
     }
   ],
-  "meetings": [],
+  "meetings": [
+    {
+      "date": "2026-11-27",
+      "city": "Bressuire",
+      "title": "Réunion publique",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/deux-sevres/niort/attal-et-philippe-je-les-battrai-assure-bruno-retailleau-en-campagne-pour-convaincre-sur-la-primaire-avant-la-presidentielle-2027-3457502.html",
+          "outlet": "France 3 Nouvelle-Aquitaine (franceinfo)",
+          "title": "\"Attal et Philippe, je les battrai\", assure Bruno Retailleau, en campagne pour convaincre sur la primaire avant la présidentielle 2027",
+          "date": "2026-11-28"
+        }
+      ]
+    }
+  ],
   "risques": [
     {
       "id": "primaire-droite-centre",
@@ -203,5 +217,5 @@
       "updatedAt": "2026-11-23"
     }
   ],
-  "lastChecked": "2026-11-28"
+  "lastChecked": "2026-11-29"
 }
