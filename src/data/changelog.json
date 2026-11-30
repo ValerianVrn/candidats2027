@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-11-30",
+    "summary": "Réunion publique ajoutée pour Édouard Philippe et proposition ajoutée pour Jean-Luc Mélenchon.",
+    "changes": [
+      {
+        "candidate": "edouard-philippe",
+        "text": "Réunion publique ajoutée : Saint-Lô (Manche), le 27 novembre 2026."
+      },
+      {
+        "candidate": "jean-luc-melenchon",
+        "text": "Proposition ajoutée (défense) : engager dès son élection des discussions avec la Chine."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ici.fr/normandie/manche-50/saint-lo/en-campagne-pour-l-election-presidentielle-a-saint-lo-edouard-philippe-souligne-l-enjeu-du-desenclavement-de-la-manche-5401355",
+        "outlet": "ICI Normandie",
+        "title": "En campagne pour l'élection présidentielle à Saint-Lô, Edouard Philippe souligne l'enjeu du \"désenclavement\" de la Manche",
+        "date": "2026-11-27"
+      },
+      {
+        "url": "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html",
+        "outlet": "franceinfo",
+        "title": "À Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie",
+        "date": "2026-11-28"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "summary": "Réunion publique ajoutée pour Bruno Retailleau ; ajout d'un guide de l'électeur et d'une foire aux questions.",
     "changes": [

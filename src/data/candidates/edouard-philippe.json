@@ -166,6 +166,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-11-27",
+      "city": "Saint-Lô",
+      "title": "Réunion publique",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/normandie/manche-50/saint-lo/en-campagne-pour-l-election-presidentielle-a-saint-lo-edouard-philippe-souligne-l-enjeu-du-desenclavement-de-la-manche-5401355",
+          "outlet": "ICI Normandie",
+          "title": "En campagne pour l'élection présidentielle à Saint-Lô, Edouard Philippe souligne l'enjeu du \"désenclavement\" de la Manche",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
       "date": "2026-11-19",
       "city": "Rillieux-la-Pape",
       "title": "Réunion publique",
@@ -292,5 +305,5 @@
       "updatedAt": "2026-11-16"
     }
   ],
-  "lastChecked": "2026-11-29"
+  "lastChecked": "2026-11-30"
 }
