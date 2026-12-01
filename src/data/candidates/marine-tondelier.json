@@ -148,7 +148,7 @@
       "active": true,
       "title": "Vote des adhérents des Écologistes sur le maintien de la candidature",
       "statutJuridique": "Procédure interne au parti, sans caractère judiciaire.",
-      "resume": "Le conseil fédéral des Écologistes a adopté le 21 septembre 2026 une motion renvoyant le choix de la stratégie présidentielle à un vote des adhérents du 10 au 13 décembre 2026. Le 18 novembre 2026, sur France 2, Marine Tondelier s'est dite « prête » à « travailler à une coalition autour de la candidature de Jean-Luc Mélenchon » et a déclaré être « toujours candidate ». Selon Public Sénat, le conseil fédéral du 26 novembre doit fixer les options soumises aux adhérents : candidature autonome, soutien à Jean-Luc Mélenchon ou rapprochement avec Raphaël Glucksmann.",
+      "resume": "Le conseil fédéral des Écologistes a adopté le 21 septembre 2026 une motion renvoyant le choix de la stratégie présidentielle à un vote des adhérents du 10 au 13 décembre 2026. Le 18 novembre 2026, sur France 2, Marine Tondelier s'est dite « prête » à « travailler à une coalition autour de la candidature de Jean-Luc Mélenchon » et a déclaré être « toujours candidate ». Selon Public Sénat, le conseil fédéral du 26 novembre doit fixer les options soumises aux adhérents : candidature autonome, soutien à Jean-Luc Mélenchon ou rapprochement avec Raphaël Glucksmann. Le 30 novembre 2026, sur France 2, Marine Tondelier a annoncé un accord de « coalition gouvernementale, programmatique, législative » entre Les Écologistes et La France insoumise autour de la candidature de Jean-Luc Mélenchon, et a appelé les adhérents à le voter du 10 au 13 décembre. Interrogée sur un retrait officiel de sa candidature, elle a répondu : « Ce sont les électeurs écologistes qui décideront ».",
       "impact": "Selon les sources, ce vote peut conduire au retrait de sa candidature au profit d'un autre candidat de gauche.",
       "sources": [
         {
@@ -180,10 +180,22 @@
           "outlet": "Public Sénat",
           "title": "La main tendue de Marine Tondelier à Jean-Luc Mélenchon peut-elle faire imploser les Écologistes ?",
           "date": "2026-11-19"
+        },
+        {
+          "url": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
+          "outlet": "France 24",
+          "title": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://www.ici.fr/infos/politique/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-entre-les-ecologistes-et-la-france-insoumise-4293111",
+          "outlet": "ICI",
+          "title": "Présidentielle 2027 : Marine Tondelier annonce un accord de \"coalition\" entre les Écologistes et La France insoumise",
+          "date": "2026-11-30"
         }
       ],
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-01"
     }
   ],
-  "lastChecked": "2026-11-30"
+  "lastChecked": "2026-12-01"
 }
