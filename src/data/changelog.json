@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-02",
+    "summary": "Mise à jour du projet de primaire de la droite et du centre dans les fiches de Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau.",
+    "changes": [
+      {
+        "candidate": "gabriel-attal",
+        "text": "Projet de primaire de la droite et du centre : ajout de l'issue du dîner du 30 novembre 2026 organisé par Gérard Larcher, terminé sans accord sur la méthode de départage ni sur des débats préalables."
+      },
+      {
+        "candidate": "david-lisnard",
+        "text": "Projet de primaire de la droite et du centre : ajout de l'issue du dîner du 30 novembre 2026 organisé par Gérard Larcher, terminé sans accord sur la méthode de départage ni sur des débats préalables."
+      },
+      {
+        "candidate": "edouard-philippe",
+        "text": "Projet de primaire de la droite et du centre : ajout de l'issue du dîner du 30 novembre 2026 organisé par Gérard Larcher, terminé sans accord sur la méthode de départage ni sur des débats préalables."
+      },
+      {
+        "candidate": "bruno-retailleau",
+        "text": "Projet de primaire de la droite et du centre : ajout de l'issue du dîner du 30 novembre 2026 organisé par Gérard Larcher, terminé sans accord sur la méthode de départage ni sur des débats préalables."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
+        "outlet": "France 24 (AFP)",
+        "title": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
+        "date": "2026-12-01"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+        "outlet": "LCP",
+        "title": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "summary": "Mise à jour du vote interne des Écologistes dans la fiche de Marine Tondelier.",
     "changes": [
