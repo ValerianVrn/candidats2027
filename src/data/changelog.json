@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-03",
-    "summary": "Bruno Le Maire est indiqué comme ayant renoncé à une candidature et une proposition de Gabriel Attal est ajoutée à sa fiche.",
+    "summary": "Bruno Le Maire est indiqué comme ayant renoncé à une candidature et une proposition de Gabriel Attal est ajoutée à sa fiche ; une proposition est ajoutée au programme de Juan Branco.",
     "changes": [
       {
         "candidate": "bruno-le-maire",
@@ -10,6 +10,10 @@
       {
         "candidate": "gabriel-attal",
         "text": "Programme : ajout de la proposition de supprimer la CSG, présentée le 2 décembre 2026 avec son livret de campagne."
+      },
+      {
+        "candidate": "juan-branco",
+        "text": "Programme (institutions) : référendum pour créer un RIC en toutes matières et instaurer le mandat révocable à toute échelle, d'après le projet publié sur le site officiel des Ruches."
       }
     ],
     "sources": [
@@ -30,6 +34,12 @@
         "outlet": "France 24",
         "title": "En baisse dans les sondages, Gabriel Attal présente sa \"vision pour la France\"",
         "date": "2026-12-02"
+      },
+      {
+        "url": "https://ruches.org/le-projet#sec-democratie",
+        "outlet": "Les Ruches (site officiel)",
+        "title": "Le Projet 2027 — Programme en 6 piliers",
+        "date": "2026-12-03"
       }
     ]
   },
