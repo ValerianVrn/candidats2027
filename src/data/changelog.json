@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-03",
+    "summary": "Bruno Le Maire est indiqué comme ayant renoncé à une candidature et une proposition de Gabriel Attal est ajoutée à sa fiche ; une proposition est ajoutée au programme de Juan Branco.",
+    "changes": [
+      {
+        "candidate": "bruno-le-maire",
+        "text": "Statut passé à « A renoncé » : le 1er décembre 2026, sur LCI, Bruno Le Maire a déclaré ne pas être candidat à l’élection présidentielle de 2027."
+      },
+      {
+        "candidate": "gabriel-attal",
+        "text": "Programme : ajout de la proposition de supprimer la CSG, présentée le 2 décembre 2026 avec son livret de campagne."
+      },
+      {
+        "candidate": "juan-branco",
+        "text": "Programme (institutions) : référendum pour créer un RIC en toutes matières et instaurer le mandat révocable à toute échelle, d'après le projet publié sur le site officiel des Ruches."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6",
+        "outlet": "Ouest-France",
+        "title": "Présidentielle 2027 : Bruno Le Maire annonce qu’il ne sera pas candidat à l’élection et blâme la droite qui va « dans le mur en klaxonnant »",
+        "date": "2026-12-01"
+      },
+      {
+        "url": "https://www.lejdd.fr/politique/presidentielle-2027-bruno-le-maire-confirme-quil-nest-pas-candidat-190116",
+        "outlet": "Le JDD",
+        "title": "Présidentielle 2027 : Bruno Le Maire confirme qu'il n'est «pas candidat»",
+        "date": "2026-12-01"
+      },
+      {
+        "url": "https://www.france24.com/fr/france/20261202-en-baisse-dans-les-sondages-gabriel-attal-pr%C3%A9sente-vision-france-campagne-pr%C3%A9sidentielle",
+        "outlet": "France 24",
+        "title": "En baisse dans les sondages, Gabriel Attal présente sa \"vision pour la France\"",
+        "date": "2026-12-02"
+      },
+      {
+        "url": "https://ruches.org/le-projet#sec-democratie",
+        "outlet": "Les Ruches (site officiel)",
+        "title": "Le Projet 2027 — Programme en 6 piliers",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "summary": "Mise à jour du projet de primaire de la droite et du centre dans les fiches de Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau.",
     "changes": [

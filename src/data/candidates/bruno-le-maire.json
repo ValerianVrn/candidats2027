@@ -3,19 +3,19 @@
   "firstName": "Bruno",
   "lastName": "Le Maire",
   "genre": "m",
-  "status": "potentiel",
+  "status": "retire",
   "statusSources": [
     {
-      "url": "https://www.franceinfo.fr/elections/presidentielle/j-arrive-avec-un-projet-bruno-le-maire-presente-un-programme-pour-une-autre-france-mais-reste-flou-sur-une-candidature-a-la-presidentielle_8279576.html",
-      "outlet": "franceinfo",
-      "title": "\"J'arrive avec un projet\" : Bruno Le Maire présente un programme pour \"une autre France\" mais reste flou sur une candidature à la présidentielle",
-      "date": "2026-11-12"
+      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6",
+      "outlet": "Ouest-France",
+      "title": "Présidentielle 2027 : Bruno Le Maire annonce qu’il ne sera pas candidat à l’élection et blâme la droite qui va « dans le mur en klaxonnant »",
+      "date": "2026-12-01"
     },
     {
-      "url": "https://www.europe1.fr/economie/economie-immigration-democratie-bruno-le-maire-presente-ses-propositions-a-laube-de-2027-1228076",
-      "outlet": "Europe 1",
-      "title": "Economie, immigration, démocratie... Bruno Le Maire présente ses propositions à l'aube de 2027",
-      "date": "2026-11-12"
+      "url": "https://www.lejdd.fr/politique/presidentielle-2027-bruno-le-maire-confirme-quil-nest-pas-candidat-190116",
+      "outlet": "Le JDD",
+      "title": "Présidentielle 2027 : Bruno Le Maire confirme qu'il n'est «pas candidat»",
+      "date": "2026-12-01"
     }
   ],
   "party": null,
@@ -28,6 +28,23 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:EU2024BE_240223_Informal_meeting_of_economic_and_financial_affairs_ministers_Gent_JNZT_0040_(53545889372).jpg"
   },
   "declaration": null,
+  "withdrawal": {
+    "date": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6",
+        "outlet": "Ouest-France",
+        "title": "Présidentielle 2027 : Bruno Le Maire annonce qu’il ne sera pas candidat à l’élection et blâme la droite qui va « dans le mur en klaxonnant »",
+        "date": "2026-12-01"
+      },
+      {
+        "url": "https://www.lejdd.fr/politique/presidentielle-2027-bruno-le-maire-confirme-quil-nest-pas-candidat-190116",
+        "outlet": "Le JDD",
+        "title": "Présidentielle 2027 : Bruno Le Maire confirme qu'il n'est «pas candidat»",
+        "date": "2026-12-01"
+      }
+    ]
+  },
   "qualified2022": null,
   "parrainages": null,
   "programme": [
@@ -88,5 +105,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-02"
+  "lastChecked": "2026-12-03"
 }
