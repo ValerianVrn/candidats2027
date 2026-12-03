@@ -45,6 +45,18 @@
   "programme": [
     {
       "theme": "institutions",
+      "text": "Propose un référendum, fondé sur l'article 11 de la Constitution, pour créer un référendum d'initiative citoyenne (RIC) en toutes matières et instaurer le principe du mandat révocable à toute échelle.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-democratie",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le Projet 2027 — Programme en 6 piliers",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
       "text": "Défend davantage de démocratie directe et une refonte du rapport entre citoyens et pouvoir politique.",
       "sources": [
         {
@@ -101,5 +113,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-02"
+  "lastChecked": "2026-12-03"
 }
