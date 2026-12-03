@@ -102,7 +102,22 @@ The cost of a run is in opening and verifying pages, not in searching. So:
    - if no allowlisted outlet reported them as considering it in the last 3 months: flag it in the summary
      (the owner decides; never delete a file).
      Write the outcome on their summary line.
-5. Keep a list of the candidates reviewed: it goes in the summary (section 8).
+5. **Official programmes, weekly rotation.** News searches never surface a proposal published only on a
+   campaign's own site. So each day, take the active candidates in alphabetical order of file name and handle
+   those whose position in that list, counted from 0, modulo 7 equals today's weekday (Monday = 0 … Sunday = 6).
+   Over a week every candidate is visited once.
+   - If the candidate has `officialDomains`, open the programme or project page on that site (and its sections). Add
+     each proposal that is **new or more precise** than what the profile already says, citing the official page
+     (programme items may cite the candidate's official site). Keep the profile's limit of about ten items: replace
+     a vaguer or outdated item rather than piling up. Quote nothing the page does not say.
+   - Statuses, procedures and quiz positions still need press sources (two outlets): an official site never
+     settles them.
+   - If the candidate has no `officialDomains` and an allowlisted outlet links to their campaign or party site, add
+     the domain to `officialDomains` in a PR labelled `needs-human` (the owner checks it, since it widens what may be
+     cited for that candidate).
+   - Write the outcome on the candidate's summary line (« site officiel : rien de nouveau », « site officiel :
+     2 propositions ajoutées », « pas de site officiel connu »).
+6. Keep a list of the candidates reviewed: it goes in the summary (section 8).
 
 What to look for:
 

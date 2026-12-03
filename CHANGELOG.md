@@ -7,6 +7,12 @@ Daily content updates are not listed here; they appear on the site's public "Jou
 
 ## [Unreleased]
 
+### Changed
+
+- Daily routine: each candidate's official programme page is visited once a week (rotation by weekday), so
+  proposals published only on a campaign's own site are no longer missed (they were, e.g. Juan Branco's RIC and recall
+  of mandates, added on 2026-12-03 after an e-mail). New official domains go through a `needs-human` PR.
+
 ## [1.9.0] - 2026-11-29
 
 ### Changed
