@@ -56,6 +56,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "fiscalite",
+      "text": "Propose de supprimer la CSG, ce qui augmenterait selon son calcul le salaire net jusqu'à 270 euros par mois, et prévoit 150 milliards d'euros d'économies sur le quinquennat.",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/france/20261202-en-baisse-dans-les-sondages-gabriel-attal-pr%C3%A9sente-vision-france-campagne-pr%C3%A9sidentielle",
+          "outlet": "France 24",
+          "title": "En baisse dans les sondages, Gabriel Attal présente sa \"vision pour la France\"",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
       "theme": "education",
       "text": "Promet de ne supprimer aucun poste dans l'Éducation nationale et propose une hausse de salaire d'environ 200 à 500 euros par mois pour les enseignants à partir du budget 2028.",
       "sources": [
@@ -211,5 +223,5 @@
       "updatedAt": "2026-12-02"
     }
   ],
-  "lastChecked": "2026-12-02"
+  "lastChecked": "2026-12-03"
 }
