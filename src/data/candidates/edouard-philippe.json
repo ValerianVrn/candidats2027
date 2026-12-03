@@ -286,8 +286,8 @@
       "active": true,
       "title": "Projet de primaire et de candidature unique de la droite et du centre",
       "statutJuridique": "Sans objet : processus politique, aucune procédure judiciaire",
-      "resume": "Bruno Retailleau, Gabriel Attal et David Lisnard soutiennent une primaire de la droite et du centre ; Édouard Philippe refuse d'y participer. Il s'est dit prêt à participer à une réunion proposée par Gérard Larcher, à condition qu'elle porte sur le rassemblement et non sur une primaire.",
-      "impact": "Gérard Larcher veut discuter d'une « méthode de départage » en vue d'une candidature unique au début de 2027. Les sources ne font pas état d'un retrait d'Édouard Philippe.",
+      "resume": "Bruno Retailleau, Gabriel Attal et David Lisnard soutiennent une primaire de la droite et du centre ; Édouard Philippe refuse d'y participer. Il s'est dit prêt à participer à une réunion proposée par Gérard Larcher, à condition qu'elle porte sur le rassemblement et non sur une primaire. Le 30 novembre 2026, un dîner organisé par Gérard Larcher avec les quatre candidats s'est terminé sans accord : selon lui, les divergences demeurent sur la méthode de départage et sur la tenue de débats préalables. Édouard Philippe reste opposé à une primaire mais s'est dit favorable à des débats entre les quatre candidats ; David Lisnard s'oppose à ces débats s'ils ne sont pas suivis d'une primaire.",
+      "impact": "Gérard Larcher s'est dit disponible pour une nouvelle rencontre ; aucune date n'a été fixée. Les sources ne font pas état d'un retrait d'Édouard Philippe.",
       "sources": [
         {
           "url": "https://www.france24.com/fr/info-en-continu/20261115-philippe-d-accord-pour-une-r%C3%A9union-autour-de-larcher-mais-pas-pour-parler-d-une-primaire",
@@ -300,10 +300,22 @@
           "outlet": "Public Sénat",
           "title": "« La fébrilité est de leur côté, pas du sien » : sous pression du camp Attal et Retailleau, Edouard Philippe reste droit dans ses bottes et refuse la primaire",
           "date": "2026-11-06"
+        },
+        {
+          "url": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
+          "outlet": "France 24 (AFP)",
+          "title": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+          "outlet": "LCP",
+          "title": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher",
+          "date": "2026-12-01"
         }
       ],
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     }
   ],
-  "lastChecked": "2026-11-30"
+  "lastChecked": "2026-12-02"
 }

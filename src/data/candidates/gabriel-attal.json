@@ -162,8 +162,8 @@
       "active": true,
       "title": "Projet de primaire de la droite et du centre",
       "statutJuridique": "Sans objet : processus politique, aucune procédure judiciaire",
-      "resume": "Le 28 octobre 2026, Gabriel Attal a appelé à une « primaire des démocrates » d'ici à la fin janvier 2027. Il s'est dit ouvert aux dates des 31 janvier et 7 février proposées par Bruno Retailleau. Leurs équipes se sont réunies le 17 novembre ; elles divergent sur la participation d'Éric Zemmour, que David Lisnard accepterait s'il respecte les critères de la primaire et que Bruno Retailleau et Gabriel Attal refusent. Édouard Philippe refuse d'y participer.",
-      "impact": "Gérard Larcher a proposé aux quatre candidats de discuter d'une « méthode de départage » en vue d'une candidature unique au début de 2027. Les sources ne précisent pas si les candidats battus à une éventuelle primaire se retireraient.",
+      "resume": "Le 28 octobre 2026, Gabriel Attal a appelé à une « primaire des démocrates » d'ici à la fin janvier 2027. Il s'est dit ouvert aux dates des 31 janvier et 7 février proposées par Bruno Retailleau. Leurs équipes se sont réunies le 17 novembre ; elles divergent sur la participation d'Éric Zemmour, que David Lisnard accepterait s'il respecte les critères de la primaire et que Bruno Retailleau et Gabriel Attal refusent. Édouard Philippe refuse d'y participer. Le 30 novembre 2026, un dîner organisé par Gérard Larcher avec les quatre candidats s'est terminé sans accord : selon lui, les divergences demeurent sur la méthode de départage et sur la tenue de débats préalables. Édouard Philippe reste opposé à une primaire mais s'est dit favorable à des débats entre les quatre candidats ; David Lisnard s'oppose à ces débats s'ils ne sont pas suivis d'une primaire.",
+      "impact": "Gérard Larcher s'est dit disponible pour une nouvelle rencontre ; aucune date n'a été fixée. Les sources ne précisent pas si les candidats battus à une éventuelle primaire se retireraient.",
       "sources": [
         {
           "url": "https://www.france24.com/fr/france/20261028-gabriel-attal-pr%C3%B4ne-une-primaire-des-d%C3%A9mocrates-avant-l-%C3%A9lection-pr%C3%A9sidentielle-en-france",
@@ -194,10 +194,22 @@
           "outlet": "Public Sénat",
           "title": "Primaire : en incluant Eric Zemmour, David Lisnard cherche-t-il à « planter le processus » ou à en faire un « pré-premier tour » de la présidentielle ?",
           "date": "2026-11-19"
+        },
+        {
+          "url": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
+          "outlet": "France 24 (AFP)",
+          "title": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+          "outlet": "LCP",
+          "title": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher",
+          "date": "2026-12-01"
         }
       ],
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-02"
     }
   ],
-  "lastChecked": "2026-11-30"
+  "lastChecked": "2026-12-02"
 }
