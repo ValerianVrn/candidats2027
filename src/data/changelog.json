@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026-12-04",
+    "summary": "Karim Bouamrane retire sa candidature ; propositions ajoutées pour Marine Le Pen, Dominique de Villepin, Juan Branco et Natacha Polony ; réunions ajoutées pour Fabien Roussel, Édouard Philippe et Bruno Retailleau.",
+    "changes": [
+      {
+        "candidate": "karim-bouamrane",
+        "text": "Statut passé à « Retiré » : le 3 décembre 2026, sur BFMTV, Karim Bouamrane a annoncé le retrait de sa candidature et son soutien à Raphaël Glucksmann."
+      },
+      {
+        "candidate": "marine-le-pen",
+        "text": "Programme : ajout de l'engagement de dénoncer la reconnaissance par la France d'un État de Palestine, annoncé le 3 décembre 2026."
+      },
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Programme : ajout de propositions sur le sport présentées le 3 décembre 2026."
+      },
+      {
+        "candidate": "juan-branco",
+        "text": "Programme : ajout de quatre propositions (référendums sur l'Union européenne et l'OTAN, livraisons d'armes à l'Ukraine, études universitaires, suppression de taxes) d'après le projet publié sur le site officiel des Ruches."
+      },
+      {
+        "candidate": "natacha-polony",
+        "text": "Programme : ajout de propositions sur la corruption et les conflits d'intérêts, d'après son site officiel."
+      },
+      {
+        "candidate": "fabien-roussel",
+        "text": "Réunions : premier meeting de campagne annoncé le 6 décembre 2026 à Avion."
+      },
+      {
+        "candidate": "edouard-philippe",
+        "text": "Réunions : meeting du 3 décembre 2026 au Palais des Congrès d’Ajaccio."
+      },
+      {
+        "candidate": "bruno-retailleau",
+        "text": "Réunions : rencontre avec les électeurs annoncée le 14 décembre 2026 à Nuillé-sur-Vicoin (Mayenne)."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann",
+        "outlet": "Public Sénat",
+        "title": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+        "outlet": "LCP",
+        "title": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://fr.euronews.com/2026/12/03/marine-le-pen-promet-de-denoncer-la-reconnaissance-de-letat-palestinien-si-elle-est-elue-e",
+        "outlet": "Euronews",
+        "title": "Marine Le Pen promet de dénoncer la reconnaissance de l'État palestinien si elle est élue en 2027",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-dominique-de-villepin-un-candidat-qui-se-mouille-enfin-pour-le-sport",
+        "outlet": "Sud Radio",
+        "title": "Présidentielle 2027 : Dominique de Villepin, un candidat qui se mouille enfin pour le sport",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://ruches.org/le-projet#sec-souverainete",
+        "outlet": "Les Ruches (site officiel)",
+        "title": "Le projet",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://natachapolony2027.fr/natacha-polony/ma-vision",
+        "outlet": "Natacha Polony 2027 (site officiel)",
+        "title": "Ma vision pour la France",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html",
+        "outlet": "franceinfo",
+        "title": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.ici.fr/corse/corse-du-sud-2a/ajaccio/presidentielle-malgre-la-percee-de-david-lisnard-edouard-philippe-ecarte-sur-ici-l-hypothese-d-un-retrait-9297136",
+        "outlet": "ICI Corse RCFM",
+        "title": "Présidentielle : malgré la percée de David Lisnard, Edouard Philippe écarte sur ICI l’hypothèse d’un retrait",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/presidentielle-2027-edouard-philippe-et-bruno-retailleau-viennent-faire-campagne-en-mayenne-8559202",
+        "outlet": "ICI Mayenne",
+        "title": "Présidentielle 2027 : Édouard Philippe et Bruno Retailleau viennent faire campagne en Mayenne",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "summary": "Bruno Le Maire est indiqué comme ayant renoncé à une candidature et une proposition de Gabriel Attal est ajoutée à sa fiche ; une proposition est ajoutée au programme de Juan Branco.",
     "changes": [
