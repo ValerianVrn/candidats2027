@@ -56,6 +56,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "institutions",
+      "text": "Veut ouvrir « un chantier majeur contre la corruption et les conflits d'intérêts », protéger les lanceurs d'alerte et encadrer strictement les passages entre fonctions publiques stratégiques et intérêts privés.",
+      "sources": [
+        {
+          "url": "https://natachapolony2027.fr/natacha-polony/ma-vision",
+          "outlet": "Natacha Polony 2027 (site officiel)",
+          "title": "Ma vision pour la France",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
       "theme": "travail",
       "text": "Veut « augmenter les salaires de 20 à 30 % ».",
       "sources": [
@@ -88,5 +100,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-05"
 }

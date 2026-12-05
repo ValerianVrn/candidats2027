@@ -41,5 +41,37 @@
         "date": "2026-11-16"
       }
     ]
+  },
+  {
+    "id": "debat-bfmtv-ia-2026-12-04",
+    "kind": "debat",
+    "date": "2026-12-04",
+    "time": null,
+    "title": "Débat sur l'intelligence artificielle",
+    "channels": ["BFMTV"],
+    "summary": "Débat consacré à l'intelligence artificielle (fonction publique, modèle social, souveraineté technologique européenne, régulation).",
+    "participants": [
+      "marine-le-pen",
+      "edouard-philippe",
+      "raphael-glucksmann",
+      "gabriel-attal",
+      "bruno-retailleau"
+    ],
+    "absents": [],
+    "replayUrl": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+        "outlet": "LCP",
+        "title": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/04/frances-ai-crossroads-what-is-at-stake-ahead-of-2027-presidential-elections",
+        "outlet": "Euronews",
+        "title": "France's AI crossroads: What is at stake ahead of 2027 presidential elections?",
+        "date": "2026-12-04"
+      }
+    ]
   }
 ]

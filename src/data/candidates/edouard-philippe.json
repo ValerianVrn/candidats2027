@@ -166,6 +166,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-03",
+      "city": "Ajaccio",
+      "title": "Meeting au Palais des Congrès",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/corse/corse-du-sud-2a/ajaccio/presidentielle-malgre-la-percee-de-david-lisnard-edouard-philippe-ecarte-sur-ici-l-hypothese-d-un-retrait-9297136",
+          "outlet": "ICI Corse RCFM",
+          "title": "Présidentielle : malgré la percée de David Lisnard, Edouard Philippe écarte sur ICI l’hypothèse d’un retrait",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "city": "Saint-Lô",
       "title": "Réunion publique",
@@ -317,5 +330,5 @@
       "updatedAt": "2026-12-02"
     }
   ],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-05"
 }
