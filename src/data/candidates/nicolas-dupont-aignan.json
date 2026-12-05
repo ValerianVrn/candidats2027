@@ -108,8 +108,14 @@
     },
     {
       "theme": "immigration",
-      "text": "Veut rétablir le contrôle des frontières nationales pour contrôler l'immigration.",
+      "text": "Propose de supprimer l'aide médicale d'État (AME), de supprimer le droit du sol par référendum et de rétablir le contrôle aux frontières en sortant de l'espace Schengen.",
       "sources": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "outlet": "Debout la France (site officiel)",
+          "title": "Immigration et assimilation",
+          "date": "2026-12-05"
+        },
         {
           "url": "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/je-serai-le-seul-candidat-qui-propose-de-sortir-de-l-union-europeenne-dit-nicolas-dupont-aignan-qui-se-lance-dans-sa-quatrieme-campagne-presidentielle_8201024.html",
           "outlet": "franceinfo",
@@ -157,5 +163,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-04"
+  "lastChecked": "2026-12-05"
 }
