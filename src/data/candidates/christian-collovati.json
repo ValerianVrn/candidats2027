@@ -45,32 +45,92 @@
   },
   "programme": [
     {
-      "theme": "securite",
-      "text": "Propose de déclencher l'état d'urgence pendant six mois et d'instaurer un couvre-feu pour lutter contre la délinquance.",
-      "sources": [
-        {
-          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-          "outlet": "franceinfo",
-          "title": "PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ?",
-          "date": "2026-10-08"
-        }
-      ]
-    },
-    {
       "theme": "institutions",
-      "text": "Veut réduire le nombre de parlementaires.",
+      "text": "Propose de réduire le nombre de députés et de sénateurs à un par département, puis de dissoudre l'Assemblée nationale pour appliquer cette réforme en novembre 2027.",
       "sources": [
         {
-          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-          "outlet": "franceinfo",
-          "title": "PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ?",
-          "date": "2026-10-08"
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
         }
       ]
     },
     {
       "theme": "immigration",
-      "text": "Veut expulser les étrangers en situation irrégulière.",
+      "text": "Propose le départ des étrangers en situation irrégulière et des personnes sous OQTF, la suspension du droit d'asile et du regroupement familial, et des contrôles aux frontières terrestres, aériennes et maritimes.",
+      "sources": [
+        {
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "securite",
+      "text": "Propose une réforme du code pénal fixant une peine par délit (« 1 délit = 1 peine »), la suppression du juge de l'application des peines et un référendum sur le rétablissement de la peine de mort.",
+      "sources": [
+        {
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "travail",
+      "text": "Propose la fin des 35 heures et le retour aux 39 heures.",
+      "sources": [
+        {
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "retraites",
+      "text": "Propose de supprimer l'âge de départ et d'exiger 172 trimestres de cotisation pour une « pension nominale », avec un complément par capitalisation et une pension versée aux seuls retraités résidant en France.",
+      "sources": [
+        {
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "europe",
+      "text": "Propose de suspendre tous les traités et décisions de l'Union européenne jusqu'à la fin de l'année 2027.",
+      "sources": [
+        {
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "logement",
+      "text": "Propose de baisser les loyers de 30 % et de supprimer la loi SRU.",
+      "sources": [
+        {
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "securite",
+      "text": "Propose de déclencher l'état d'urgence pendant six mois et d'instaurer un couvre-feu pour lutter contre la délinquance.",
       "sources": [
         {
           "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
@@ -83,5 +143,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-05"
+  "lastChecked": "2026-12-06"
 }

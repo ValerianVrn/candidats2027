@@ -154,6 +154,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-10",
+      "city": "Granville",
+      "title": "Réunion publique sous la forme d'un apéritif d'échanges",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/normandie/manche-50/granville/election-presidentielle-gabriel-attal-attendu-dans-le-sud-manche-jeudi-10-decembre-1314334",
+          "outlet": "ICI",
+          "title": "Élection présidentielle : Gabriel Attal attendu dans le sud-Manche jeudi 10 décembre",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
       "date": "2026-10-10",
       "city": "Lyon",
       "title": "Meeting régional",
@@ -223,5 +236,5 @@
       "updatedAt": "2026-12-02"
     }
   ],
-  "lastChecked": "2026-12-05"
+  "lastChecked": "2026-12-06"
 }

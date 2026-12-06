@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-06",
+    "summary": "Émission du 7 décembre sur LCP et Public Sénat ajoutée ; propositions ajoutées pour Christian Collovati, Olivier Becht et Erwan Rohou ; réunion publique ajoutée pour Gabriel Attal.",
+    "changes": [
+      {
+        "candidate": null,
+        "text": "Émissions : « Les candidats face à la presse présidentielle », le 7 décembre 2026 à 9 h 30 sur LCP et Public Sénat, avec Édouard Philippe, Dominique de Villepin, Gabriel Attal, Raphaël Glucksmann, Éric Zemmour, Bruno Retailleau, Marine Le Pen et Jean-Luc Mélenchon."
+      },
+      {
+        "candidate": "christian-collovati",
+        "text": "Programme : propositions ajoutées ou précisées (institutions, immigration, justice, temps de travail, retraites, Europe, logement) d'après son site de campagne."
+      },
+      {
+        "candidate": "olivier-becht",
+        "text": "Programme : propositions ajoutées ou précisées (sécurité, institutions, santé, travail, énergie, famille) d'après son site de campagne."
+      },
+      {
+        "candidate": "erwan-rohou",
+        "text": "Programme : premières propositions ajoutées (environnement, énergie, agriculture, institutions, retraites) d'après le projet 2027 du Mouvement écologiste indépendant."
+      },
+      {
+        "candidate": "gabriel-attal",
+        "text": "Réunions : réunion publique à Granville le 10 décembre 2026."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pro.publicsenat.fr/actualites/presidentielle-2027-une-matinee-de-debats-avec-les-candidats-et-l-app-lundi-7-decembre-en-direct-sur-les-chaines-parlementaires-1156e-02e48.html",
+        "outlet": "Public Sénat",
+        "title": "Evénement : Les candidats face à la presse présidentielle - Lundi 7 décembre en direct sur les chaînes parlementaires",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027, les candidats face aux journalistes de la presse présidentielle",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+        "outlet": "Site de campagne de Christian Collovati",
+        "title": "Election présidentielle 2027",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/",
+        "outlet": "Site de campagne d'Olivier Becht",
+        "title": "Les 5 refondations",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "outlet": "Mouvement écologiste indépendant (site officiel)",
+        "title": "Projet politique du MEI pour 2027",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.ici.fr/normandie/manche-50/granville/election-presidentielle-gabriel-attal-attendu-dans-le-sud-manche-jeudi-10-decembre-1314334",
+        "outlet": "ICI",
+        "title": "Élection présidentielle : Gabriel Attal attendu dans le sud-Manche jeudi 10 décembre",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "summary": "Enquête sur les statuettes visant Dominique de Villepin classée sans suite ; débat du 4 décembre sur l'intelligence artificielle ajouté ; proposition précisée pour Nicolas Dupont-Aignan.",
     "changes": [

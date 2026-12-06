@@ -73,5 +73,40 @@
         "date": "2026-12-04"
       }
     ]
+  },
+  {
+    "id": "emission-lcp-public-senat-app-2026-12-07",
+    "kind": "emission",
+    "date": "2026-12-07",
+    "time": "09:30",
+    "title": "Les candidats face à la presse présidentielle",
+    "channels": ["LCP", "Public Sénat"],
+    "summary": "Grand oral sur la liberté d'informer : chaque candidat s'exprime à tour de rôle pendant vingt minutes avec les journalistes de l'Association de la presse présidentielle.",
+    "participants": [
+      "edouard-philippe",
+      "dominique-de-villepin",
+      "gabriel-attal",
+      "raphael-glucksmann",
+      "eric-zemmour",
+      "bruno-retailleau",
+      "marine-le-pen",
+      "jean-luc-melenchon"
+    ],
+    "absents": [],
+    "replayUrl": null,
+    "sources": [
+      {
+        "url": "https://pro.publicsenat.fr/actualites/presidentielle-2027-une-matinee-de-debats-avec-les-candidats-et-l-app-lundi-7-decembre-en-direct-sur-les-chaines-parlementaires-1156e-02e48.html",
+        "outlet": "Public Sénat",
+        "title": "Evénement : Les candidats face à la presse présidentielle - Lundi 7 décembre en direct sur les chaînes parlementaires",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027, les candidats face aux journalistes de la presse présidentielle",
+        "date": "2026-12-06"
+      }
+    ]
   }
 ]
