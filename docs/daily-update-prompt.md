@@ -24,9 +24,11 @@ and `gh` only if it works (`gh auth status`). `git push` uses the repository cre
 
 - If now is inside an `election.json` → `silence` window (electoral silence, Code électoral L49): change
   nothing, open nothing, end the run.
-- If an open PR labelled `needs-human` exists from a previous run: do not merge anything today; you may still
-  open a new PR, labelled `needs-human` too.
-- If a merge-back PR into `develop` from a previous run is still open: stop and leave it to the owner.
+- The routine runs unattended (owner's decision, 2026-12-07): nothing waits for a daily review. If a data PR from
+  a previous run is still open, close it with a comment (« remplacée par la mise à jour du AAAA-MM-JJ ») and start
+  again from `main`; redo its changes today if they still hold. Never build a branch on top of another open PR.
+- If a merge-back PR into `develop` from a previous run is still open and its `build` passes, merge it first;
+  if it conflicts, close it, and today's merge-back (section 7) carries the changes.
 
 ## 2. Start
 
@@ -85,9 +87,10 @@ The cost of a run is in opening and verifying pages, not in searching. So:
    - Open it with WebFetch. Many outlets refuse automated fetches (403) or don't resolve in the sandbox; then
      confirm the fact with a second search that finds **another allowlisted outlet** reporting it.
    - A fact you could only read in search results (title + snippet + URL on an allowlisted domain, dated) may be
-     published if two independent outlets state it, with nothing added beyond what the snippets say. In that case
-     the PR gets the label `needs-human` (don't merge it) when the change is a status change, a procedure
-     (`risques`) or a removal, so the owner can check it. Say in the PR body which facts rest on snippets only.
+     published if two independent outlets state it, with nothing added beyond what the snippets say, **except**
+     a status change, a procedure (`risques`) or a removal: those are published only once you have **opened**
+     two independent sources. Until then, leave them out, list them in the summary as « en attente d'une source
+     lisible », and look again the next days. Say in the PR body which facts rest on snippets only.
    - A withdrawal (« retire sa candidature », « renonce ») sets `status` to `retire` and fills
      `withdrawal: { date, sources }` (the day it was announced, two independent outlets; the build fails without
      it). The candidate then moves to « Candidatures retirées » on the home page and the list, and the withdrawal
@@ -97,8 +100,8 @@ The cost of a run is in opening and verifying pages, not in searching. So:
    candidat » on a day nothing else happened) is never picked up. For each `potentiel` file, one search
    « Prénom Nom candidat présidentielle 2027 » (and « Prénom Nom pas candidat ») over the last 3 months:
    - if they have since declared: status `declare` with `declaration` (two sources);
-   - if they explicitly ruled it out: `status: retire` + `withdrawal` (see « What to look for »), PR labelled
-     `needs-human`;
+   - if they explicitly ruled it out: `status: retire` + `withdrawal` (see « What to look for »), with two opened
+     sources;
    - if no allowlisted outlet reported them as considering it in the last 3 months: flag it in the summary
      (the owner decides; never delete a file).
      Write the outcome on their summary line.
@@ -113,8 +116,8 @@ The cost of a run is in opening and verifying pages, not in searching. So:
    - Statuses, procedures and quiz positions still need press sources (two outlets): an official site never
      settles them.
    - If the candidate has no `officialDomains` and an allowlisted outlet links to their campaign or party site, add
-     the domain to `officialDomains` in a PR labelled `needs-human` (the owner checks it, since it widens what may be
-     cited for that candidate).
+     the domain to `officialDomains`, citing that article in the summary. Only a site the article presents as the
+     candidate's or their party's own; never an aggregator, a fan page or a social network.
    - Write the outcome on the candidate's summary line (« site officiel : rien de nouveau », « site officiel :
      2 propositions ajoutées », « pas de site officiel connu »).
 6. Keep a list of the candidates reviewed: it goes in the summary (section 8).
@@ -132,7 +135,10 @@ What to look for:
 - New potential candidates (2+ outlets in the last 3 months). A potential candidate who explicitly rules it out
   (« je ne suis pas candidat », « je ne serai pas candidat »; two independent outlets, not a « pas pour
   l'instant ») gets `status: retire` and `withdrawal: { date of the statement, sources }`: the site then shows « A
-  renoncé ». Label that PR `needs-human`: the owner checks it before it merges. Never delete a candidate file.
+  renoncé ». Two opened sources are required. Never delete a candidate file.
+- A new party a candidate is designated by, missing from `src/data/parties.json`: add it (id, name, short name,
+  political family from the Interior Ministry grid when the sources give it, otherwise `divers`), with two
+  independent sources, and set it on the candidate. Only additions are automatic: never change an existing party.
 - The voter's guide (`src/data/guide.json`): once a week (Mondays), open each official source it cites and
   check the text still matches (deadlines, procedure). Fix it with the same sources, or a newer official page.
 - Quiz positions in `src/data/quiz.json` when a candidate states a new position, following
@@ -177,7 +183,9 @@ npm run diff-guard -- origin/develop
 
 - Exit code 0 → wait for the `build` check to pass, then merge the PR (merge commit). The dev environment deploys
   by itself.
-- Exit code 2 → add the label `needs-human`, explain the reasons in a PR comment, **do not merge**.
+- Exit code 2 → don't merge. Remove what the guard names (deletions, changes to existing parties, election dates,
+  `funding.json`, files outside the data) from the branch, commit, run the guard again and merge. Put the removed
+  changes in the summary for the owner (« à décider par le propriétaire »).
 
 ### Phase `live` (gitflow hotfix)
 
@@ -188,7 +196,8 @@ npm run diff-guard -- origin/develop
    npm run diff-guard -- origin/main
    ```
 
-   Exit code 2 → label `needs-human`, comment, stop. Exit code 0 → wait for `build`, then merge (merge commit).
+   Exit code 2 → as above: remove what the guard names, rerun it, then merge; list the removed changes in the
+   summary. Exit code 0 → wait for `build`, then merge (merge commit).
    The prod deploy starts by itself (data-only pushes use the `production-data` environment, no approval).
 
 2. Do not tag: once the deploy succeeds, the `Deploy prod` workflow creates the next patch tag and the GitHub
@@ -208,7 +217,7 @@ npm run diff-guard -- origin/develop
 
 ## 8. Summary (end of every run)
 
-In French, short: the PR link and whether it was merged or labelled `needs-human`; each change with its sources;
+In French, short: the PR link and whether it was merged (and anything left out for the owner); each change with its sources;
 then the dated headlines from the news sweep and what you did with each; then **all candidates, one line each**:
 `slug — rien de nouveau` or `slug — <change>`, each line written from that candidate's own search (never
 generated by a script over the file list); then anything that blocked you (fetch failures included). A summary

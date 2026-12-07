@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { differsOnlyByCheckDate, evaluateChanges, isDataOnly, parseNameStatus } from './diff-guard';
+import {
+  differsOnlyByCheckDate,
+  evaluateChanges,
+  isDataOnly,
+  parseNameStatus,
+  partiesOnlyAdded,
+} from './diff-guard';
 
 describe('evaluateChanges', () => {
   it('allows a small data-only update', () => {
@@ -21,14 +27,50 @@ describe('evaluateChanges', () => {
     [[{ status: 'M', path: 'src/data/parties.json' }], 'parties.json'],
     [[{ status: 'M', path: 'src/data/election.json' }], 'election.json'],
     [[{ status: 'M', path: 'src/data/funding.json' }], 'funding.json'],
-    [
-      Array.from({ length: 6 }, (_, i) => ({ status: 'M', path: `src/data/candidates/c${i}.json` })),
-      'candidate files',
-    ],
   ])('blocks %#', (changes, reason) => {
     const r = evaluateChanges(changes);
     expect(r.autoMerge).toBe(false);
     expect(r.reasons.join(' ')).toContain(reason);
+  });
+});
+
+describe('unattended routine (2026-12-07)', () => {
+  it('no longer limits the number of profiles', () => {
+    const many = Array.from({ length: 20 }, (_, i) => ({
+      status: 'M',
+      path: `src/data/candidates/c${i}.json`,
+    }));
+    expect(evaluateChanges(many).autoMerge).toBe(true);
+  });
+
+  it('lets parties.json through only when parties are added', () => {
+    const change = [{ status: 'M', path: 'src/data/parties.json' }];
+    expect(evaluateChanges(change, { partiesOnlyAdded: true }).autoMerge).toBe(true);
+    expect(evaluateChanges(change).autoMerge).toBe(false);
+  });
+
+  it('detects additions-only parties.json changes', () => {
+    const a = JSON.stringify([{ id: 'x', name: 'X' }]);
+    expect(
+      partiesOnlyAdded(
+        a,
+        JSON.stringify([
+          { id: 'x', name: 'X' },
+          { id: 'y', name: 'Y' },
+        ]),
+      ),
+    ).toBe(true);
+    expect(
+      partiesOnlyAdded(
+        a,
+        JSON.stringify([
+          { id: 'x', name: 'X2' },
+          { id: 'y', name: 'Y' },
+        ]),
+      ),
+    ).toBe(false);
+    expect(partiesOnlyAdded(a, JSON.stringify([{ id: 'y', name: 'Y' }]))).toBe(false);
+    expect(partiesOnlyAdded(a, 'not json')).toBe(false);
   });
 });
 
@@ -67,16 +109,6 @@ describe('isDataOnly', () => {
 });
 
 describe('daily check dates', () => {
-  it('ignores profiles where only lastChecked changed', () => {
-    const changes = Array.from({ length: 44 }, (_, i) => ({
-      status: 'M',
-      path: `src/data/candidates/c${i}.json`,
-    }));
-    const onlyDates = new Set(changes.slice(0, 41).map((c) => c.path));
-    expect(evaluateChanges(changes, onlyDates).autoMerge).toBe(true);
-    expect(evaluateChanges(changes, new Set(changes.slice(0, 30).map((c) => c.path))).autoMerge).toBe(false);
-  });
-
   it('detects a change limited to lastChecked', () => {
     const before = JSON.stringify({ slug: 'a', status: 'declare', lastChecked: '2026-11-17' });
     expect(
