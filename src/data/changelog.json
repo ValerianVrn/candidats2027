@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-05",
+    "summary": "Enquête sur les statuettes visant Dominique de Villepin classée sans suite ; débat du 4 décembre sur l'intelligence artificielle ajouté ; proposition précisée pour Nicolas Dupont-Aignan.",
+    "changes": [
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Procédures : l'enquête préliminaire du parquet national financier sur les statuettes a été classée sans suite le 4 décembre 2026 (procédure close)."
+      },
+      {
+        "candidate": null,
+        "text": "Débats : débat sur l'intelligence artificielle diffusé sur BFMTV le 4 décembre 2026, avec Marine Le Pen, Édouard Philippe, Raphaël Glucksmann, Gabriel Attal et Bruno Retailleau."
+      },
+      {
+        "candidate": "nicolas-dupont-aignan",
+        "text": "Programme : proposition sur l'immigration précisée (suppression de l'AME, référendum sur le droit du sol, sortie de l'espace Schengen) d'après le site officiel de Debout la France."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ici.fr/ile-de-france/paris-75/paris/statuettes-recues-au-quai-d-orsay-l-enquete-preliminaire-visant-dominique-de-villepin-classee-sans-suite-7348096",
+        "outlet": "ICI",
+        "title": "Statuettes reçues au Quai d'Orsay : l'enquête préliminaire visant Dominique de Villepin classée sans suite",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.sudradio.fr/societe/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-classee-sans-suite",
+        "outlet": "Sud Radio",
+        "title": "La justice classe sans suite l'enquête sur les statuettes de Dominique de Villepin",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+        "outlet": "LCP",
+        "title": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/04/frances-ai-crossroads-what-is-at-stake-ahead-of-2027-presidential-elections",
+        "outlet": "Euronews",
+        "title": "France's AI crossroads: What is at stake ahead of 2027 presidential elections?",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "outlet": "Debout la France (site officiel)",
+        "title": "Immigration et assimilation",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "summary": "Karim Bouamrane retire sa candidature ; propositions ajoutées pour Marine Le Pen, Dominique de Villepin, Juan Branco et Natacha Polony ; réunions ajoutées pour Fabien Roussel, Édouard Philippe et Bruno Retailleau.",
     "changes": [
