@@ -59,6 +59,42 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "travail",
+      "text": "Propose de porter le Smic à 2 200 euros brut par mois et d'indexer le Smic et les retraites sur l'inflation.",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/a-avion-pour-son-premier-meeting-fabien-roussel-confirme-sa-candidature-a-la-presidentielle-et-promet-un-smic-a-2-200-euros-3461852.html",
+          "outlet": "France 3 Hauts-de-France (franceinfo)",
+          "title": "À Avion pour son premier meeting, Fabien Roussel confirme sa candidature à la présidentielle et promet un SMIC à 2 200 euros",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076",
+          "outlet": "ICI",
+          "title": "\"Augmenter le SMIC à 2.200 euros brut\" : les propositions de Fabien Roussel en meeting à Avion, près de Lens",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "sante",
+      "text": "Propose un « 100 % Sécu » : une prise en charge à 100 % par la Sécurité sociale de tous les soins.",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/a-avion-pour-son-premier-meeting-fabien-roussel-confirme-sa-candidature-a-la-presidentielle-et-promet-un-smic-a-2-200-euros-3461852.html",
+          "outlet": "France 3 Hauts-de-France (franceinfo)",
+          "title": "À Avion pour son premier meeting, Fabien Roussel confirme sa candidature à la présidentielle et promet un SMIC à 2 200 euros",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html",
+          "outlet": "franceinfo",
+          "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "theme": "securite",
       "text": "Propose de créer 60 000 postes de policiers, gendarmes et douaniers de proximité, notamment contre le trafic de drogue, et d'interdire le lanceur de balles de défense (LBD).",
       "sources": [
@@ -196,5 +232,5 @@
       "updatedAt": "2026-11-16"
     }
   ],
-  "lastChecked": "2026-12-06"
+  "lastChecked": "2026-12-07"
 }
