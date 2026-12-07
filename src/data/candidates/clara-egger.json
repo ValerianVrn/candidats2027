@@ -45,6 +45,54 @@
   "programme": [
     {
       "theme": "institutions",
+      "text": "Propose de soumettre à référendum, dans la semaine suivant la nomination du Premier ministre, une révision de l'article 89 de la Constitution prévoyant un seuil de 700 000 signatures de citoyens en 18 mois et un référendum obligatoire sur les révisions constitutionnelles.",
+      "sources": [
+        {
+          "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+          "outlet": "solutiondemocratique.fr",
+          "title": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "economie",
+      "text": "Propose de soumettre chaque année la loi de finances à référendum, aucun déficit ne pouvant y être inscrit sans le consentement explicite des électeurs.",
+      "sources": [
+        {
+          "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+          "outlet": "solutiondemocratique.fr",
+          "title": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Veut refuser de signer les ordonnances qui priveraient le Parlement d'un débat, s'opposer au recours au 49.3 sauf urgence, et ne dissoudre l'Assemblée nationale qu'en cas de blocage du Parlement ou à la demande des citoyens.",
+      "sources": [
+        {
+          "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+          "outlet": "solutiondemocratique.fr",
+          "title": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose que chaque membre du Conseil constitutionnel soit approuvé par au moins trois cinquièmes des suffrages exprimés dans les commissions compétentes des deux assemblées.",
+      "sources": [
+        {
+          "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+          "outlet": "solutiondemocratique.fr",
+          "title": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
       "text": "Veut instaurer la démocratie directe par le référendum d'initiative citoyenne et une décentralisation donnant davantage de pouvoir aux citoyens et aux communes.",
       "sources": [
         {
@@ -58,5 +106,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-06"
+  "lastChecked": "2026-12-07"
 }

@@ -352,6 +352,24 @@
               "date": "2026-08-31"
             }
           ]
+        },
+        "fabien-roussel": {
+          "option": "smic-hausse",
+          "kind": "declaration",
+          "sources": [
+            {
+              "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076",
+              "outlet": "ICI",
+              "title": "\"Augmenter le SMIC à 2.200 euros brut\" : les propositions de Fabien Roussel en meeting à Avion, près de Lens",
+              "date": "2026-12-06"
+            },
+            {
+              "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html",
+              "outlet": "franceinfo",
+              "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+              "date": "2026-12-06"
+            }
+          ]
         }
       }
     },

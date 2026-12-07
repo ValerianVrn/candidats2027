@@ -48,7 +48,116 @@
   },
   "qualified2022": null,
   "parrainages": null,
-  "programme": [],
+  "programme": [
+    {
+      "theme": "travail",
+      "text": "Propose un Smic à 2 000 euros net, la revalorisation de toutes les allocations, une augmentation des salaires de 500 euros et leur indexation sur l'inflation.",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "travail",
+      "text": "Propose d'interdire les licenciements et de répartir le travail sur une semaine de 28 heures sans baisse de salaire.",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "retraites",
+      "text": "Propose la retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans conditions d'annuités.",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "logement",
+      "text": "Propose d'exproprier les logements vides, et de plafonner et geler les loyers.",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "economie",
+      "text": "Propose d'exproprier les secteurs stratégiques (énergie, transports, banques, santé) et les groupes bancaires, avec des prêts à taux zéro et la fin des agios.",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "immigration",
+      "text": "Propose la régularisation de tous les sans-papiers et la liberté de circulation et d'installation.",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose la fin de la Ve République, du Sénat et de la « figure présidentielle ».",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "defense",
+      "text": "Propose « pas un euro pour la guerre » et le « démantèlement de la machine de guerre française ».",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "theme": "education",
+      "text": "Propose un revenu étudiant à hauteur du Smic, financé par le patronat.",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  ],
   "meetings": [],
   "risques": [
     {
@@ -82,5 +191,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-06"
+  "lastChecked": "2026-12-07"
 }

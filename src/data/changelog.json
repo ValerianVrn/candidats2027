@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-07",
+    "summary": "Propositions ajoutées pour Raphaël Glucksmann, Fabien Roussel, Jean-Luc Mélenchon, Anasse Kazib et Clara Egger ; position de Fabien Roussel ajoutée au quiz ; réunions ajoutées pour Nathalie Arthaud et Jean-Luc Mélenchon.",
+    "changes": [
+      {
+        "candidate": "raphael-glucksmann",
+        "text": "Programme : propositions ajoutées sur la proportionnelle et l'article 49.3, et sur la hausse des salaires nets sous 4 000 euros, annoncées lors de son meeting du 6 décembre à Paris."
+      },
+      {
+        "candidate": "fabien-roussel",
+        "text": "Programme : Smic à 2 200 euros brut avec indexation sur l'inflation, et « 100 % Sécu », annoncés lors de son meeting du 6 décembre à Avion. Quiz : position ajoutée sur les salaires (hausse du Smic)."
+      },
+      {
+        "candidate": "jean-luc-melenchon",
+        "text": "Programme : droit de vote à 16 ans. Réunions : meeting en Martinique le 13 décembre 2026."
+      },
+      {
+        "candidate": "nathalie-arthaud",
+        "text": "Réunions : réunion publique à Angoulême le 3 décembre 2026."
+      },
+      {
+        "candidate": "anasse-kazib",
+        "text": "Programme : premières propositions ajoutées (salaires, temps de travail, retraites, logement, économie, immigration, institutions, défense, éducation) d'après son site de campagne."
+      },
+      {
+        "candidate": "clara-egger",
+        "text": "Programme : propositions ajoutées (référendum d'initiative citoyenne constitutionnel, budget soumis à référendum, ordonnances et 49.3, Conseil constitutionnel) d'après le programme de Solution démocratique."
+      },
+      {
+        "candidate": null,
+        "text": "Guide de l'électeur : sources officielles vérifiées, sans changement de contenu."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+        "outlet": "Public Sénat",
+        "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076",
+        "outlet": "ICI",
+        "title": "\"Augmenter le SMIC à 2.200 euros brut\" : les propositions de Fabien Roussel en meeting à Avion, près de Lens",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html",
+        "outlet": "franceinfo",
+        "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente/angouleme/il-va-falloir-reprendre-le-chemin-des-luttes-collectives-la-candidate-de-lutte-ouvriere-est-en-tournee-dans-le-sud-ouest-3461159.html",
+        "outlet": "France 3 Nouvelle-Aquitaine (franceinfo)",
+        "title": "\"Il va falloir reprendre le chemin des luttes collectives\" : la candidate de Lutte Ouvrière est en tournée dans le Sud-Ouest",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://anasse2027.fr/programme",
+        "outlet": "anasse2027.fr",
+        "title": "Programme — Anasse Kazib 2027",
+        "date": "2026-12-07"
+      },
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "outlet": "solutiondemocratique.fr",
+        "title": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "date": "2026-12-07"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "summary": "Émission du 7 décembre sur LCP et Public Sénat ajoutée ; propositions ajoutées pour Christian Collovati, Olivier Becht et Erwan Rohou ; réunion publique ajoutée pour Gabriel Attal.",
     "changes": [
