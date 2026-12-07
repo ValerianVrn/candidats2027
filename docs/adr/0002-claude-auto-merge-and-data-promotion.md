@@ -23,3 +23,11 @@ The owner does not want to review daily content updates, but keeps control of co
 - Content can go live without a human reading it, so accuracy relies on the guardrails, the wording rules in
   `CLAUDE.md`, the public correction channel and the public changelog.
 - A bad update is fixed by a new commit (revert), never by rewriting history.
+
+## Update (2026-12-07)
+
+The routine now runs unattended: the owner won't review it daily. The diff guard has no limit on the number of
+profiles, and it accepts additions to `parties.json`. Facts that would have waited for a review are left out instead,
+until two sources can be opened. What still needs the owner: deletions or renames, changes to existing parties, the
+election dates, `funding.json` and files outside the data. The routine removes those from its PR and lists them in
+its summary, rather than blocking the day's update.
