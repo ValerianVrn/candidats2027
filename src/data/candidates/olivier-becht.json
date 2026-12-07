@@ -45,8 +45,14 @@
   "programme": [
     {
       "theme": "securite",
-      "text": "Propose des « centres de redressement » encadrés par d'anciens militaires, où les délinquants travailleraient pour indemniser les victimes et suivraient une formation professionnelle.",
+      "text": "Propose de recruter 10 000 policiers supplémentaires, de créer des « centres de redressement » encadrés par des militaires, où les délinquants rembourseraient les dégâts et apprendraient un métier, et d'augmenter les places en prisons de haute sécurité.",
       "sources": [
+        {
+          "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/",
+          "outlet": "Site de campagne d'Olivier Becht",
+          "title": "La sécurité",
+          "date": "2026-12-06"
+        },
         {
           "url": "https://www.europe1.fr/politique/olivier-becht-propose-des-centres-de-redressement-encadres-par-danciens-militaires-pour-les-casseurs-1217156",
           "outlet": "Europe 1",
@@ -57,8 +63,14 @@
     },
     {
       "theme": "institutions",
-      "text": "Propose une réforme des institutions qu'il appelle « fédéralisme à la française ».",
+      "text": "Propose de reconnaître le vote blanc, d'instaurer un référendum d'initiative citoyenne et de permettre aux départements de fusionner en « Provinces », dans le cadre de ce qu'il appelle un « fédéralisme à la française ».",
       "sources": [
+        {
+          "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-democratique-territoriale/",
+          "outlet": "Site de campagne d'Olivier Becht",
+          "title": "Le pacte démocratique et territorial",
+          "date": "2026-12-06"
+        },
         {
           "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/je-suis-lucide-je-ne-suis-pas-le-favori-olivier-becht-depute-du-haut-rhin-declare-sa-candidature-a-l-election-presidentielle-3422486.html",
           "outlet": "France 3 Régions (franceinfo)",
@@ -68,19 +80,55 @@
       ]
     },
     {
-      "theme": "energie",
-      "text": "Annonce viser une énergie « 100 % propre, 100 % française ».",
+      "theme": "sante",
+      "text": "Veut qu'un médecin traitant et une pharmacie se trouvent à moins de trente minutes de chez soi, avec une consultation sous 48 heures, et un spécialiste à moins d'une heure, sous trois mois.",
       "sources": [
         {
-          "url": "https://becht2027.fr/",
+          "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sante/",
           "outlet": "Site de campagne d'Olivier Becht",
-          "title": "Olivier BECHT Président 2027",
-          "date": "2026-11-16"
+          "title": "La santé",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "travail",
+      "text": "Propose un « contrat unique » de travail, transférable d'un établissement à un autre, qui garantit un revenu jamais inférieur au salaire minimum.",
+      "sources": [
+        {
+          "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sociale/",
+          "outlet": "Site de campagne d'Olivier Becht",
+          "title": "La refondation sociale",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "energie",
+      "text": "Veut sortir des énergies fossiles grâce à un mix associant nucléaire, énergies renouvelables et stockage, et développer les carburants de synthèse.",
+      "sources": [
+        {
+          "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-energie/",
+          "outlet": "Site de campagne d'Olivier Becht",
+          "title": "L’énergie",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "societe",
+      "text": "Propose des allocations familiales dès le premier enfant et un réseau de crèches, de relais d'assistantes maternelles et de structures périscolaires gratuites.",
+      "sources": [
+        {
+          "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sociale/",
+          "outlet": "Site de campagne d'Olivier Becht",
+          "title": "La refondation sociale",
+          "date": "2026-12-06"
         }
       ]
     }
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-05"
+  "lastChecked": "2026-12-06"
 }
