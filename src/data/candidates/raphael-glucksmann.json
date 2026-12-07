@@ -56,6 +56,42 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "institutions",
+      "text": "Propose de faire voter la proportionnelle aux élections législatives avant toute dissolution de l'Assemblée nationale et de supprimer l'article 49.3.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+          "outlet": "Public Sénat",
+          "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "travail",
+      "text": "Propose d'augmenter de 85 à 150 euros par mois le salaire net des salariés qui gagnent moins de 4 000 euros, financé par une taxe sur les très gros héritages.",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.france24.com/fr/france/20261206-france-presidentielle-2027-premier-grand-meeting-raphael-glucksmann-fait-le-plein-et-rassure-son-camp",
+          "outlet": "France 24",
+          "title": "Pour son premier grand meeting, Raphaël Glucksmann fait le plein et rassure son camp",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "theme": "travail",
       "text": "Propose de porter le Smic à 1 700 euros net par mois et de baisser la CSG pour augmenter le salaire net.",
       "sources": [
@@ -175,6 +211,18 @@
           "outlet": "franceinfo",
           "title": "INFO FRANCEINFO. Raphaël Glucksmann va diffuser ce week-end un tract présentant dix propositions pour \"sortir de la crise\"",
           "date": "2026-11-14"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.france24.com/fr/france/20261206-france-presidentielle-2027-premier-grand-meeting-raphael-glucksmann-fait-le-plein-et-rassure-son-camp",
+          "outlet": "France 24",
+          "title": "Pour son premier grand meeting, Raphaël Glucksmann fait le plein et rassure son camp",
+          "date": "2026-12-06"
         }
       ]
     }
