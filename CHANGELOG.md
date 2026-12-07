@@ -7,6 +7,23 @@ Daily content updates are not listed here; they appear on the site's public "Jou
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-07
+
+### Changed
+
+- The daily routine runs unattended (owner's decision): no daily review any more. No limit on the number of
+  profiles per day; new parties can be added with two sources; status changes, procedures and removals wait until two
+  sources can be opened instead of waiting for the owner; changes the guard still blocks are removed from the day's
+  PR and listed in its summary; an open PR from a previous run is replaced, never stacked. Tests for the old
+  5-profile limit were removed with it.
+- AdSense switched off until the site re-applies (`PUBLIC_ADSENSE_*` removed from the production environments).
+
+### Changed
+
+- Daily routine: each candidate's official programme page is visited once a week (rotation by weekday), so
+  proposals published only on a campaign's own site are no longer missed (they were, e.g. Juan Branco's RIC and recall
+  of mandates, added on 2026-12-03 after an e-mail). New official domains go through a `needs-human` PR.
+
 ## [1.9.0] - 2026-11-29
 
 ### Changed

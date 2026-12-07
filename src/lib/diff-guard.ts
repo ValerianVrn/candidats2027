@@ -14,20 +14,20 @@ export interface GuardResult {
   reasons: string[];
 }
 
-export const MAX_CANDIDATE_FILES = 5;
-
 const DATA_PREFIX = 'src/data/';
 const PORTRAIT_PREFIX = 'src/assets/portraits/';
 /** Owner-only data (ADR 0006): never merged or deployed without the owner, even though it lives in src/data. */
 const OWNER_ONLY = [`${DATA_PREFIX}funding.json`];
 
 /**
- * @param onlyCheckDates paths whose only change is a `lastChecked` date: they don't count towards the
- *   candidate-file limit (the routine refreshes every profile's date daily).
+ * No limit on the number of profiles (owner's decision of 2026-12-07: the routine runs unattended). What still
+ * needs the owner: files outside the data, deletions or renames, changes to existing parties, the election dates
+ * and the contributions data.
+ * @param opts.partiesOnlyAdded true when parties.json only gains new parties (existing entries unchanged).
  */
 export function evaluateChanges(
   changes: readonly FileChange[],
-  onlyCheckDates: ReadonlySet<string> = new Set(),
+  opts: { partiesOnlyAdded?: boolean } = {},
 ): GuardResult {
   const reasons: string[] = [];
   for (const c of changes) {
@@ -35,14 +35,8 @@ export function evaluateChanges(
     if (!inData) reasons.push(`changes a file outside the data: ${c.path}`);
     if (c.status.startsWith('D') || c.status.startsWith('R')) reasons.push(`deletes or renames ${c.path}`);
   }
-  const candidateFiles = changes.filter(
-    (c) => c.path.startsWith(`${DATA_PREFIX}candidates/`) && !onlyCheckDates.has(c.path),
-  );
-  if (candidateFiles.length > MAX_CANDIDATE_FILES) {
-    reasons.push(`touches ${candidateFiles.length} candidate files (max ${MAX_CANDIDATE_FILES})`);
-  }
-  if (changes.some((c) => c.path === `${DATA_PREFIX}parties.json`)) {
-    reasons.push('changes parties.json (classification and main-cloud criterion)');
+  if (changes.some((c) => c.path === `${DATA_PREFIX}parties.json`) && !opts.partiesOnlyAdded) {
+    reasons.push('changes existing entries of parties.json (classification and main-cloud criterion)');
   }
   if (changes.some((c) => c.path === `${DATA_PREFIX}election.json`)) {
     reasons.push('changes election.json (official dates)');
@@ -88,6 +82,18 @@ export function differsOnlyByCheckDate(before: string, after: string): boolean {
     delete a.lastChecked;
     delete b.lastChecked;
     return JSON.stringify(a) === JSON.stringify(b);
+  } catch {
+    return false;
+  }
+}
+
+/** True when the new parties.json keeps every existing party unchanged and only adds new ones. */
+export function partiesOnlyAdded(before: string, after: string): boolean {
+  try {
+    const a = JSON.parse(before) as { id: string }[];
+    const b = JSON.parse(after) as { id: string }[];
+    const next = new Map(b.map((p) => [p.id, JSON.stringify(p)]));
+    return b.length > a.length && a.every((p) => next.get(p.id) === JSON.stringify(p));
   } catch {
     return false;
   }
