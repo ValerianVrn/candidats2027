@@ -149,7 +149,21 @@
       ]
     }
   ],
-  "meetings": [],
+  "meetings": [
+    {
+      "date": "2026-12-06",
+      "city": "Avion",
+      "title": "Premier meeting de campagne",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html",
+          "outlet": "franceinfo",
+          "title": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  ],
   "risques": [
     {
       "id": "enquete-pnf-assistant-parlementaire",
@@ -182,5 +196,5 @@
       "updatedAt": "2026-11-16"
     }
   ],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-04"
 }

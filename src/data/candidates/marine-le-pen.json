@@ -65,6 +65,24 @@
   },
   "programme": [
     {
+      "theme": "defense",
+      "text": "Promet, si elle est élue, de dénoncer la reconnaissance par la France d'un État de Palestine, tout en se disant favorable à deux États et à une reconnaissance lorsque cet État ne sera plus « à la main du Hamas ».",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+          "outlet": "LCP",
+          "title": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://fr.euronews.com/2026/12/03/marine-le-pen-promet-de-denoncer-la-reconnaissance-de-letat-palestinien-si-elle-est-elue-e",
+          "outlet": "Euronews",
+          "title": "Marine Le Pen promet de dénoncer la reconnaissance de l'État palestinien si elle est élue en 2027",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "theme": "economie",
       "text": "Propose pour les outre-mer une loi de programmation sur douze ans, votée dans les premiers mois du mandat, une réforme de l'octroi de mer pour qu'il ne vise plus les produits français et européens, et un « bouclier tarifaire » garantissant à chaque résident un aller-retour annuel vers l'Hexagone.",
       "sources": [
@@ -256,5 +274,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-04"
 }

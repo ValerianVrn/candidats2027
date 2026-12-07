@@ -50,6 +50,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "societe",
+      "text": "Propose d'organiser des états généraux du sport dès 2027, une loi d'orientation et de programmation 2028-2032 pour le droit à la pratique sportive et le remboursement de l'activité physique adaptée prescrite aux personnes malades ou en perte d'autonomie.",
+      "sources": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-dominique-de-villepin-un-candidat-qui-se-mouille-enfin-pour-le-sport",
+          "outlet": "Sud Radio",
+          "title": "Présidentielle 2027 : Dominique de Villepin, un candidat qui se mouille enfin pour le sport",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "theme": "retraites",
       "text": "Propose qu'aucune réforme des retraites ne soit adoptée sans commission d'experts et de citoyens, conférence sociale, convention citoyenne et débat parlementaire, avec un référendum en avril 2028.",
       "sources": [
@@ -173,5 +185,5 @@
       "updatedAt": "2026-11-16"
     }
   ],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-04"
 }
