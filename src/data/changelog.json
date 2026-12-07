@@ -1,5 +1,303 @@
 [
   {
+    "date": "2026-12-07",
+    "summary": "Propositions ajoutées pour Raphaël Glucksmann, Fabien Roussel, Jean-Luc Mélenchon, Anasse Kazib et Clara Egger ; position de Fabien Roussel ajoutée au quiz ; réunions ajoutées pour Nathalie Arthaud et Jean-Luc Mélenchon.",
+    "changes": [
+      {
+        "candidate": "raphael-glucksmann",
+        "text": "Programme : propositions ajoutées sur la proportionnelle et l'article 49.3, et sur la hausse des salaires nets sous 4 000 euros, annoncées lors de son meeting du 6 décembre à Paris."
+      },
+      {
+        "candidate": "fabien-roussel",
+        "text": "Programme : Smic à 2 200 euros brut avec indexation sur l'inflation, et « 100 % Sécu », annoncés lors de son meeting du 6 décembre à Avion. Quiz : position ajoutée sur les salaires (hausse du Smic)."
+      },
+      {
+        "candidate": "jean-luc-melenchon",
+        "text": "Programme : droit de vote à 16 ans. Réunions : meeting en Martinique le 13 décembre 2026."
+      },
+      {
+        "candidate": "nathalie-arthaud",
+        "text": "Réunions : réunion publique à Angoulême le 3 décembre 2026."
+      },
+      {
+        "candidate": "anasse-kazib",
+        "text": "Programme : premières propositions ajoutées (salaires, temps de travail, retraites, logement, économie, immigration, institutions, défense, éducation) d'après son site de campagne."
+      },
+      {
+        "candidate": "clara-egger",
+        "text": "Programme : propositions ajoutées (référendum d'initiative citoyenne constitutionnel, budget soumis à référendum, ordonnances et 49.3, Conseil constitutionnel) d'après le programme de Solution démocratique."
+      },
+      {
+        "candidate": null,
+        "text": "Guide de l'électeur : sources officielles vérifiées, sans changement de contenu."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+        "outlet": "Public Sénat",
+        "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076",
+        "outlet": "ICI",
+        "title": "\"Augmenter le SMIC à 2.200 euros brut\" : les propositions de Fabien Roussel en meeting à Avion, près de Lens",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html",
+        "outlet": "franceinfo",
+        "title": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente/angouleme/il-va-falloir-reprendre-le-chemin-des-luttes-collectives-la-candidate-de-lutte-ouvriere-est-en-tournee-dans-le-sud-ouest-3461159.html",
+        "outlet": "France 3 Nouvelle-Aquitaine (franceinfo)",
+        "title": "\"Il va falloir reprendre le chemin des luttes collectives\" : la candidate de Lutte Ouvrière est en tournée dans le Sud-Ouest",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://anasse2027.fr/programme",
+        "outlet": "anasse2027.fr",
+        "title": "Programme — Anasse Kazib 2027",
+        "date": "2026-12-07"
+      },
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "outlet": "solutiondemocratique.fr",
+        "title": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "date": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "summary": "Émission du 7 décembre sur LCP et Public Sénat ajoutée ; propositions ajoutées pour Christian Collovati, Olivier Becht et Erwan Rohou ; réunion publique ajoutée pour Gabriel Attal.",
+    "changes": [
+      {
+        "candidate": null,
+        "text": "Émissions : « Les candidats face à la presse présidentielle », le 7 décembre 2026 à 9 h 30 sur LCP et Public Sénat, avec Édouard Philippe, Dominique de Villepin, Gabriel Attal, Raphaël Glucksmann, Éric Zemmour, Bruno Retailleau, Marine Le Pen et Jean-Luc Mélenchon."
+      },
+      {
+        "candidate": "christian-collovati",
+        "text": "Programme : propositions ajoutées ou précisées (institutions, immigration, justice, temps de travail, retraites, Europe, logement) d'après son site de campagne."
+      },
+      {
+        "candidate": "olivier-becht",
+        "text": "Programme : propositions ajoutées ou précisées (sécurité, institutions, santé, travail, énergie, famille) d'après son site de campagne."
+      },
+      {
+        "candidate": "erwan-rohou",
+        "text": "Programme : premières propositions ajoutées (environnement, énergie, agriculture, institutions, retraites) d'après le projet 2027 du Mouvement écologiste indépendant."
+      },
+      {
+        "candidate": "gabriel-attal",
+        "text": "Réunions : réunion publique à Granville le 10 décembre 2026."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pro.publicsenat.fr/actualites/presidentielle-2027-une-matinee-de-debats-avec-les-candidats-et-l-app-lundi-7-decembre-en-direct-sur-les-chaines-parlementaires-1156e-02e48.html",
+        "outlet": "Public Sénat",
+        "title": "Evénement : Les candidats face à la presse présidentielle - Lundi 7 décembre en direct sur les chaînes parlementaires",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027, les candidats face aux journalistes de la presse présidentielle",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+        "outlet": "Site de campagne de Christian Collovati",
+        "title": "Election présidentielle 2027",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/",
+        "outlet": "Site de campagne d'Olivier Becht",
+        "title": "Les 5 refondations",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "outlet": "Mouvement écologiste indépendant (site officiel)",
+        "title": "Projet politique du MEI pour 2027",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.ici.fr/normandie/manche-50/granville/election-presidentielle-gabriel-attal-attendu-dans-le-sud-manche-jeudi-10-decembre-1314334",
+        "outlet": "ICI",
+        "title": "Élection présidentielle : Gabriel Attal attendu dans le sud-Manche jeudi 10 décembre",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "summary": "Enquête sur les statuettes visant Dominique de Villepin classée sans suite ; débat du 4 décembre sur l'intelligence artificielle ajouté ; proposition précisée pour Nicolas Dupont-Aignan.",
+    "changes": [
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Procédures : l'enquête préliminaire du parquet national financier sur les statuettes a été classée sans suite le 4 décembre 2026 (procédure close)."
+      },
+      {
+        "candidate": null,
+        "text": "Débats : débat sur l'intelligence artificielle diffusé sur BFMTV le 4 décembre 2026, avec Marine Le Pen, Édouard Philippe, Raphaël Glucksmann, Gabriel Attal et Bruno Retailleau."
+      },
+      {
+        "candidate": "nicolas-dupont-aignan",
+        "text": "Programme : proposition sur l'immigration précisée (suppression de l'AME, référendum sur le droit du sol, sortie de l'espace Schengen) d'après le site officiel de Debout la France."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ici.fr/ile-de-france/paris-75/paris/statuettes-recues-au-quai-d-orsay-l-enquete-preliminaire-visant-dominique-de-villepin-classee-sans-suite-7348096",
+        "outlet": "ICI",
+        "title": "Statuettes reçues au Quai d'Orsay : l'enquête préliminaire visant Dominique de Villepin classée sans suite",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.sudradio.fr/societe/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-classee-sans-suite",
+        "outlet": "Sud Radio",
+        "title": "La justice classe sans suite l'enquête sur les statuettes de Dominique de Villepin",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+        "outlet": "LCP",
+        "title": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/04/frances-ai-crossroads-what-is-at-stake-ahead-of-2027-presidential-elections",
+        "outlet": "Euronews",
+        "title": "France's AI crossroads: What is at stake ahead of 2027 presidential elections?",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "outlet": "Debout la France (site officiel)",
+        "title": "Immigration et assimilation",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "summary": "Karim Bouamrane retire sa candidature ; propositions ajoutées pour Marine Le Pen, Dominique de Villepin, Juan Branco et Natacha Polony ; réunions ajoutées pour Fabien Roussel, Édouard Philippe et Bruno Retailleau.",
+    "changes": [
+      {
+        "candidate": "karim-bouamrane",
+        "text": "Statut passé à « Retiré » : le 3 décembre 2026, sur BFMTV, Karim Bouamrane a annoncé le retrait de sa candidature et son soutien à Raphaël Glucksmann."
+      },
+      {
+        "candidate": "marine-le-pen",
+        "text": "Programme : ajout de l'engagement de dénoncer la reconnaissance par la France d'un État de Palestine, annoncé le 3 décembre 2026."
+      },
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Programme : ajout de propositions sur le sport présentées le 3 décembre 2026."
+      },
+      {
+        "candidate": "juan-branco",
+        "text": "Programme : ajout de quatre propositions (référendums sur l'Union européenne et l'OTAN, livraisons d'armes à l'Ukraine, études universitaires, suppression de taxes) d'après le projet publié sur le site officiel des Ruches."
+      },
+      {
+        "candidate": "natacha-polony",
+        "text": "Programme : ajout de propositions sur la corruption et les conflits d'intérêts, d'après son site officiel."
+      },
+      {
+        "candidate": "fabien-roussel",
+        "text": "Réunions : premier meeting de campagne annoncé le 6 décembre 2026 à Avion."
+      },
+      {
+        "candidate": "edouard-philippe",
+        "text": "Réunions : meeting du 3 décembre 2026 au Palais des Congrès d’Ajaccio."
+      },
+      {
+        "candidate": "bruno-retailleau",
+        "text": "Réunions : rencontre avec les électeurs annoncée le 14 décembre 2026 à Nuillé-sur-Vicoin (Mayenne)."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann",
+        "outlet": "Public Sénat",
+        "title": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+        "outlet": "LCP",
+        "title": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://fr.euronews.com/2026/12/03/marine-le-pen-promet-de-denoncer-la-reconnaissance-de-letat-palestinien-si-elle-est-elue-e",
+        "outlet": "Euronews",
+        "title": "Marine Le Pen promet de dénoncer la reconnaissance de l'État palestinien si elle est élue en 2027",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-dominique-de-villepin-un-candidat-qui-se-mouille-enfin-pour-le-sport",
+        "outlet": "Sud Radio",
+        "title": "Présidentielle 2027 : Dominique de Villepin, un candidat qui se mouille enfin pour le sport",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://ruches.org/le-projet#sec-souverainete",
+        "outlet": "Les Ruches (site officiel)",
+        "title": "Le projet",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://natachapolony2027.fr/natacha-polony/ma-vision",
+        "outlet": "Natacha Polony 2027 (site officiel)",
+        "title": "Ma vision pour la France",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html",
+        "outlet": "franceinfo",
+        "title": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.ici.fr/corse/corse-du-sud-2a/ajaccio/presidentielle-malgre-la-percee-de-david-lisnard-edouard-philippe-ecarte-sur-ici-l-hypothese-d-un-retrait-9297136",
+        "outlet": "ICI Corse RCFM",
+        "title": "Présidentielle : malgré la percée de David Lisnard, Edouard Philippe écarte sur ICI l’hypothèse d’un retrait",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/presidentielle-2027-edouard-philippe-et-bruno-retailleau-viennent-faire-campagne-en-mayenne-8559202",
+        "outlet": "ICI Mayenne",
+        "title": "Présidentielle 2027 : Édouard Philippe et Bruno Retailleau viennent faire campagne en Mayenne",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "summary": "Bruno Le Maire est indiqué comme ayant renoncé à une candidature et une proposition de Gabriel Attal est ajoutée à sa fiche ; une proposition est ajoutée au programme de Juan Branco.",
     "changes": [

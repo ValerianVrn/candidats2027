@@ -160,6 +160,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-14",
+      "city": "Nuillé-sur-Vicoin",
+      "title": "Rencontre avec les électeurs à la salle des fêtes",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/presidentielle-2027-edouard-philippe-et-bruno-retailleau-viennent-faire-campagne-en-mayenne-8559202",
+          "outlet": "ICI Mayenne",
+          "title": "Présidentielle 2027 : Édouard Philippe et Bruno Retailleau viennent faire campagne en Mayenne",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "city": "Bressuire",
       "title": "Réunion publique",
@@ -229,5 +242,5 @@
       "updatedAt": "2026-12-02"
     }
   ],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-07"
 }

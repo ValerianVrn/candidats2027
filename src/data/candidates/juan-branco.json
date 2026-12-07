@@ -44,6 +44,54 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "europe",
+      "text": "Propose des référendums sur la sortie de l'Union européenne, de l'euro, du Conseil de l'Europe et/ou de l'espace Schengen, ainsi que sur la sortie de l'OTAN (commandement intégré ou traité).",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-souverainete",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "theme": "defense",
+      "text": "Propose l'arrêt des livraisons d'armes à l'Ukraine.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-exterieur",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "theme": "education",
+      "text": "Propose de rétablir la gratuité réelle des études universitaires pour tout résident français et de mettre fin à Parcoursup.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-instruction",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "theme": "fiscalite",
+      "text": "Propose de supprimer 267 taxes, dont 117 taxes sans rendement connu.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-economie",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Propose un référendum, fondé sur l'article 11 de la Constitution, pour créer un référendum d'initiative citoyenne (RIC) en toutes matières et instaurer le principe du mandat révocable à toute échelle.",
       "sources": [
@@ -113,5 +161,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-07"
 }

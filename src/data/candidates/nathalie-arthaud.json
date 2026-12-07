@@ -146,6 +146,19 @@
       ]
     },
     {
+      "date": "2026-12-03",
+      "city": "Angoulême",
+      "title": "Réunion publique",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente/angouleme/il-va-falloir-reprendre-le-chemin-des-luttes-collectives-la-candidate-de-lutte-ouvriere-est-en-tournee-dans-le-sud-ouest-3461159.html",
+          "outlet": "France 3 Nouvelle-Aquitaine (franceinfo)",
+          "title": "\"Il va falloir reprendre le chemin des luttes collectives\" : la candidate de Lutte Ouvrière est en tournée dans le Sud-Ouest",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
       "date": "2026-11-25",
       "city": "Perpignan",
       "title": "Réunion publique",
@@ -173,5 +186,5 @@
     }
   ],
   "risques": [],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-07"
 }

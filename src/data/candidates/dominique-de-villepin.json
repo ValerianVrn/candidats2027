@@ -50,6 +50,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "societe",
+      "text": "Propose d'organiser des états généraux du sport dès 2027, une loi d'orientation et de programmation 2028-2032 pour le droit à la pratique sportive et le remboursement de l'activité physique adaptée prescrite aux personnes malades ou en perte d'autonomie.",
+      "sources": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-dominique-de-villepin-un-candidat-qui-se-mouille-enfin-pour-le-sport",
+          "outlet": "Sud Radio",
+          "title": "Présidentielle 2027 : Dominique de Villepin, un candidat qui se mouille enfin pour le sport",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "theme": "retraites",
       "text": "Propose qu'aucune réforme des retraites ne soit adoptée sans commission d'experts et de citoyens, conférence sociale, convention citoyenne et débat parlementaire, avec un référendum en avril 2028.",
       "sources": [
@@ -151,11 +163,11 @@
     {
       "id": "affaire-des-statuettes",
       "nature": "judiciaire",
-      "active": true,
+      "active": false,
       "title": "Affaire des statuettes",
-      "statutJuridique": "Visé par une enquête préliminaire du parquet national financier, ouverte le 19 mai 2026 pour recel de détournement de fonds publics ; entendu en audition libre à la mi-juillet 2026",
-      "resume": "L'enquête porte sur une statuette et un buste offerts à Dominique de Villepin lorsqu'il était ministre des Affaires étrangères (2002-2004), puis conservés. Il a reconnu une « erreur », a rendu les objets au Quai d'Orsay fin avril 2026 et conteste toute contrepartie.",
-      "impact": "Les sources citées ne font état d'aucun effet sur la possibilité de se présenter à ce stade.",
+      "statutJuridique": "Enquête préliminaire du parquet national financier (ouverte le 19 mai 2026 pour recel de détournement de fonds publics) classée sans suite le 4 décembre 2026",
+      "resume": "L'enquête portait sur une statuette et un buste offerts à Dominique de Villepin lorsqu'il était ministre des Affaires étrangères (2002-2004), puis conservés. Il a reconnu une « erreur », a rendu les objets au Quai d'Orsay fin avril 2026 et conteste toute contrepartie. Le 4 décembre 2026, le parquet national financier a annoncé le classement sans suite : selon lui, aucune infraction n'était « susceptible d'être caractérisée avec une force probante suffisante », et les faits, portés à la connaissance de la justice en 2011, étaient prescrits.",
+      "impact": "Procédure close ; les sources citées ne font état d'aucun effet sur la possibilité de se présenter.",
       "sources": [
         {
           "url": "https://www.cnews.fr/france/2026-05-20/dominique-de-villepin-ce-que-lon-sait-de-laffaire-des-statuettes-dans-laquelle",
@@ -168,10 +180,22 @@
           "outlet": "franceinfo",
           "title": "Affaire des statuettes : Dominique de Villepin a été entendu en audition libre mi-juillet",
           "date": "2026-07-27"
+        },
+        {
+          "url": "https://www.ici.fr/ile-de-france/paris-75/paris/statuettes-recues-au-quai-d-orsay-l-enquete-preliminaire-visant-dominique-de-villepin-classee-sans-suite-7348096",
+          "outlet": "ICI",
+          "title": "Statuettes reçues au Quai d'Orsay : l'enquête préliminaire visant Dominique de Villepin classée sans suite",
+          "date": "2026-12-04"
+        },
+        {
+          "url": "https://www.sudradio.fr/societe/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-classee-sans-suite",
+          "outlet": "Sud Radio",
+          "title": "La justice classe sans suite l'enquête sur les statuettes de Dominique de Villepin",
+          "date": "2026-12-04"
         }
       ],
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-05"
     }
   ],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-07"
 }

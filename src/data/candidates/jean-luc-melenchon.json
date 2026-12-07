@@ -59,6 +59,24 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "institutions",
+      "text": "Propose d'instaurer le droit de vote à 16 ans.",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/entrez-en-etat-d-alerte-electorale-au-havre-jean-luc-melenchon-defend-la-jeunesse-et-l-ecologie-et-s-attaque-a-edouard-philippe-3461495.html",
+          "outlet": "France 3 Normandie (franceinfo)",
+          "title": "\"Entrez en état d'alerte électorale !\" : au Havre, Jean-Luc Mélenchon défend la jeunesse et l'écologie… et s'attaque à Édouard Philippe",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "theme": "defense",
       "text": "Veut engager dès son élection des discussions avec la Chine : « Nous ne voulons pas de guerre avec la Chine ».",
       "sources": [
@@ -169,6 +187,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-13",
+      "city": "Martinique",
+      "title": "Meeting de campagne",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "city": "Le Havre",
       "title": "Meeting de campagne",
@@ -246,5 +277,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-07"
 }

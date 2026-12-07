@@ -41,5 +41,72 @@
         "date": "2026-11-16"
       }
     ]
+  },
+  {
+    "id": "debat-bfmtv-ia-2026-12-04",
+    "kind": "debat",
+    "date": "2026-12-04",
+    "time": null,
+    "title": "Débat sur l'intelligence artificielle",
+    "channels": ["BFMTV"],
+    "summary": "Débat consacré à l'intelligence artificielle (fonction publique, modèle social, souveraineté technologique européenne, régulation).",
+    "participants": [
+      "marine-le-pen",
+      "edouard-philippe",
+      "raphael-glucksmann",
+      "gabriel-attal",
+      "bruno-retailleau"
+    ],
+    "absents": [],
+    "replayUrl": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+        "outlet": "LCP",
+        "title": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/04/frances-ai-crossroads-what-is-at-stake-ahead-of-2027-presidential-elections",
+        "outlet": "Euronews",
+        "title": "France's AI crossroads: What is at stake ahead of 2027 presidential elections?",
+        "date": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "emission-lcp-public-senat-app-2026-12-07",
+    "kind": "emission",
+    "date": "2026-12-07",
+    "time": "09:30",
+    "title": "Les candidats face à la presse présidentielle",
+    "channels": ["LCP", "Public Sénat"],
+    "summary": "Grand oral sur la liberté d'informer : chaque candidat s'exprime à tour de rôle pendant vingt minutes avec les journalistes de l'Association de la presse présidentielle.",
+    "participants": [
+      "edouard-philippe",
+      "dominique-de-villepin",
+      "gabriel-attal",
+      "raphael-glucksmann",
+      "eric-zemmour",
+      "bruno-retailleau",
+      "marine-le-pen",
+      "jean-luc-melenchon"
+    ],
+    "absents": [],
+    "replayUrl": null,
+    "sources": [
+      {
+        "url": "https://pro.publicsenat.fr/actualites/presidentielle-2027-une-matinee-de-debats-avec-les-candidats-et-l-app-lundi-7-decembre-en-direct-sur-les-chaines-parlementaires-1156e-02e48.html",
+        "outlet": "Public Sénat",
+        "title": "Evénement : Les candidats face à la presse présidentielle - Lundi 7 décembre en direct sur les chaînes parlementaires",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027, les candidats face aux journalistes de la presse présidentielle",
+        "date": "2026-12-06"
+      }
+    ]
   }
 ]
