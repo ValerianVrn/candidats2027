@@ -7,6 +7,8 @@ Daily content updates are not listed here; they appear on the site's public "Jou
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-07
+
 ### Changed
 
 - The daily routine runs unattended (owner's decision): no daily review any more. No limit on the number of
