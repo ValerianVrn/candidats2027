@@ -43,8 +43,69 @@
       }
     ]
   },
-  "programme": [],
+  "programme": [
+    {
+      "theme": "ecologie",
+      "text": "Propose de créer un Défenseur de l'environnement, institution indépendante chargée d'alerter, de conseiller et d'intervenir lorsque des décisions publiques menacent gravement l'environnement.",
+      "sources": [
+        {
+          "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+          "outlet": "Mouvement écologiste indépendant (site officiel)",
+          "title": "Projet politique du MEI pour 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "energie",
+      "text": "Veut faire de la sobriété énergétique et de la rénovation des bâtiments des priorités, et conserver des capacités de production pilotables et décarbonées, dont le nucléaire « à condition que les exigences de sûreté restent absolues ».",
+      "sources": [
+        {
+          "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+          "outlet": "Mouvement écologiste indépendant (site officiel)",
+          "title": "Projet politique du MEI pour 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "agriculture",
+      "text": "Propose une protection renforcée des terres agricoles, notamment autour des villes, et de relancer le maraîchage périurbain et les circuits courts.",
+      "sources": [
+        {
+          "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+          "outlet": "Mouvement écologiste indépendant (site officiel)",
+          "title": "Projet politique du MEI pour 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose une représentation davantage proportionnelle dans les assemblées et un référendum d'initiative citoyenne.",
+      "sources": [
+        {
+          "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+          "outlet": "Mouvement écologiste indépendant (site officiel)",
+          "title": "Projet politique du MEI pour 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "retraites",
+      "text": "Veut préserver le système de retraite par répartition.",
+      "sources": [
+        {
+          "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+          "outlet": "Mouvement écologiste indépendant (site officiel)",
+          "title": "Projet politique du MEI pour 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-03"
+  "lastChecked": "2026-12-07"
 }
