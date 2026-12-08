@@ -74,7 +74,21 @@
       ]
     }
   ],
-  "meetings": [],
+  "meetings": [
+    {
+      "date": "2026-11-28",
+      "city": "Toulouse",
+      "title": "Meeting de campagne avec Dieudonné",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-etat-voulait-nous-faire-taire-dieudonne-et-francis-lalanne-font-plier-le-prefet-devant-la-justice-3459047.html",
+          "outlet": "France 3 Occitanie (franceinfo)",
+          "title": "\"L'État voulait nous faire taire\" : Dieudonné et Francis Lalanne font plier le préfet devant la justice",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  ],
   "risques": [],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }

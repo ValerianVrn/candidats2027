@@ -37,8 +37,45 @@
   },
   "qualified2022": null,
   "parrainages": null,
-  "programme": [],
+  "programme": [
+    {
+      "theme": "travail",
+      "text": "Propose l'interdiction de tous les licenciements et le partage du temps de travail sans perte de salaire.",
+      "sources": [
+        {
+          "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+          "outlet": "NPA-Révolutionnaires",
+          "title": "Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre [vidéo et texte]",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "theme": "economie",
+      "text": "Propose l'expropriation des grands groupes capitalistes, sans indemnité ni rachat.",
+      "sources": [
+        {
+          "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+          "outlet": "NPA-Révolutionnaires",
+          "title": "Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre [vidéo et texte]",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "theme": "immigration",
+      "text": "Défend l'égalité des droits entre Français et étrangers et la liberté de circulation et d'installation.",
+      "sources": [
+        {
+          "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+          "outlet": "NPA-Révolutionnaires",
+          "title": "Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre [vidéo et texte]",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }

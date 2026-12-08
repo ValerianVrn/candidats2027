@@ -187,6 +187,32 @@
   ],
   "meetings": [
     {
+      "date": "2027-01-09",
+      "city": "Montpellier",
+      "title": "Meeting de campagne",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/entrez-en-etat-d-alerte-electorale-au-havre-jean-luc-melenchon-defend-la-jeunesse-et-l-ecologie-et-s-attaque-a-edouard-philippe-3461495.html",
+          "outlet": "France 3 Normandie (franceinfo)",
+          "title": "\"Entrez en état d'alerte électorale !\" : au Havre, Jean-Luc Mélenchon défend la jeunesse et l'écologie… et s'attaque à Édouard Philippe",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "city": "Guadeloupe",
+      "title": "Meeting de campagne",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/entrez-en-etat-d-alerte-electorale-au-havre-jean-luc-melenchon-defend-la-jeunesse-et-l-ecologie-et-s-attaque-a-edouard-philippe-3461495.html",
+          "outlet": "France 3 Normandie (franceinfo)",
+          "title": "\"Entrez en état d'alerte électorale !\" : au Havre, Jean-Luc Mélenchon défend la jeunesse et l'écologie… et s'attaque à Édouard Philippe",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "city": "Martinique",
       "title": "Meeting de campagne",
@@ -277,5 +303,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }
