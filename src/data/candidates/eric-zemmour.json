@@ -65,6 +65,18 @@
   },
   "programme": [
     {
+      "theme": "institutions",
+      "text": "Propose la « privatisation totale » de l'audiovisuel public.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee",
+          "outlet": "LCP",
+          "title": "Presse présidentielle: ce qu'il faut retenir du grand oral des candidats à l'Elysée",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
       "theme": "fiscalite",
       "text": "Propose de supprimer les droits de succession.",
       "sources": [
@@ -232,5 +244,5 @@
       "updatedAt": "2026-11-28"
     }
   ],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }
