@@ -92,6 +92,24 @@
       ]
     },
     {
+      "theme": "economie",
+      "text": "Veut proclamer un « état d'urgence industrielle » et engager un « bras de fer » avec Pékin.",
+      "sources": [
+        {
+          "url": "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting",
+          "outlet": "Euronews",
+          "title": "\"Notre ennemi, c'est le capitalisme algorithmique\", affirme Raphaël Glucksmann lors de son meeting à Paris",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
+          "outlet": "France 24",
+          "title": "\"Toute l'Europe tombera\" : à son meeting, Glucksmann alerte sur une victoire de l'extrême droite",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "theme": "travail",
       "text": "Propose de porter le Smic à 1 700 euros net par mois et de baisser la CSG pour augmenter le salaire net.",
       "sources": [

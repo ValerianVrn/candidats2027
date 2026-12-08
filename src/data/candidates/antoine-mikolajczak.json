@@ -19,7 +19,9 @@
     }
   ],
   "party": "equinoxe",
-  "officialDomains": ["parti-equinoxe.fr"],
+  "officialDomains": [
+    "parti-equinoxe.fr"
+  ],
   "role": "Ingénieur, candidat désigné par les adhérents d'Équinoxe",
   "portrait": null,
   "declaration": {
@@ -45,6 +47,42 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "sante",
+      "text": "Propose une taxe « santé » sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés identifiés par le Nutri-Score, rendu obligatoire.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/le-projet/",
+          "outlet": "Équinoxe",
+          "title": "Parti Équinoxe - Programme 2027",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "theme": "sante",
+      "text": "Propose de généraliser le contrat d'engagement de service public à tous les étudiants en médecine et de conditionner l'installation des médecins libéraux aux besoins prioritaires de chaque territoire.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/le-projet/",
+          "outlet": "Équinoxe",
+          "title": "Parti Équinoxe - Programme 2027",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose de limiter à deux le nombre de mandats pour une même fonction, sauf pour les maires des petites communes, de punir les manquements graves à la probité par l'inéligibilité définitive et de créer un parquet indépendant du ministère de la Justice.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/le-projet/",
+          "outlet": "Équinoxe",
+          "title": "Parti Équinoxe - Programme 2027",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Propose de réduire les pouvoirs du président, d'élire les députés à la proportionnelle et de tirer au sort les sénateurs parmi les élus locaux.",
       "sources": [
@@ -58,13 +96,13 @@
     },
     {
       "theme": "ecologie",
-      "text": "Propose une taxe carbone dont 80 % des recettes seraient redistribuées aux ménages.",
+      "text": "Propose une taxe carbone visant au moins 100 euros par tonne de CO2 en 2030, dont 80 % des recettes seraient redistribuées aux ménages.",
       "sources": [
         {
           "url": "https://parti-equinoxe.fr/le-projet/",
           "outlet": "Équinoxe",
-          "title": "Le projet",
-          "date": "2026-11-16"
+          "title": "Parti Équinoxe - Programme 2027",
+          "date": "2026-12-08"
         }
       ]
     },

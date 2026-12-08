@@ -25,7 +25,9 @@
     }
   ],
   "party": "rassemblement-national",
-  "officialDomains": ["rassemblementnational.fr"],
+  "officialDomains": [
+    "rassemblementnational.fr"
+  ],
   "qualified2022": {
     "sources": [
       {
@@ -64,6 +66,18 @@
     ]
   },
   "programme": [
+    {
+      "theme": "europe",
+      "text": "Propose une « alliance » entre la France, l'Italie et l'Espagne pour mener « une grande réforme politique » de l'Union européenne.",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html",
+          "outlet": "franceinfo",
+          "title": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+          "date": "2026-12-06"
+        }
+      ]
+    },
     {
       "theme": "defense",
       "text": "Promet, si elle est élue, de dénoncer la reconnaissance par la France d'un État de Palestine, tout en se disant favorable à deux États et à une reconnaissance lorsque cet État ne sera plus « à la main du Hamas ».",
