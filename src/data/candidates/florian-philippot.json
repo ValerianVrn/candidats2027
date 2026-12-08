@@ -60,9 +60,45 @@
           "date": "2026-05-09"
         }
       ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose de créer le référendum d'initiative citoyenne sur tout sujet, de l'inscrire dans la Constitution et de ne permettre la révision de la Constitution que par référendum.",
+      "sources": [
+        {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "outlet": "Les Patriotes",
+          "title": "Grandes orientations pour un projet patriote + le Frexit en 10 questions",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "theme": "energie",
+      "text": "Propose de quitter le marché européen de l'électricité, de rétablir le monopole public national d'EDF et d'instaurer un moratoire total et définitif sur les éoliennes.",
+      "sources": [
+        {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "outlet": "Les Patriotes",
+          "title": "Grandes orientations pour un projet patriote + le Frexit en 10 questions",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "theme": "agriculture",
+      "text": "Propose de remplacer la politique agricole commune par une « Politique agricole française » fondée sur les circuits courts et la qualité.",
+      "sources": [
+        {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "outlet": "Les Patriotes",
+          "title": "Grandes orientations pour un projet patriote + le Frexit en 10 questions",
+          "date": "2026-12-08"
+        }
+      ]
     }
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }

@@ -19,9 +19,7 @@
     }
   ],
   "party": "la-france-insoumise",
-  "officialDomains": [
-    "melenchon2027.fr"
-  ],
+  "officialDomains": ["melenchon2027.fr"],
   "role": "Fondateur de La France insoumise",
   "portrait": {
     "file": "jean-luc-melenchon.jpg",
@@ -305,5 +303,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }

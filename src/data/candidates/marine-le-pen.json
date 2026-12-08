@@ -25,9 +25,7 @@
     }
   ],
   "party": "rassemblement-national",
-  "officialDomains": [
-    "rassemblementnational.fr"
-  ],
+  "officialDomains": ["rassemblementnational.fr"],
   "qualified2022": {
     "sources": [
       {
@@ -288,5 +286,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }

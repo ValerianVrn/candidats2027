@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-08",
+    "summary": "Propositions ajoutées pour Marine Le Pen, Raphaël Glucksmann, Dominique de Villepin, Éric Zemmour, Florian Philippot, Antoine Mikolajczak et Selma Labib ; réunions ajoutées pour Jean-Luc Mélenchon et Francis Lalanne ; proposition de débat entre les candidats de la droite et du centre ajoutée.",
+    "changes": [
+      {
+        "candidate": "marine-le-pen",
+        "text": "Programme : « alliance » entre la France, l'Italie et l'Espagne pour une « grande réforme politique » de l'Union européenne."
+      },
+      {
+        "candidate": "raphael-glucksmann",
+        "text": "Programme : « état d'urgence industrielle » et « bras de fer » avec Pékin, annoncés lors de son meeting du 6 décembre à Paris."
+      },
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Programme : « bourse d'autonomie » de 400 euros par mois pour les 18-25 ans ; vote obligatoire sans sanction et nouvelles élections si le vote blanc atteint 50 %."
+      },
+      {
+        "candidate": "eric-zemmour",
+        "text": "Programme : « privatisation totale » de l'audiovisuel public, réaffirmée le 7 décembre."
+      },
+      {
+        "candidate": "florian-philippot",
+        "text": "Programme : propositions ajoutées (référendum d'initiative citoyenne, électricité et éoliennes, politique agricole) d'après le projet des Patriotes."
+      },
+      {
+        "candidate": "antoine-mikolajczak",
+        "text": "Programme : propositions ajoutées (taxe « santé », installation des médecins, limitation des mandats, parquet indépendant) et taxe carbone précisée, d'après le programme d'Équinoxe."
+      },
+      {
+        "candidate": "selma-labib",
+        "text": "Programme : premières propositions ajoutées (licenciements, expropriation des grands groupes, droits des étrangers) d'après son discours de lancement de campagne."
+      },
+      {
+        "candidate": "jean-luc-melenchon",
+        "text": "Réunions : meetings en Guadeloupe le 17 décembre 2026 et à Montpellier le 9 janvier 2027."
+      },
+      {
+        "candidate": "francis-lalanne",
+        "text": "Réunions : meeting de campagne à Toulouse le 28 novembre 2026."
+      },
+      {
+        "candidate": null,
+        "text": "Primaire de la droite et du centre : proposition de 187 parlementaires d'un débat entre les quatre candidats, évoqué pour le 12 janvier 2027, acceptée par Édouard Philippe, Gabriel Attal et Bruno Retailleau."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html",
+        "outlet": "franceinfo",
+        "title": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting",
+        "outlet": "Euronews",
+        "title": "\"Notre ennemi, c'est le capitalisme algorithmique\", affirme Raphaël Glucksmann lors de son meeting à Paris",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
+        "outlet": "franceinfo",
+        "title": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee",
+        "outlet": "LCP",
+        "title": "Presse présidentielle: ce qu'il faut retenir du grand oral des candidats à l'Elysée",
+        "date": "2026-12-07"
+      },
+      {
+        "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/entrez-en-etat-d-alerte-electorale-au-havre-jean-luc-melenchon-defend-la-jeunesse-et-l-ecologie-et-s-attaque-a-edouard-philippe-3461495.html",
+        "outlet": "France 3 Normandie (franceinfo)",
+        "title": "\"Entrez en état d'alerte électorale !\" : au Havre, Jean-Luc Mélenchon défend la jeunesse et l'écologie… et s'attaque à Édouard Philippe",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-etat-voulait-nous-faire-taire-dieudonne-et-francis-lalanne-font-plier-le-prefet-devant-la-justice-3459047.html",
+        "outlet": "France 3 Occitanie (franceinfo)",
+        "title": "\"L'État voulait nous faire taire\" : Dieudonné et Francis Lalanne font plier le préfet devant la justice",
+        "date": "2026-12-01"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+        "outlet": "franceinfo",
+        "title": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee",
+        "outlet": "Public Sénat",
+        "title": "Primaire de la droite et du centre : Gabriel Attal dénonce une « situation bloquée »",
+        "date": "2026-12-07"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "summary": "Propositions ajoutées pour Raphaël Glucksmann, Fabien Roussel, Jean-Luc Mélenchon, Anasse Kazib et Clara Egger ; position de Fabien Roussel ajoutée au quiz ; réunions ajoutées pour Nathalie Arthaud et Jean-Luc Mélenchon.",
     "changes": [

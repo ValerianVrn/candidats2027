@@ -19,9 +19,7 @@
     }
   ],
   "party": "equinoxe",
-  "officialDomains": [
-    "parti-equinoxe.fr"
-  ],
+  "officialDomains": ["parti-equinoxe.fr"],
   "role": "Ingénieur, candidat désigné par les adhérents d'Équinoxe",
   "portrait": null,
   "declaration": {
@@ -89,7 +87,7 @@
         {
           "url": "https://parti-equinoxe.fr/le-projet/",
           "outlet": "Équinoxe",
-          "title": "Le projet",
+          "title": "Parti Équinoxe - Programme 2027",
           "date": "2026-11-16"
         }
       ]
@@ -113,7 +111,7 @@
         {
           "url": "https://parti-equinoxe.fr/le-projet/",
           "outlet": "Équinoxe",
-          "title": "Le projet",
+          "title": "Parti Équinoxe - Programme 2027",
           "date": "2026-11-16"
         }
       ]
@@ -121,5 +119,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }

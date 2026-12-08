@@ -51,6 +51,18 @@
   "programme": [
     {
       "theme": "societe",
+      "text": "Propose une « bourse d'autonomie » de 400 euros par mois pour les jeunes de 18 à 25 ans et une garantie d'emploi et de formation pour les jeunes sans emploi, ni études, ni formation.",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
+          "outlet": "franceinfo",
+          "title": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "theme": "societe",
       "text": "Propose d'organiser des états généraux du sport dès 2027, une loi d'orientation et de programmation 2028-2032 pour le droit à la pratique sportive et le remboursement de l'activité physique adaptée prescrite aux personnes malades ou en perte d'autonomie.",
       "sources": [
         {
@@ -87,13 +99,19 @@
     },
     {
       "theme": "institutions",
-      "text": "Propose d'abaisser le droit de vote à 16 ans et de reconnaître le vote blanc.",
+      "text": "Propose d'abaisser le droit de vote à 16 ans, de reconnaître le vote blanc, avec de nouvelles élections s'il atteint 50 %, et de rendre le vote obligatoire, sans sanction pour les abstentionnistes.",
       "sources": [
         {
           "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
           "outlet": "LCP",
           "title": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
           "date": "2026-11-20"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
+          "outlet": "franceinfo",
+          "title": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -197,5 +215,5 @@
       "updatedAt": "2026-12-05"
     }
   ],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }

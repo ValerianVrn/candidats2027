@@ -193,7 +193,7 @@
       "active": true,
       "title": "Projet de primaire de la droite et du centre",
       "statutJuridique": "Sans objet : processus politique, aucune procédure judiciaire",
-      "resume": "Le 10 novembre 2026, Bruno Retailleau a proposé par lettre à Édouard Philippe, Gabriel Attal et David Lisnard une primaire les 31 janvier et 7 février 2027. Leurs équipes se sont réunies le 17 novembre ; elles divergent sur la participation d'Éric Zemmour, que David Lisnard accepterait s'il respecte les critères de la primaire et que Bruno Retailleau et Gabriel Attal refusent. Édouard Philippe refuse d'y participer. Le 30 novembre 2026, un dîner organisé par Gérard Larcher avec les quatre candidats s'est terminé sans accord : selon lui, les divergences demeurent sur la méthode de départage et sur la tenue de débats préalables. Édouard Philippe reste opposé à une primaire mais s'est dit favorable à des débats entre les quatre candidats ; David Lisnard s'oppose à ces débats s'ils ne sont pas suivis d'une primaire.",
+      "resume": "Le 10 novembre 2026, Bruno Retailleau a proposé par lettre à Édouard Philippe, Gabriel Attal et David Lisnard une primaire les 31 janvier et 7 février 2027. Leurs équipes se sont réunies le 17 novembre ; elles divergent sur la participation d'Éric Zemmour, que David Lisnard accepterait s'il respecte les critères de la primaire et que Bruno Retailleau et Gabriel Attal refusent. Édouard Philippe refuse d'y participer. Le 30 novembre 2026, un dîner organisé par Gérard Larcher avec les quatre candidats s'est terminé sans accord : selon lui, les divergences demeurent sur la méthode de départage et sur la tenue de débats préalables. Édouard Philippe reste opposé à une primaire mais s'est dit favorable à des débats entre les quatre candidats ; David Lisnard s'oppose à ces débats s'ils ne sont pas suivis d'une primaire. Le 6 décembre 2026, 187 parlementaires ont proposé dans La Tribune Dimanche un débat entre les quatre candidats devant des parlementaires, évoqué pour le 12 janvier 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau l'ont accepté ; David Lisnard n'a pas encore répondu.",
       "impact": "Gérard Larcher s'est dit disponible pour une nouvelle rencontre ; aucune date n'a été fixée. Les sources ne précisent pas si les candidats battus à une éventuelle primaire se retireraient.",
       "sources": [
         {
@@ -237,10 +237,22 @@
           "outlet": "LCP",
           "title": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher",
           "date": "2026-12-01"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+          "outlet": "franceinfo",
+          "title": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+          "date": "2026-12-06"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee",
+          "outlet": "Public Sénat",
+          "title": "Primaire de la droite et du centre : Gabriel Attal dénonce une « situation bloquée »",
+          "date": "2026-12-07"
         }
       ],
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-08"
 }
