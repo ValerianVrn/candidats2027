@@ -89,6 +89,18 @@
       ]
     },
     {
+      "theme": "education",
+      "text": "Propose de réduire les effectifs par classe pour faire mieux que la moyenne européenne de 19 élèves, d'étendre la scolarité obligatoire à 18 ans et d'instaurer la gratuité de l'enseignement supérieur, de la licence au doctorat.",
+      "sources": [
+        {
+          "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+          "outlet": "Mélenchon 2027 (programme « L'Avenir en commun »)",
+          "title": "Chapitre 2 : Élever le niveau d'éducation et de savoirs",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Propose de convoquer une Constituante pour passer à une 6e République, d'instaurer le référendum d'initiative citoyenne (RIC) et d'élire l'Assemblée nationale à la proportionnelle.",
       "sources": [
@@ -303,5 +315,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-08"
+  "lastChecked": "2026-12-09"
 }
