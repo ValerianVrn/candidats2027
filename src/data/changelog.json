@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-09",
+    "summary": "Proposition sur l’éducation ajoutée pour Jean-Luc Mélenchon ; émissions de Raphaël Glucksmann et de David Lisnard ajoutées.",
+    "changes": [
+      {
+        "candidate": "jean-luc-melenchon",
+        "text": "Programme : réduction des effectifs par classe, scolarité obligatoire jusqu’à 18 ans et gratuité de l’enseignement supérieur, d’après le programme « L’Avenir en commun »."
+      },
+      {
+        "candidate": "raphael-glucksmann",
+        "text": "Émission : invité de « La parole est à vous » sur France 3, depuis Cambrai, le 8 décembre 2026."
+      },
+      {
+        "candidate": "david-lisnard",
+        "text": "Émission : invité de « L’Heure de vérité » sur France 2, le 10 décembre 2026."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "outlet": "Mélenchon 2027 (programme « L'Avenir en commun »)",
+        "title": "Chapitre 2 : Élever le niveau d'éducation et de savoirs",
+        "date": "2026-12-09"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html",
+        "outlet": "franceinfo",
+        "title": "Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”",
+        "date": "2026-12-08"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi",
+        "outlet": "Public Sénat",
+        "title": "\"Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle\" : David Lisnard réunit discrètement ses soutiens ce mardi",
+        "date": "2026-12-07"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "summary": "Propositions ajoutées pour Marine Le Pen, Raphaël Glucksmann, Dominique de Villepin, Éric Zemmour, Florian Philippot, Antoine Mikolajczak et Selma Labib ; réunions ajoutées pour Jean-Luc Mélenchon et Francis Lalanne ; proposition de débat entre les candidats de la droite et du centre ajoutée.",
     "changes": [
