@@ -108,5 +108,57 @@
         "date": "2026-12-06"
       }
     ]
+  },
+  {
+    "id": "emission-france-3-la-parole-est-a-vous-glucksmann-2026-12-08",
+    "kind": "emission",
+    "date": "2026-12-08",
+    "time": null,
+    "title": "La parole est à vous",
+    "channels": ["France 3"],
+    "summary": "Émission depuis Cambrai au cours de laquelle le candidat répond aux questions de citoyens.",
+    "participants": ["raphael-glucksmann"],
+    "absents": [],
+    "replayUrl": null,
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html",
+        "outlet": "franceinfo",
+        "title": "Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”",
+        "date": "2026-12-08"
+      },
+      {
+        "url": "https://programmetv.ouest-france.fr/magazine/politique/la-parole-est-a-vous-m444220408/raphael-glucksmann-c454149202/",
+        "outlet": "Ouest-France",
+        "title": "La parole est à vous, Raphaël Glucksmann mardi 08 décembre 2026 sur France 3",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "emission-france-2-heure-de-verite-lisnard-2026-12-10",
+    "kind": "emission",
+    "date": "2026-12-10",
+    "time": null,
+    "title": "L’Heure de vérité",
+    "channels": ["France 2"],
+    "summary": "Émission politique dont le candidat est l’invité.",
+    "participants": ["david-lisnard"],
+    "absents": [],
+    "replayUrl": null,
+    "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi",
+        "outlet": "Public Sénat",
+        "title": "\"Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle\" : David Lisnard réunit discrètement ses soutiens ce mardi",
+        "date": "2026-12-07"
+      },
+      {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018",
+        "outlet": "Ouest-France",
+        "title": "Présidentielle : David Lisnard sera le prochain invité de « L’Heure de vérité », jeudi 10 décembre, sur France 2",
+        "date": "2026-12-03"
+      }
+    ]
   }
 ]
