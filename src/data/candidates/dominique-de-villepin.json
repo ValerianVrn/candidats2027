@@ -19,7 +19,7 @@
     }
   ],
   "party": null,
-  "officialDomains": [],
+  "officialDomains": ["lafrancehumaniste.fr"],
   "role": "Ancien Premier ministre",
   "portrait": {
     "file": "dominique-de-villepin.jpg",
@@ -49,6 +49,18 @@
   "qualified2022": null,
   "parrainages": null,
   "programme": [
+    {
+      "theme": "logement",
+      "text": "Propose de créer une « Banque publique du logement », une « Garantie Locative Universelle » pour l'accès à la location privée, et d'accélérer la production et la rénovation de logements sociaux.",
+      "sources": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "outlet": "La France humaniste (programme « Réussir à nouveau »)",
+          "title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027",
+          "date": "2026-12-10"
+        }
+      ]
+    },
     {
       "theme": "societe",
       "text": "Propose une « bourse d'autonomie » de 400 euros par mois pour les jeunes de 18 à 25 ans et une garantie d'emploi et de formation pour les jeunes sans emploi, ni études, ni formation.",
@@ -215,5 +227,5 @@
       "updatedAt": "2026-12-05"
     }
   ],
-  "lastChecked": "2026-12-09"
+  "lastChecked": "2026-12-10"
 }
