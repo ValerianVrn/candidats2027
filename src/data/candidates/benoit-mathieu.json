@@ -64,6 +64,18 @@
   "programme": [
     {
       "theme": "institutions",
+      "text": "Propose une « présidence de transition » de 18 mois : des états généraux en mairie avec les associations, puis 500 citoyens chargés de construire un nouveau système politique, soumis ensuite à référendum ; le président élu démissionnerait à l'issue de ce mandat.",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/normandie/manche/candidat-a-la-presidentielle-il-parcourt-12-000-km-a-velo-pour-recolter-ses-parrainages-et-sensibiliser-a-une-reforme-des-institutions-3459782.html",
+          "outlet": "France 3 Régions (franceinfo)",
+          "title": "Candidat à la présidentielle, il parcourt 12 000 km à vélo pour récolter ses parrainages et sensibiliser à une réforme des institutions",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
       "text": "Propose le référendum d'initiative citoyenne, des conventions citoyennes tirées au sort et une assemblée constituante.",
       "sources": [
         {
@@ -77,5 +89,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-09"
+  "lastChecked": "2026-12-10"
 }

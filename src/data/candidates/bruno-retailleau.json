@@ -62,6 +62,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "economie",
+      "text": "Annonce qu'il fera « un collectif budgétaire » (projet de loi de finances rectificative) s'il est élu, estimant que le budget 2027 ne sera pas appliqué.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
+          "outlet": "Public Sénat",
+          "title": "Présidentielle : \"Les Français ont le droit de connaître les propositions concrètes, pas seulement les images, des uns et des autres\", lance Bruno Retailleau",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
       "theme": "education",
       "text": "Propose de rétablir un examen d'entrée en sixième, d'augmenter de 135 euros par mois le salaire des enseignants en début de carrière et de créer un préapprentissage dès 14 ans.",
       "sources": [
@@ -254,5 +266,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-09"
+  "lastChecked": "2026-12-10"
 }

@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-10",
+    "summary": "Propositions ajoutées pour Bruno Retailleau, Benoît Mathieu et Dominique de Villepin ; déplacement d'Édouard Philippe ajouté.",
+    "changes": [
+      {
+        "candidate": "bruno-retailleau",
+        "text": "Programme : « collectif budgétaire » (projet de loi de finances rectificative) annoncé en cas d'élection."
+      },
+      {
+        "candidate": "benoit-mathieu",
+        "text": "Programme : « présidence de transition » de 18 mois conclue par un référendum sur un nouveau système politique."
+      },
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Programme : Banque publique du logement et Garantie Locative Universelle, d'après le programme « Réussir à nouveau » ; site de La France humaniste ajouté aux sites officiels."
+      },
+      {
+        "candidate": "edouard-philippe",
+        "text": "Déplacement de campagne à Château-Gontier-sur-Mayenne le 12 décembre 2026."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
+        "outlet": "Public Sénat",
+        "title": "Présidentielle : \"Les Français ont le droit de connaître les propositions concrètes, pas seulement les images, des uns et des autres\", lance Bruno Retailleau",
+        "date": "2026-12-09"
+      },
+      {
+        "url": "https://france3-regions.franceinfo.fr/normandie/manche/candidat-a-la-presidentielle-il-parcourt-12-000-km-a-velo-pour-recolter-ses-parrainages-et-sensibiliser-a-une-reforme-des-institutions-3459782.html",
+        "outlet": "France 3 Régions (franceinfo)",
+        "title": "Candidat à la présidentielle, il parcourt 12 000 km à vélo pour récolter ses parrainages et sensibiliser à une réforme des institutions",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+        "outlet": "La France humaniste (programme « Réussir à nouveau »)",
+        "title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027",
+        "date": "2026-12-10"
+      },
+      {
+        "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/presidentielle-2027-edouard-philippe-et-bruno-retailleau-viennent-faire-campagne-en-mayenne-8559202",
+        "outlet": "ICI",
+        "title": "Présidentielle 2027 : Édouard Philippe et Bruno Retailleau viennent faire campagne en Mayenne",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "summary": "Proposition sur l’éducation ajoutée pour Jean-Luc Mélenchon ; émissions de Raphaël Glucksmann et de David Lisnard ajoutées.",
     "changes": [

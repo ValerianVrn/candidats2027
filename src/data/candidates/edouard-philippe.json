@@ -166,6 +166,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-12",
+      "city": "Château-Gontier-sur-Mayenne",
+      "title": "Déplacement de campagne",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/presidentielle-2027-edouard-philippe-et-bruno-retailleau-viennent-faire-campagne-en-mayenne-8559202",
+          "outlet": "ICI",
+          "title": "Présidentielle 2027 : Édouard Philippe et Bruno Retailleau viennent faire campagne en Mayenne",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "city": "Ajaccio",
       "title": "Meeting au Palais des Congrès",
@@ -342,5 +355,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-09"
+  "lastChecked": "2026-12-10"
 }
