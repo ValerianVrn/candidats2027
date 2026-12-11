@@ -19,7 +19,9 @@
     }
   ],
   "party": "les-ruches",
-  "officialDomains": ["ruches.org"],
+  "officialDomains": [
+    "ruches.org"
+  ],
   "role": "Avocat et essayiste",
   "portrait": {
     "file": "juan-branco.jpg",
@@ -43,6 +45,42 @@
   "qualified2022": null,
   "parrainages": null,
   "programme": [
+    {
+      "theme": "sante",
+      "text": "Propose l’abolition des complémentaires santé et mutuelles publiques et privées, et un plan d’urgence d’éradication des déserts médicaux.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-sante",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "theme": "securite",
+      "text": "Propose la municipalisation de la police nationale, hors police judiciaire et unités de maintien de l’ordre.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-interieur",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "theme": "travail",
+      "text": "Propose de rehausser le seuil minimal national du SMIC à 1 500 euros net, avec une déconcentration de sa fixation.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-economie",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-11"
+        }
+      ]
+    },
     {
       "theme": "europe",
       "text": "Propose des référendums sur la sortie de l'Union européenne, de l'euro, du Conseil de l'Europe et/ou de l'espace Schengen, ainsi que sur la sortie de l'OTAN (commandement intégré ou traité).",
