@@ -50,6 +50,30 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "institutions",
+      "text": "Propose le retour du référendum et des « votations annuelles sur de grandes orientations », ainsi que l'approbation d'une règle d'or budgétaire.",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261209-pr%C3%A9sidentielle-%C3%A9douard-philippe-le-pari-de-la-v%C3%A9rit%C3%A9-pour-rebondir",
+          "outlet": "France 24 (AFP)",
+          "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Prévoit de légiférer par ordonnances sur les grandes priorités du programme (autonomie des établissements scolaires, ouverture du temps de travail à la négociation collective, logement, narcotrafic, quotas migratoires, politique familiale), avec des groupes de travail installés en janvier pour préparer une « vingtaine » de projets de textes.",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261209-pr%C3%A9sidentielle-%C3%A9douard-philippe-le-pari-de-la-v%C3%A9rit%C3%A9-pour-rebondir",
+          "outlet": "France 24 (AFP)",
+          "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
       "theme": "travail",
       "text": "Propose la suppression des 35 heures et la privatisation de l'agence France Travail (ex-Pôle emploi).",
       "sources": [
@@ -140,18 +164,6 @@
       ]
     },
     {
-      "theme": "institutions",
-      "text": "Prévoit de présenter une vingtaine d'ordonnances après les élections législatives qui suivraient une dissolution.",
-      "sources": [
-        {
-          "url": "https://www.france24.com/fr/info-en-continu/20261008-a-l-heure-de-v%C3%A9rit%C3%A9-philippe-%C3%A9bauche-une-france-%C3%A0-nouveau-command%C3%A9e-et-gouvern%C3%A9e",
-          "outlet": "France 24 (AFP)",
-          "title": "A \"L'Heure de vérité\", Philippe ébauche une France à nouveau \"commandée et gouvernée\"",
-          "date": "2026-10-08"
-        }
-      ]
-    },
-    {
       "theme": "retraites",
       "text": "Propose de porter progressivement l'âge légal de départ à 65 ans et la durée de cotisation à 45 ans en moins de dix ans, en conservant les départs anticipés pour carrières longues et problèmes de santé.",
       "sources": [
@@ -168,13 +180,19 @@
     {
       "date": "2026-12-12",
       "city": "Château-Gontier-sur-Mayenne",
-      "title": "Déplacement de campagne",
+      "title": "Réunion publique",
       "sources": [
         {
           "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/presidentielle-2027-edouard-philippe-et-bruno-retailleau-viennent-faire-campagne-en-mayenne-8559202",
           "outlet": "ICI",
           "title": "Présidentielle 2027 : Édouard Philippe et Bruno Retailleau viennent faire campagne en Mayenne",
           "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/chateau-gontier-sur-mayenne/apres-avoir-ouvert-la-porte-a-un-lachage-les-retrouvailles-entre-christelle-morancais-et-edouard-philippe-en-mayenne-2744826",
+          "outlet": "ICI Mayenne",
+          "title": "Présidentielle : après avoir pris ses distances, retrouvailles entre Christelle Morançais et Édouard Philippe en Mayenne",
+          "date": "2026-12-10"
         }
       ]
     },

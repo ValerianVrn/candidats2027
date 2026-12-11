@@ -19,7 +19,9 @@
     }
   ],
   "party": "nous-sommes-la-france",
-  "officialDomains": ["natachapolony2027.fr"],
+  "officialDomains": [
+    "natachapolony2027.fr"
+  ],
   "role": "Journaliste et essayiste, directrice de la revue L'Audace",
   "portrait": {
     "file": "natacha-polony.jpg",
@@ -56,6 +58,90 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "travail",
+      "text": "Promet d'augmenter de 250 euros le salaire net mensuel jusqu'à 4 500 euros bruts, en transférant une partie des cotisations vers la CSG.",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+          "outlet": "Le JDD",
+          "title": "Présidentielle : le programme de Natacha Polony, entre «gaullisme et social-démocratie danoise»",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "retraites",
+      "text": "Préconise de désindexer les pensions supérieures à 2 500 euros et une réforme par points, sans préciser l'âge légal de départ.",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+          "outlet": "Le JDD",
+          "title": "Présidentielle : le programme de Natacha Polony, entre «gaullisme et social-démocratie danoise»",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "fiscalite",
+      "text": "Envisage de taxer davantage les héritages « au-delà du million d'euros ».",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+          "outlet": "Le JDD",
+          "title": "Présidentielle : le programme de Natacha Polony, entre «gaullisme et social-démocratie danoise»",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "education",
+      "text": "Propose de remplacer le baccalauréat par des certifications nationales anonymes.",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+          "outlet": "Le JDD",
+          "title": "Présidentielle : le programme de Natacha Polony, entre «gaullisme et social-démocratie danoise»",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "sante",
+      "text": "Propose le déploiement de 20 000 médecins dans les déserts médicaux.",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+          "outlet": "Le JDD",
+          "title": "Présidentielle : le programme de Natacha Polony, entre «gaullisme et social-démocratie danoise»",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "immigration",
+      "text": "Propose d'externaliser les demandes d'asile, sauf pour les mineurs isolés.",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+          "outlet": "Le JDD",
+          "title": "Présidentielle : le programme de Natacha Polony, entre «gaullisme et social-démocratie danoise»",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Appelle à l'instauration d'un référendum d'initiative citoyenne (RIC).",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+          "outlet": "Le JDD",
+          "title": "Présidentielle : le programme de Natacha Polony, entre «gaullisme et social-démocratie danoise»",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Veut ouvrir « un chantier majeur contre la corruption et les conflits d'intérêts », protéger les lanceurs d'alerte et encadrer strictement les passages entre fonctions publiques stratégiques et intérêts privés.",
       "sources": [
@@ -64,18 +150,6 @@
           "outlet": "Natacha Polony 2027 (site officiel)",
           "title": "Ma vision pour la France",
           "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "theme": "travail",
-      "text": "Veut « augmenter les salaires de 20 à 30 % ».",
-      "sources": [
-        {
-          "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
-          "outlet": "LCP",
-          "title": "Natacha Polony annonce sa candidature à l'élection présidentielle",
-          "date": "2026-10-14"
         }
       ]
     },
@@ -98,7 +172,21 @@
       ]
     }
   ],
-  "meetings": [],
+  "meetings": [
+    {
+      "date": "2026-12-12",
+      "city": "Paris",
+      "title": "Premier meeting, à l'Espace Charenton (12e arrondissement)",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+          "outlet": "Le JDD",
+          "title": "Présidentielle : le programme de Natacha Polony, entre «gaullisme et social-démocratie danoise»",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  ],
   "risques": [],
   "lastChecked": "2026-12-10"
 }
