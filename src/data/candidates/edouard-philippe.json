@@ -50,6 +50,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "institutions",
+      "text": "Propose de réviser la Constitution pour y ajouter un article 11 bis instaurant des « votations » annuelles sur de grandes orientations, dont le Parlement devrait ensuite tenir compte.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+          "outlet": "LCP",
+          "title": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
       "theme": "travail",
       "text": "Propose la suppression des 35 heures et la privatisation de l'agence France Travail (ex-Pôle emploi).",
       "sources": [
@@ -355,5 +367,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-10"
+  "lastChecked": "2026-12-12"
 }

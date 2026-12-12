@@ -39,6 +39,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "securite",
+      "text": "Propose d'étendre la déchéance de nationalité aux binationaux récemment naturalisés auteurs d'« actes délictuels graves et répétés ».",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu",
+          "outlet": "Public Sénat",
+          "title": "David Lisnard veut étendre la déchéance de nationalité à certains actes de délinquance : « Une rupture conceptuelle majeure », alerte le juriste Nicolas Hervieu",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Propose de rétablir l'anonymat des parrainages des élus aux candidats à l'élection présidentielle.",
       "sources": [
@@ -206,5 +218,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-10"
+  "lastChecked": "2026-12-12"
 }
