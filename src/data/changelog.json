@@ -1,5 +1,79 @@
 [
   {
+    "date": "2026-12-12",
+    "summary": "Calendrier du pourvoi de Marine Le Pen mis à jour ; propositions ajoutées pour Édouard Philippe, David Lisnard et Nicolas Dupont-Aignan ; réunions publiques de Bruno Retailleau et meeting de Marine Le Pen ajoutés.",
+    "changes": [
+      {
+        "candidate": "marine-le-pen",
+        "text": "Procédure : la Cour de cassation a annoncé que l’examen du pourvoi « devrait se tenir » le 4 mars 2027, sauf transmission d’une QPC le 16 décembre."
+      },
+      {
+        "candidate": "marine-le-pen",
+        "text": "Meeting à Bouéni (Mayotte) le 13 décembre 2026."
+      },
+      {
+        "candidate": "edouard-philippe",
+        "text": "Programme : « votations » annuelles inscrites dans la Constitution (article 11 bis)."
+      },
+      {
+        "candidate": "david-lisnard",
+        "text": "Programme : extension de la déchéance de nationalité aux binationaux récemment naturalisés auteurs de délits graves et répétés."
+      },
+      {
+        "candidate": "bruno-retailleau",
+        "text": "Réunions publiques à Saint-Martin-du-Vivier et à Caen le 11 décembre 2026."
+      },
+      {
+        "candidate": "nicolas-dupont-aignan",
+        "text": "Programme : « Buy French Act », fonds de relocalisation et abrogation de la directive sur les travailleurs détachés, d’après le projet « Produire en France »."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+        "outlet": "franceinfo",
+        "title": "Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer pour la candidate du RN à la présidentielle ?",
+        "date": "2026-12-11"
+      },
+      {
+        "url": "https://fr.euronews.com/2026/12/10/le-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-prochain",
+        "outlet": "Euronews",
+        "title": "Le pourvoi en cassation de Marine Le Pen \"devrait se tenir\" le 4 mars prochain",
+        "date": "2026-12-10"
+      },
+      {
+        "url": "https://la1ere.franceinfo.fr/mayotte/marine-le-pen-a-mayotte-entre-attentes-locales-et-strategie-presidentielle-1766426.html",
+        "outlet": "Outre-mer La 1ère (franceinfo)",
+        "title": "\"Tant qu'on ne résout pas l'immigration, on ne s'en sortira pas\" : Marine Le Pen en visite stratégique à Mayotte à 4 mois le l'élection présidentielle de 2027",
+        "date": "2026-12-11"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
+        "date": "2026-12-11"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu",
+        "outlet": "Public Sénat",
+        "title": "David Lisnard veut étendre la déchéance de nationalité à certains actes de délinquance : « Une rupture conceptuelle majeure », alerte le juriste Nicolas Hervieu",
+        "date": "2026-12-11"
+      },
+      {
+        "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/presidentielles-2027-sur-les-terres-d-edouard-philippe-bruno-retailleau-veut-renverser-la-table-3464750.html",
+        "outlet": "France 3 Normandie (franceinfo)",
+        "title": "Présidentielles 2027 : sur les terres d'Édouard Philippe, Bruno Retailleau veut \"renverser la table\"",
+        "date": "2026-12-11"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/projet/produire-en-france/",
+        "outlet": "Debout la France (projet « Produire en France »)",
+        "title": "Produire en France",
+        "date": "2026-12-12"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "summary": "Propositions ajoutées pour Bruno Retailleau, Benoît Mathieu et Dominique de Villepin ; déplacement d'Édouard Philippe ajouté.",
     "changes": [

@@ -65,6 +65,18 @@
   },
   "programme": [
     {
+      "theme": "economie",
+      "text": "Propose un « Buy French Act » donnant la préférence aux entreprises françaises dans la commande publique, un fonds d'investissement et de relocalisation de 4 milliards d'euros par an géré par la Caisse des dépôts, et l'abrogation de la directive sur les travailleurs détachés.",
+      "sources": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/produire-en-france/",
+          "outlet": "Debout la France (projet « Produire en France »)",
+          "title": "Produire en France",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
       "theme": "travail",
       "text": "Propose de porter le smic net à 1 600 euros en baissant les charges salariales, pour un coût qu'il estime à cinq milliards d'euros.",
       "sources": [
@@ -163,5 +175,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-10"
+  "lastChecked": "2026-12-12"
 }
