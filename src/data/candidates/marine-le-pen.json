@@ -217,6 +217,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-13",
+      "city": "Bouéni (Mayotte)",
+      "title": "Meeting",
+      "sources": [
+        {
+          "url": "https://la1ere.franceinfo.fr/mayotte/marine-le-pen-a-mayotte-entre-attentes-locales-et-strategie-presidentielle-1766426.html",
+          "outlet": "Outre-mer La 1ère (franceinfo)",
+          "title": "\"Tant qu'on ne résout pas l'immigration, on ne s'en sortira pas\" : Marine Le Pen en visite stratégique à Mayotte à 4 mois le l'élection présidentielle de 2027",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
       "date": "2026-10-25",
       "city": "Orléans",
       "title": "Premier grand meeting de campagne",
@@ -237,7 +250,7 @@
       "active": true,
       "title": "Affaire des assistants d'eurodéputés du FN : pourvoi en cassation",
       "statutJuridique": "Condamnée en appel le 7 juillet 2026 pour détournement de fonds publics ; pourvoi en cassation en cours, suspensif selon la Cour de cassation",
-      "resume": "La cour d'appel de Paris l'a condamnée le 7 juillet 2026 à trois ans d'emprisonnement dont un an ferme aménagé sous bracelet électronique, 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, sans exécution provisoire. Les 15 mois d'inéligibilité ferme sont considérés comme déjà purgés, en raison de l'exécution provisoire de la peine de cinq ans d'inéligibilité prononcée en première instance le 31 mars 2025. La Cour de cassation, saisie de 13 pourvois, indique qu'elle pourrait statuer « au plus tard début avril 2027 », un calendrier « susceptible d'évoluer en fonction des facteurs procéduraux ».",
+      "resume": "La cour d'appel de Paris l'a condamnée le 7 juillet 2026 à trois ans d'emprisonnement dont un an ferme aménagé sous bracelet électronique, 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, sans exécution provisoire. Les 15 mois d'inéligibilité ferme sont considérés comme déjà purgés, en raison de l'exécution provisoire de la peine de cinq ans d'inéligibilité prononcée en première instance le 31 mars 2025. Le 10 décembre 2026, la Cour de cassation a annoncé que l'examen du pourvoi « devrait se tenir » le 4 mars 2027, si aucune question prioritaire de constitutionnalité (QPC) n'est transmise au Conseil constitutionnel à l'issue d'une audience prévue le 16 décembre ; la décision serait alors rendue environ quatre semaines plus tard. Si une QPC est transmise, l'audience pourrait être fixée au début du mois de juin 2027.",
       "impact": "Selon les sources, en cas de rejet du pourvoi, la condamnation devient définitive mais, l'inéligibilité ferme étant purgée, elle reste éligible. En cas de cassation de l'arrêt, la question de son éligibilité serait rouverte : un magistrat honoraire de la Cour de cassation et plusieurs juristes estiment que l'inéligibilité de première instance s'appliquerait de nouveau, ce que contestent sa défense et le procureur général Rémy Heitz. La validation de la liste des candidats revient au Conseil constitutionnel, qui doit la publier au plus tard le 26 mars 2027.",
       "sources": [
         {
@@ -281,10 +294,28 @@
           "outlet": "franceinfo",
           "title": "Marine Le Pen est-elle vraiment inéligible à l'élection présidentielle, comme l'affirme un magistrat honoraire de la Cour de cassation ?",
           "date": "2026-10-30"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "outlet": "franceinfo",
+          "title": "Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer pour la candidate du RN à la présidentielle ?",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://fr.euronews.com/2026/12/10/le-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-prochain",
+          "outlet": "Euronews",
+          "title": "Le pourvoi en cassation de Marine Le Pen \"devrait se tenir\" le 4 mars prochain",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/proces-des-assistants-parlementaires-rn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-6855606",
+          "outlet": "ICI",
+          "title": "Procès des assistants parlementaires RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027",
+          "date": "2026-12-10"
         }
       ],
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-12-12"
     }
   ],
-  "lastChecked": "2026-12-10"
+  "lastChecked": "2026-12-12"
 }

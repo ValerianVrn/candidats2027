@@ -185,6 +185,32 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "city": "Caen",
+      "title": "Réunion publique au centre de congrès",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/presidentielles-2027-sur-les-terres-d-edouard-philippe-bruno-retailleau-veut-renverser-la-table-3464750.html",
+          "outlet": "France 3 Normandie (franceinfo)",
+          "title": "Présidentielles 2027 : sur les terres d'Édouard Philippe, Bruno Retailleau veut \"renverser la table\"",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "city": "Saint-Martin-du-Vivier",
+      "title": "Réunion publique « A vous la parole »",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/presidentielles-2027-sur-les-terres-d-edouard-philippe-bruno-retailleau-veut-renverser-la-table-3464750.html",
+          "outlet": "France 3 Normandie (franceinfo)",
+          "title": "Présidentielles 2027 : sur les terres d'Édouard Philippe, Bruno Retailleau veut \"renverser la table\"",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "city": "Bressuire",
       "title": "Réunion publique",
@@ -266,5 +292,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-10"
+  "lastChecked": "2026-12-12"
 }
