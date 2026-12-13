@@ -44,6 +44,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "economie",
+      "text": "Propose de ne pas modifier le taux des impôts, d’appliquer un « rabot » de 3 % sur toutes les dépenses publiques (environ 50 milliards d’euros d’économies) et de revenir à l’équilibre budgétaire en moins de sept ans.",
+      "sources": [
+        {
+          "url": "https://becht2027.fr/chapitre/partie-10/",
+          "outlet": "Site de campagne d'Olivier Becht",
+          "title": "Un nouveau modèle pour redresser nos comptes publics",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
       "theme": "securite",
       "text": "Propose de recruter 10 000 policiers supplémentaires, de créer des « centres de redressement » encadrés par des militaires, où les délinquants rembourseraient les dégâts et apprendraient un métier, et d'augmenter les places en prisons de haute sécurité.",
       "sources": [
@@ -130,5 +142,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }

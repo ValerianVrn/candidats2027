@@ -135,10 +135,22 @@
       "nature": "judiciaire",
       "active": true,
       "title": "Procédure pour viol",
-      "statutJuridique": "Mis en examen pour viol ; le parquet de Paris a requis le 6 août 2026 son renvoi devant une cour criminelle départementale et un non-lieu pour deux autres plaintes ; la décision du juge d'instruction n'est pas connue",
-      "resume": "Le parquet demande qu'il soit jugé pour le viol d'une étudiante de 20 ans au printemps 2021 et requiert un non-lieu pour des faits d'agression sexuelle et de viol dénoncés par deux autres femmes. Juan Branco nie tout viol et dénonce un réquisitoire signé « après cinq ans de frénétiques recherches d'autres plaignantes demeurées vaines ». Il a été suspendu neuf mois du barreau en octobre 2025, notamment pour avoir publié des procès-verbaux d'auditions de la procédure.",
+      "statutJuridique": "Non-lieu prononcé le 11 décembre 2026 par le juge d'instruction, alors que le parquet avait requis un procès pour l'un des faits ; les trois plaignantes ont fait appel",
+      "resume": "Il était poursuivi pour viols sur deux femmes et agression sexuelle sur une troisième. Le parquet avait requis en août 2026 son renvoi devant une cour criminelle départementale pour le viol d'une étudiante au printemps 2021 et un non-lieu pour les autres faits ; le juge d'instruction a prononcé un non-lieu pour l'ensemble. Les trois plaignantes ont fait appel de cette décision.",
       "impact": "Il bénéficie de la présomption d'innocence ; les sources n'indiquent aucun effet juridique de cette procédure sur sa candidature.",
       "sources": [
+        {
+          "url": "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html",
+          "outlet": "franceinfo",
+          "title": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261211-l-avocat-juan-branco-accus%C3%A9-de-viols-obtient-un-non-lieu",
+          "outlet": "France 24 (AFP)",
+          "title": "L'avocat Juan Branco, accusé de viols, obtient un non-lieu ; les plaignantes font appel",
+          "date": "2026-12-11"
+        },
         {
           "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-parquet-de-paris-requiert-le-renvoi-en-proces-pour-viol-de-l-avocat-juan-branco_8172581.html",
           "outlet": "franceinfo",
@@ -158,8 +170,8 @@
           "date": "2026-09-02"
         }
       ],
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-12-13"
     }
   ],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }

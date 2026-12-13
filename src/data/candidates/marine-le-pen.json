@@ -250,7 +250,7 @@
       "active": true,
       "title": "Affaire des assistants d'eurodéputés du FN : pourvoi en cassation",
       "statutJuridique": "Condamnée en appel le 7 juillet 2026 pour détournement de fonds publics ; pourvoi en cassation en cours, suspensif selon la Cour de cassation",
-      "resume": "La cour d'appel de Paris l'a condamnée le 7 juillet 2026 à trois ans d'emprisonnement dont un an ferme aménagé sous bracelet électronique, 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, sans exécution provisoire. Les 15 mois d'inéligibilité ferme sont considérés comme déjà purgés, en raison de l'exécution provisoire de la peine de cinq ans d'inéligibilité prononcée en première instance le 31 mars 2025. Le 10 décembre 2026, la Cour de cassation a annoncé que l'examen du pourvoi « devrait se tenir » le 4 mars 2027, si aucune question prioritaire de constitutionnalité (QPC) n'est transmise au Conseil constitutionnel à l'issue d'une audience prévue le 16 décembre ; la décision serait alors rendue environ quatre semaines plus tard. Si une QPC est transmise, l'audience pourrait être fixée au début du mois de juin 2027.",
+      "resume": "La cour d'appel de Paris l'a condamnée le 7 juillet 2026 à trois ans d'emprisonnement dont un an ferme aménagé sous bracelet électronique, 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, sans exécution provisoire. Les 15 mois d'inéligibilité ferme sont considérés comme déjà purgés, en raison de l'exécution provisoire de la peine de cinq ans d'inéligibilité prononcée en première instance le 31 mars 2025. Le 10 décembre 2026, la Cour de cassation a annoncé que l'examen du pourvoi « devrait se tenir » le 4 mars 2027, si aucune question prioritaire de constitutionnalité (QPC) n'est transmise au Conseil constitutionnel à l'issue d'une audience prévue le 16 décembre ; la décision serait alors rendue environ quatre semaines plus tard. Si une QPC est transmise, l'audience pourrait être fixée au début du mois de juin 2027. Le 10 décembre 2026, le parquet général a préconisé de ne pas transmettre les QPC au Conseil constitutionnel ; la décision de la Cour de cassation sur ce point est attendue le 16 décembre.",
       "impact": "Selon les sources, en cas de rejet du pourvoi, la condamnation devient définitive mais, l'inéligibilité ferme étant purgée, elle reste éligible. En cas de cassation de l'arrêt, la question de son éligibilité serait rouverte : un magistrat honoraire de la Cour de cassation et plusieurs juristes estiment que l'inéligibilité de première instance s'appliquerait de nouveau, ce que contestent sa défense et le procureur général Rémy Heitz. La validation de la liste des candidats revient au Conseil constitutionnel, qui doit la publier au plus tard le 26 mars 2027.",
       "sources": [
         {
@@ -312,10 +312,22 @@
           "outlet": "ICI",
           "title": "Procès des assistants parlementaires RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027",
           "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html",
+          "outlet": "franceinfo",
+          "title": "Procès du RN en cassation : le parquet général préconise de ne pas transmettre les questions prioritaires de constitutionnalité de Marine Le Pen au Conseil constitutionnel",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+          "outlet": "LCP",
+          "title": "Procès du RN: Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
+          "date": "2026-12-11"
         }
       ],
-      "updatedAt": "2026-12-12"
+      "updatedAt": "2026-12-13"
     }
   ],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }

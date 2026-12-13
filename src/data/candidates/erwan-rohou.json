@@ -45,6 +45,42 @@
   },
   "programme": [
     {
+      "theme": "energie",
+      "text": "S’oppose aux projets d’éoliennes en mer ; il a soutenu le 3 décembre 2026 à Plouharnel (Morbihan) les opposants au projet de parc éolien flottant du sud de la Bretagne.",
+      "sources": [
+        {
+          "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/vannes/qui-est-ce-breton-candidat-a-l-election-presidentielle-3460547.html",
+          "outlet": "France 3 Bretagne (franceinfo)",
+          "title": "Qui est ce Breton candidat à l'élection présidentielle ?",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "theme": "ecologie",
+      "text": "Propose de donner la priorité au train du quotidien (TER, réouverture de dessertes), de redévelopper le fret ferroviaire et fluvial et de limiter l’extension du réseau routier.",
+      "sources": [
+        {
+          "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+          "outlet": "Mouvement écologiste indépendant (site officiel)",
+          "title": "Projet politique du MEI pour 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "logement",
+      "text": "Propose de lutter contre l’artificialisation des sols en orientant la construction vers les espaces déjà urbanisés et en privilégiant la rénovation.",
+      "sources": [
+        {
+          "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+          "outlet": "Mouvement écologiste indépendant (site officiel)",
+          "title": "Projet politique du MEI pour 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "theme": "ecologie",
       "text": "Propose de créer un Défenseur de l'environnement, institution indépendante chargée d'alerter, de conseiller et d'intervenir lorsque des décisions publiques menacent gravement l'environnement.",
       "sources": [
@@ -107,5 +143,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }
