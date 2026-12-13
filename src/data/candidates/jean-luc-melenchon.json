@@ -213,9 +213,15 @@
     },
     {
       "date": "2026-12-17",
-      "city": "Guadeloupe",
+      "city": "Capesterre-Belle-Eau (Guadeloupe)",
       "title": "Meeting de campagne",
       "sources": [
+        {
+          "url": "https://www.france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat",
+          "outlet": "France 24",
+          "title": "Présidentielle 2027 : Mélenchon en Martinique vendredi pour consolider son électorat",
+          "date": "2026-12-11"
+        },
         {
           "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/entrez-en-etat-d-alerte-electorale-au-havre-jean-luc-melenchon-defend-la-jeunesse-et-l-ecologie-et-s-attaque-a-edouard-philippe-3461495.html",
           "outlet": "France 3 Normandie (franceinfo)",
@@ -226,9 +232,15 @@
     },
     {
       "date": "2026-12-13",
-      "city": "Martinique",
+      "city": "Le Robert (Martinique)",
       "title": "Meeting de campagne",
       "sources": [
+        {
+          "url": "https://www.france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat",
+          "outlet": "France 24",
+          "title": "Présidentielle 2027 : Mélenchon en Martinique vendredi pour consolider son électorat",
+          "date": "2026-12-11"
+        },
         {
           "url": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html",
           "outlet": "franceinfo",
@@ -315,5 +327,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }

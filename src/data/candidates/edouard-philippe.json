@@ -50,6 +50,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "economie",
+      "text": "Propose d’instaurer une règle d’or budgétaire, éventuellement approuvée par les Français, et un plan de redressement pour les 180 premiers jours comprenant un budget rectificatif et une loi de programmation des finances publiques.",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261209-pr%C3%A9sidentielle-%C3%A9douard-philippe-le-pari-de-la-v%C3%A9rit%C3%A9-pour-rebondir",
+          "outlet": "France 24 (AFP)",
+          "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Propose de réviser la Constitution pour y ajouter un article 11 bis instaurant des « votations » annuelles sur de grandes orientations, dont le Parlement devrait ensuite tenir compte.",
       "sources": [
@@ -367,5 +379,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }

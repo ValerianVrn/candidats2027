@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-13",
+    "summary": "Non-lieu rendu en faveur de Juan Branco et avis du parquet général sur les QPC de Marine Le Pen ajoutés ; propositions ajoutées pour David Lisnard, Natacha Polony, Édouard Philippe, Gabriel Attal, Erwan Rohou, Christian Collovati et Olivier Becht ; réunions publiques ajoutées ou précisées pour Natacha Polony, Nathalie Arthaud et Jean-Luc Mélenchon.",
+    "changes": [
+      {
+        "candidate": "juan-branco",
+        "text": "Procédure : non-lieu prononcé le 11 décembre 2026 par le juge d’instruction ; les trois plaignantes ont fait appel."
+      },
+      {
+        "candidate": "marine-le-pen",
+        "text": "Procédure : le parquet général a préconisé le 10 décembre de ne pas transmettre les QPC au Conseil constitutionnel ; décision attendue le 16 décembre."
+      },
+      {
+        "candidate": "david-lisnard",
+        "text": "Programme : contrat de travail unique, choix d’un assureur privé pour la santé, suppression de la carte scolaire en zone urbaine, plafonnement des titres de séjour et suppression de 450 000 postes dans la fonction publique."
+      },
+      {
+        "candidate": "natacha-polony",
+        "text": "Premier meeting à Paris le 12 décembre 2026 ; programme : « New Deal productif », hausse des salaires par transfert de cotisations vers la CSG, suppression du baccalauréat."
+      },
+      {
+        "candidate": "edouard-philippe",
+        "text": "Programme : règle d’or budgétaire et plan de redressement pour les 180 premiers jours."
+      },
+      {
+        "candidate": "gabriel-attal",
+        "text": "Programme : budget rectificatif et limitation des dépenses sociales."
+      },
+      {
+        "candidate": "erwan-rohou",
+        "text": "Programme : priorité au train du quotidien, lutte contre l’artificialisation des sols, opposition aux éoliennes en mer."
+      },
+      {
+        "candidate": "christian-collovati",
+        "text": "Programme : sortie du marché européen de l’électricité, taxation des commandes passées hors du territoire, suspension d’accords comme le Mercosur."
+      },
+      {
+        "candidate": "olivier-becht",
+        "text": "Programme : stabilité des taux d’impôts, « rabot » de 3 % sur les dépenses publiques et retour à l’équilibre en moins de sept ans."
+      },
+      {
+        "candidate": "nathalie-arthaud",
+        "text": "Réunion publique à Bourg-en-Bresse le 11 décembre 2026."
+      },
+      {
+        "candidate": "jean-luc-melenchon",
+        "text": "Meetings précisés : Le Robert (Martinique) le 13 décembre et Capesterre-Belle-Eau (Guadeloupe) le 17 décembre."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html",
+        "outlet": "franceinfo",
+        "title": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel",
+        "date": "2026-12-12"
+      },
+      {
+        "url": "https://www.france24.com/fr/info-en-continu/20261211-l-avocat-juan-branco-accus%C3%A9-de-viols-obtient-un-non-lieu",
+        "outlet": "France 24 (AFP)",
+        "title": "L'avocat Juan Branco, accusé de viols, obtient un non-lieu ; les plaignantes font appel",
+        "date": "2026-12-11"
+      },
+      {
+        "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html",
+        "outlet": "franceinfo",
+        "title": "Procès du RN en cassation : le parquet général préconise de ne pas transmettre les questions prioritaires de constitutionnalité de Marine Le Pen au Conseil constitutionnel",
+        "date": "2026-12-10"
+      },
+      {
+        "url": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme",
+        "outlet": "France 24 (AFP)",
+        "title": "Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme",
+        "date": "2026-12-10"
+      },
+      {
+        "url": "https://www.lejdd.fr/politique/presidentielle-2027-au-premier-meeting-de-natacha-polony-a-la-rencontre-des-orphelins-de-la-politique-191244",
+        "outlet": "Le JDD",
+        "title": "Présidentielle 2027 : au premier meeting de Natacha Polony, à la rencontre des «orphelins» de la politique",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://www.france24.com/fr/info-en-continu/20261209-pr%C3%A9sidentielle-%C3%A9douard-philippe-le-pari-de-la-v%C3%A9rit%C3%A9-pour-rebondir",
+        "outlet": "France 24 (AFP)",
+        "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
+        "date": "2026-12-09"
+      },
+      {
+        "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-retraites-crise-des-lyceens-presidentielle-le-8h30-franceinfo-de-gabriel-attal_8298537.html",
+        "outlet": "franceinfo",
+        "title": "Budget, retraites, crise des lycéens, présidentielle... Le \"8h30 franceinfo\" de Gabriel Attal",
+        "date": "2026-12-09"
+      },
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "outlet": "Mouvement écologiste indépendant (site officiel)",
+        "title": "Projet politique du MEI pour 2027",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+        "outlet": "Site de campagne de Christian Collovati",
+        "title": "Election présidentielle 2027",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://becht2027.fr/chapitre/partie-10/",
+        "outlet": "Site de campagne d'Olivier Becht",
+        "title": "Un nouveau modèle pour redresser nos comptes publics",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+        "date": "2026-12-11"
+      },
+      {
+        "url": "https://www.france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat",
+        "outlet": "France 24",
+        "title": "Présidentielle 2027 : Mélenchon en Martinique vendredi pour consolider son électorat",
+        "date": "2026-12-11"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "summary": "Calendrier du pourvoi de Marine Le Pen mis à jour ; propositions ajoutées pour Édouard Philippe, David Lisnard et Nicolas Dupont-Aignan ; réunions publiques de Bruno Retailleau et meeting de Marine Le Pen ajoutés.",
     "changes": [

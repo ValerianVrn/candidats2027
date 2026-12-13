@@ -45,6 +45,30 @@
   },
   "programme": [
     {
+      "theme": "energie",
+      "text": "Propose de « sortir du marché européen de l’électricité et faire payer notre production au juste prix » aux autres membres de l’Union européenne.",
+      "sources": [
+        {
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "theme": "economie",
+      "text": "Propose une « taxation à 100 % pour toutes les commandes effectuées à l’extérieur du territoire » et de « mettre en suspens les différents accords tel le Mercosur ».",
+      "sources": [
+        {
+          "url": "https://xn--lepeuplefranais2027-hyb.fr/",
+          "outlet": "Site de campagne de Christian Collovati",
+          "title": "Election présidentielle 2027",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Propose de réduire le nombre de députés et de sénateurs à un par département, puis de dissoudre l'Assemblée nationale pour appliquer cette réforme en novembre 2027.",
       "sources": [
@@ -143,5 +167,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }

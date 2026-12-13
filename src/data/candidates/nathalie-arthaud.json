@@ -146,6 +146,19 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "city": "Bourg-en-Bresse",
+      "title": "Réunion publique",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "city": "Angoulême",
       "title": "Réunion publique",
@@ -186,5 +199,5 @@
     }
   ],
   "risques": [],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }

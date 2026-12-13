@@ -56,6 +56,54 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "economie",
+      "text": "Propose un « New Deal productif » financé par un fonds souverain de 400 milliards d’euros alimenté par l’épargne des ménages, avec l’objectif de créer un million d’emplois industriels d’ici 2037.",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+          "date": "2026-12-12"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-au-premier-meeting-de-natacha-polony-a-la-rencontre-des-orphelins-de-la-politique-191244",
+          "outlet": "Le JDD",
+          "title": "Présidentielle 2027 : au premier meeting de Natacha Polony, à la rencontre des «orphelins» de la politique",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "theme": "travail",
+      "text": "Propose d’augmenter de 250 euros net par mois les salaires jusqu’à 4 500 euros brut en transférant une partie des cotisations vers la CSG.",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-au-premier-meeting-de-natacha-polony-a-la-rencontre-des-orphelins-de-la-politique-191244",
+          "outlet": "Le JDD",
+          "title": "Présidentielle 2027 : au premier meeting de Natacha Polony, à la rencontre des «orphelins» de la politique",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-samedi-12-decembre-2026_8299308.html",
+          "outlet": "franceinfo",
+          "title": "\"Nous avons dépassé les 300 promesses de parrainage\", annonce Natacha Polony",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "education",
+      "text": "Propose de supprimer le baccalauréat, de créer des certifications nationales anonymes et de réduire les effectifs par classe.",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-au-premier-meeting-de-natacha-polony-a-la-rencontre-des-orphelins-de-la-politique-191244",
+          "outlet": "Le JDD",
+          "title": "Présidentielle 2027 : au premier meeting de Natacha Polony, à la rencontre des «orphelins» de la politique",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Veut ouvrir « un chantier majeur contre la corruption et les conflits d'intérêts », protéger les lanceurs d'alerte et encadrer strictement les passages entre fonctions publiques stratégiques et intérêts privés.",
       "sources": [
@@ -98,7 +146,27 @@
       ]
     }
   ],
-  "meetings": [],
+  "meetings": [
+    {
+      "date": "2026-12-12",
+      "city": "Paris",
+      "title": "Premier meeting de campagne à l’Espace Charenton (12e arrondissement)",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/presidentielle-2027-au-premier-meeting-de-natacha-polony-a-la-rencontre-des-orphelins-de-la-politique-191244",
+          "outlet": "Le JDD",
+          "title": "Présidentielle 2027 : au premier meeting de Natacha Polony, à la rencontre des «orphelins» de la politique",
+          "date": "2026-12-13"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  ],
   "risques": [],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }
