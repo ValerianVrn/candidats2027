@@ -39,6 +39,66 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "travail",
+      "text": "Propose de fusionner CDI et CDD en un contrat de travail unique, le licenciement restant soumis à une « cause réelle et sérieuse ».",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme",
+          "outlet": "France 24 (AFP)",
+          "title": "Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+          "outlet": "franceinfo",
+          "title": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "sante",
+      "text": "Propose de permettre à chaque assuré de choisir entre l’Assurance maladie avec une complémentaire et un assureur privé « dès le premier euro », sur le modèle néerlandais.",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme",
+          "outlet": "France 24 (AFP)",
+          "title": "Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "education",
+      "text": "Propose de supprimer la carte scolaire en zone urbaine et de verser aux parents un « crédit éducation » par enfant, plus élevé pour les enfants des familles modestes.",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme",
+          "outlet": "France 24 (AFP)",
+          "title": "Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+          "outlet": "franceinfo",
+          "title": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "theme": "immigration",
+      "text": "Propose de plafonner à 100 000 par an les titres de séjour, de restreindre le regroupement familial et d’organiser un référendum sur l’immigration.",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+          "outlet": "franceinfo",
+          "title": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
       "theme": "securite",
       "text": "Propose d'étendre la déchéance de nationalité aux binationaux récemment naturalisés auteurs d'« actes délictuels graves et répétés ».",
       "sources": [
@@ -70,8 +130,14 @@
     },
     {
       "theme": "economie",
-      "text": "Propose 200 à 300 milliards d'euros d'économies de dépenses publiques, dont 80 milliards la première année, et un moratoire sur les normes.",
+      "text": "Propose 200 à 300 milliards d'euros d'économies de dépenses publiques, dont 80 milliards la première année, et un moratoire sur les normes. Il propose aussi de supprimer 450 000 postes dans la fonction publique, soit environ 30 milliards d’euros d’économies par an.",
       "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme",
+          "outlet": "France 24 (AFP)",
+          "title": "Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme",
+          "date": "2026-12-10"
+        },
         {
           "url": "https://www.europe1.fr/politique/presidentielle-2027-david-lisnard-promet-un-gouvernement-commando-et-200-milliards-deconomies-1206317",
           "outlet": "Europe 1",
@@ -218,5 +284,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-12"
+  "lastChecked": "2026-12-13"
 }
