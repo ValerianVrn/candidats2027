@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-14",
+    "summary": "Retrait de la candidature de Marine Tondelier après l'approbation par Les Écologistes de l'accord de coalition avec La France insoumise ; proposition et lieu du meeting précisés pour David Lisnard ; proposition ajoutée pour Anasse Kazib ; date limite de procuration mise à jour dans le guide de l'électeur.",
+    "changes": [
+      {
+        "candidate": "marine-tondelier",
+        "text": "Statut : candidature retirée le 13 décembre 2026, après l'approbation à 67 % des suffrages exprimés de l'accord de coalition entre Les Écologistes et La France insoumise. Ses positions sont retirées du quiz, qui ne compare que les candidatures actives."
+      },
+      {
+        "candidate": "david-lisnard",
+        "text": "Programme : étage de capitalisation obligatoire et individuel en complément du socle de retraite par répartition. Meeting du 13 décembre précisé : parc des expositions Eurexpo, à Chassieu (près de Lyon)."
+      },
+      {
+        "candidate": "anasse-kazib",
+        "text": "Programme (site officiel) : abrogation des « lois sécuritaires, racistes et islamophobes » et dissolution des « corps spéciaux de police »."
+      },
+      {
+        "candidate": null,
+        "text": "Guide de l'électeur : la procuration doit être faite au plus tard le vendredi précédant chaque tour de scrutin, à minuit."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+        "outlet": "France 24",
+        "title": "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race",
+        "outlet": "Euronews",
+        "title": "French Greens back hard-left Mélenchon in presidential race",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+        "outlet": "LCP",
+        "title": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://anasse2027.fr/programme",
+        "outlet": "anasse2027.fr",
+        "title": "Programme — Anasse Kazib 2027",
+        "date": "2026-12-14"
+      },
+      {
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
+        "outlet": "Service-Public.fr",
+        "title": "Vote par procuration",
+        "date": "2026-12-10"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "summary": "Non-lieu rendu en faveur de Juan Branco et avis du parquet général sur les QPC de Marine Le Pen ajoutés ; propositions ajoutées pour David Lisnard, Natacha Polony, Édouard Philippe, Gabriel Attal, Erwan Rohou, Christian Collovati et Olivier Becht ; réunions publiques ajoutées ou précisées pour Natacha Polony, Nathalie Arthaud et Jean-Luc Mélenchon.",
     "changes": [
