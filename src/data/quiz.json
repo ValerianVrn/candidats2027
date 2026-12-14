@@ -97,24 +97,6 @@
             }
           ]
         },
-        "marine-tondelier": {
-          "option": "avancer",
-          "kind": "declaration",
-          "sources": [
-            {
-              "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
-              "outlet": "franceinfo",
-              "title": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ?",
-              "date": "2026-09-30"
-            },
-            {
-              "url": "https://www.europe1.fr/politique/le-pen-retailleau-attal-que-proposent-les-principaux-candidats-a-la-presidentielle-pour-les-retraites-1114199",
-              "outlet": "Europe 1",
-              "title": "Le Pen, Retailleau, Attal... Que proposent les principaux candidats à la présidentielle pour les retraites ?",
-              "date": "2026-09-30"
-            }
-          ]
-        },
         "gabriel-attal": {
           "option": "supprimer-age",
           "kind": "declaration",
@@ -440,24 +422,6 @@
             }
           ]
         },
-        "marine-tondelier": {
-          "option": "contribution-ciblee",
-          "kind": "programme",
-          "sources": [
-            {
-              "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-              "outlet": "franceinfo",
-              "title": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 en France",
-              "date": "2026-11-12"
-            },
-            {
-              "url": "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election",
-              "outlet": "LCP",
-              "title": "Héritages et droits de succession: que proposent les candidats à l'élection présidentielle?",
-              "date": "2026-08-27"
-            }
-          ]
-        },
         "raphael-glucksmann": {
           "option": "contribution-ciblee",
           "kind": "programme",
@@ -644,24 +608,6 @@
               "outlet": "franceinfo",
               "title": "PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ?",
               "date": "2026-10-08"
-            }
-          ]
-        },
-        "marine-tondelier": {
-          "option": "augmenter",
-          "kind": "programme",
-          "sources": [
-            {
-              "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-              "outlet": "franceinfo",
-              "title": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 en France",
-              "date": "2026-11-12"
-            },
-            {
-              "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
-              "outlet": "Public Sénat",
-              "title": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
-              "date": "2026-11-12"
             }
           ]
         },
@@ -1400,24 +1346,6 @@
               "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
               "outlet": "franceinfo",
               "title": "Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 \"policiers, gendarmes et douaniers\" de proximité",
-              "date": "2026-11-12"
-            },
-            {
-              "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
-              "outlet": "Public Sénat",
-              "title": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
-              "date": "2026-11-12"
-            }
-          ]
-        },
-        "marine-tondelier": {
-          "option": "moyens-justice",
-          "kind": "programme",
-          "sources": [
-            {
-              "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-              "outlet": "franceinfo",
-              "title": "Présidentielle 2027 : Marine Tondelier promet l'ouverture de 2 000 centres de santé d'ici 2030 en France",
               "date": "2026-11-12"
             },
             {

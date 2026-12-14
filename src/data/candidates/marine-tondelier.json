@@ -3,19 +3,19 @@
   "firstName": "Marine",
   "lastName": "Tondelier",
   "genre": "f",
-  "status": "declare",
+  "status": "retire",
   "statusSources": [
     {
-      "url": "https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi",
-      "outlet": "LCP",
-      "title": "Candidature à la présidentielle: pas de choix définitif des Écologistes avant la mi-décembre",
-      "date": "2026-09-21"
+      "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+      "outlet": "France 24",
+      "title": "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon",
+      "date": "2026-12-13"
     },
     {
-      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-personne-ne-gagnera-seul-assure-marine-tondelier",
-      "outlet": "Public Sénat",
-      "title": "Présidentielle 2027 : « Personne ne gagnera seul », assure Marine Tondelier",
-      "date": "2026-11-05"
+      "url": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race",
+      "outlet": "Euronews",
+      "title": "French Greens back hard-left Mélenchon in presidential race",
+      "date": "2026-12-13"
     }
   ],
   "party": "les-ecologistes",
@@ -49,6 +49,23 @@
         "outlet": "franceinfo",
         "title": "Marine Tondelier désignée sans surprise pour représenter le parti Les Ecologistes à la primaire de la gauche en vue de la présidentielle 2027",
         "date": "2025-12-08"
+      }
+    ]
+  },
+  "withdrawal": {
+    "date": "2026-12-13",
+    "sources": [
+      {
+        "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+        "outlet": "France 24",
+        "title": "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race",
+        "outlet": "Euronews",
+        "title": "French Greens back hard-left Mélenchon in presidential race",
+        "date": "2026-12-13"
       }
     ]
   },
@@ -197,5 +214,5 @@
       "updatedAt": "2026-12-01"
     }
   ],
-  "lastChecked": "2026-12-13"
+  "lastChecked": "2026-12-14"
 }

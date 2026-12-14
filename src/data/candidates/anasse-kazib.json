@@ -156,6 +156,18 @@
           "date": "2026-12-07"
         }
       ]
+    },
+    {
+      "theme": "securite",
+      "text": "Propose d'abroger « toutes les lois sécuritaires, racistes et islamophobes », à commencer par la loi de 2004, et de dissoudre les « corps spéciaux de police ».",
+      "sources": [
+        {
+          "url": "https://anasse2027.fr/programme",
+          "outlet": "anasse2027.fr",
+          "title": "Programme — Anasse Kazib 2027",
+          "date": "2026-12-14"
+        }
+      ]
     }
   ],
   "meetings": [],
@@ -191,5 +203,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-13"
+  "lastChecked": "2026-12-14"
 }
