@@ -82,13 +82,13 @@
     "title": "Voter par procuration",
     "paragraphs": [
       {
-        "text": "Un électeur absent le jour du vote peut charger un autre électeur de voter à sa place dans son bureau de vote. Aucun justificatif d'absence n'est demandé. Faire la démarche au plus tôt permet de s'assurer de pouvoir voter par procuration le jour du vote.",
+        "text": "Un électeur absent le jour du vote peut charger un autre électeur de voter à sa place dans son bureau de vote. Aucun justificatif d'absence n'est demandé. La procuration doit être faite au plus tard le vendredi précédant chaque tour de scrutin, à minuit.",
         "sources": [
           {
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
             "outlet": "Service-Public.fr",
             "title": "Vote par procuration",
-            "date": "2026-02-02"
+            "date": "2026-12-10"
           }
         ]
       },
@@ -99,7 +99,7 @@
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
             "outlet": "Service-Public.fr",
             "title": "Vote par procuration",
-            "date": "2026-02-02"
+            "date": "2026-12-10"
           }
         ]
       },
@@ -110,7 +110,7 @@
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
             "outlet": "Service-Public.fr",
             "title": "Vote par procuration",
-            "date": "2026-02-02"
+            "date": "2026-12-10"
           }
         ]
       }
@@ -166,7 +166,7 @@
             "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604",
             "outlet": "Service-Public.fr",
             "title": "Vote par procuration",
-            "date": "2026-02-02"
+            "date": "2026-12-10"
           }
         ]
       }

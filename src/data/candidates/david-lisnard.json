@@ -39,6 +39,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "retraites",
+      "text": "Propose d'ajouter au socle de retraite par répartition un « étage de capitalisation obligatoire et individuel », pour que chacun puisse choisir son âge de départ en fonction de ce qu'il aura capitalisé.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+          "outlet": "LCP",
+          "title": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
       "theme": "travail",
       "text": "Propose de fusionner CDI et CDD en un contrat de travail unique, le licenciement restant soumis à une « cause réelle et sérieuse ».",
       "sources": [
@@ -171,18 +183,6 @@
       ]
     },
     {
-      "theme": "education",
-      "text": "Propose de développer les écoles d'ingénieurs et de relever le niveau de l'enseignement des mathématiques.",
-      "sources": [
-        {
-          "url": "https://www.france24.com/fr/info-en-continu/20260527-pr%C3%A9sidentielle-lisnard-veut-lib%C3%A9rer-l-innovation-en-supprimant-le-principe-de-pr%C3%A9caution",
-          "outlet": "France 24 (AFP)",
-          "title": "Présidentielle: Lisnard veut \"libérer l'innovation\" en supprimant le principe de précaution",
-          "date": "2026-05-27"
-        }
-      ]
-    },
-    {
       "theme": "ecologie",
       "text": "Propose de retirer le principe de précaution de la Constitution et de supprimer le ministère de l'Environnement.",
       "sources": [
@@ -204,9 +204,15 @@
   "meetings": [
     {
       "date": "2026-12-13",
-      "city": "Lyon",
-      "title": "Meeting",
+      "city": "Chassieu (près de Lyon)",
+      "title": "Meeting au parc des expositions Eurexpo",
       "sources": [
+        {
+          "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+          "outlet": "LCP",
+          "title": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+          "date": "2026-12-13"
+        },
         {
           "url": "https://www.france24.com/fr/info-en-continu/20261104-pr%C3%A9sidentielle-apr%C3%A8s-sa-campagne-virtuelle-lisnard-entre-dans-le-pays-du-r%C3%A9el",
           "outlet": "France 24 (AFP)",
@@ -284,5 +290,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-13"
+  "lastChecked": "2026-12-14"
 }
