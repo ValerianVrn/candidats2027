@@ -199,8 +199,8 @@
       "active": true,
       "title": "Projet de primaire de la droite et du centre",
       "statutJuridique": "Sans objet : processus politique, aucune procédure judiciaire",
-      "resume": "Le 28 octobre 2026, Gabriel Attal a appelé à une « primaire des démocrates » d'ici à la fin janvier 2027. Il s'est dit ouvert aux dates des 31 janvier et 7 février proposées par Bruno Retailleau. Leurs équipes se sont réunies le 17 novembre ; elles divergent sur la participation d'Éric Zemmour, que David Lisnard accepterait s'il respecte les critères de la primaire et que Bruno Retailleau et Gabriel Attal refusent. Édouard Philippe refuse d'y participer. Le 30 novembre 2026, un dîner organisé par Gérard Larcher avec les quatre candidats s'est terminé sans accord : selon lui, les divergences demeurent sur la méthode de départage et sur la tenue de débats préalables. Édouard Philippe reste opposé à une primaire mais s'est dit favorable à des débats entre les quatre candidats ; David Lisnard s'oppose à ces débats s'ils ne sont pas suivis d'une primaire. Le 6 décembre 2026, 187 parlementaires ont proposé dans La Tribune Dimanche un débat entre les quatre candidats devant des parlementaires, évoqué pour le 12 janvier 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau l'ont accepté ; David Lisnard n'a pas encore répondu.",
-      "impact": "Gérard Larcher s'est dit disponible pour une nouvelle rencontre ; aucune date n'a été fixée. Les sources ne précisent pas si les candidats battus à une éventuelle primaire se retireraient.",
+      "resume": "Le 28 octobre 2026, Gabriel Attal a appelé à une « primaire des démocrates » d'ici à la fin janvier 2027. Il s'est dit ouvert aux dates des 31 janvier et 7 février proposées par Bruno Retailleau. Leurs équipes se sont réunies le 17 novembre ; elles divergent sur la participation d'Éric Zemmour, que David Lisnard accepterait s'il respecte les critères de la primaire et que Bruno Retailleau et Gabriel Attal refusent. Édouard Philippe refuse d'y participer. Le 30 novembre 2026, un dîner organisé par Gérard Larcher avec les quatre candidats s'est terminé sans accord : selon lui, les divergences demeurent sur la méthode de départage et sur la tenue de débats préalables. Édouard Philippe reste opposé à une primaire mais s'est dit favorable à des débats entre les quatre candidats ; David Lisnard s'oppose à ces débats s'ils ne sont pas suivis d'une primaire. Le 6 décembre 2026, 187 parlementaires ont proposé dans La Tribune Dimanche un débat entre les quatre candidats devant des parlementaires, évoqué pour le 12 janvier 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau l'ont accepté ; David Lisnard n'a pas encore répondu. Le 14 décembre 2026, dans un entretien au Figaro, Gabriel Attal a pris acte que la primaire n'aura pas lieu ; il estime qu'Édouard Philippe « a décidé de torpiller son organisation » et annonce qu'il maintient sa candidature « jusqu'au bout ».",
+      "impact": "Selon Gabriel Attal, il n'y a « plus d'outil de sélection des candidatures avant le premier tour ». Les sources ne précisent pas si les candidats battus à une éventuelle primaire se retireraient.",
       "sources": [
         {
           "url": "https://www.france24.com/fr/france/20261028-gabriel-attal-pr%C3%B4ne-une-primaire-des-d%C3%A9mocrates-avant-l-%C3%A9lection-pr%C3%A9sidentielle-en-france",
@@ -255,10 +255,22 @@
           "outlet": "Public Sénat",
           "title": "Primaire de la droite et du centre : Gabriel Attal dénonce une « situation bloquée »",
           "date": "2026-12-07"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
+          "date": "2026-12-14"
+        },
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+          "outlet": "LCP",
+          "title": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+          "date": "2026-12-14"
         }
       ],
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-15"
     }
   ],
-  "lastChecked": "2026-12-14"
+  "lastChecked": "2026-12-15"
 }

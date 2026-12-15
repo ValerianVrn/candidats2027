@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-15",
+    "summary": "Gabriel Attal prend acte de l'absence de primaire de la droite et du centre et maintient sa candidature ; réunions publiques ajoutées pour Bruno Retailleau et Édouard Philippe ; propositions ajoutées pour Florian Philippot et Antoine Mikolajczak.",
+    "changes": [
+      {
+        "candidate": "gabriel-attal",
+        "text": "Projet de primaire de la droite et du centre : le 14 décembre 2026, Gabriel Attal a pris acte que la primaire n'aura pas lieu et annoncé qu'il maintient sa candidature."
+      },
+      {
+        "candidate": "bruno-retailleau",
+        "text": "Réunion publique annoncée le 18 décembre 2026 à Nîmes."
+      },
+      {
+        "candidate": "edouard-philippe",
+        "text": "Réunion publique du 12 décembre 2026 à Cesson-Sévigné ajoutée."
+      },
+      {
+        "candidate": "florian-philippot",
+        "text": "Programme (site officiel) : suppression des ARS et du Conseil de l'Ordre, sortie de l'OMS ; sortie de l'euro et renationalisation des autoroutes ; baisse de l'âge de départ à la retraite ; interdiction de l'abattage rituel sans étourdissement."
+      },
+      {
+        "candidate": "antoine-mikolajczak",
+        "text": "Programme (site officiel) : Chambre citoyenne pour l'écologie avec droit de veto ; « 350 pays de France » à la place des départements et intercommunalités."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
+        "date": "2026-12-14"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+        "outlet": "LCP",
+        "title": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+        "date": "2026-12-14"
+      },
+      {
+        "url": "https://www.ici.fr/occitanie/gard-30/nimes/bruno-retailleau-le-candidat-lr-a-l-election-presidentielle-2027-en-campagne-a-nimes-1399404",
+        "outlet": "ICI",
+        "title": "Présidentielle 2027 : le candidat LR Bruno Retailleau en campagne à Nîmes",
+        "date": "2026-12-14"
+      },
+      {
+        "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-armorique/presidentielle-2027-edouard-philippe-en-visite-pres-de-rennes-9143512",
+        "outlet": "ICI",
+        "title": "Présidentielle 2027 : Édouard Philippe en visite près de Rennes",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "outlet": "Les Patriotes",
+        "title": "Grandes orientations pour un projet patriote + le Frexit en 10 questions",
+        "date": "2026-12-15"
+      },
+      {
+        "url": "https://parti-equinoxe.fr/le-projet/",
+        "outlet": "Équinoxe",
+        "title": "Parti Équinoxe - Programme 2027",
+        "date": "2026-12-15"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "summary": "Retrait de la candidature de Marine Tondelier après l'approbation par Les Écologistes de l'accord de coalition avec La France insoumise ; proposition et lieu du meeting précisés pour David Lisnard ; proposition ajoutée pour Anasse Kazib ; date limite de procuration mise à jour dans le guide de l'électeur.",
     "changes": [
