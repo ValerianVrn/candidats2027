@@ -203,6 +203,19 @@
       ]
     },
     {
+      "date": "2026-12-12",
+      "city": "Cesson-Sévigné",
+      "title": "Réunion publique à la Glaz Arena",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-armorique/presidentielle-2027-edouard-philippe-en-visite-pres-de-rennes-9143512",
+          "outlet": "ICI",
+          "title": "Présidentielle 2027 : Édouard Philippe en visite près de Rennes",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "city": "Ajaccio",
       "title": "Meeting au Palais des Congrès",
@@ -379,5 +392,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-14"
+  "lastChecked": "2026-12-15"
 }

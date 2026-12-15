@@ -172,6 +172,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-18",
+      "city": "Nîmes",
+      "title": "Réunion publique « À vous la parole ! » à la Maison des professions libérales et de santé",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/occitanie/gard-30/nimes/bruno-retailleau-le-candidat-lr-a-l-election-presidentielle-2027-en-campagne-a-nimes-1399404",
+          "outlet": "ICI",
+          "title": "Présidentielle 2027 : le candidat LR Bruno Retailleau en campagne à Nîmes",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "city": "Nuillé-sur-Vicoin",
       "title": "Rencontre avec les électeurs à la salle des fêtes",
@@ -292,5 +305,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-14"
+  "lastChecked": "2026-12-15"
 }

@@ -45,6 +45,30 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "ecologie",
+      "text": "Propose une Chambre citoyenne pour l'écologie, permanente et organisée par le CESE, de 150 personnes tirées au sort, avec un droit de veto sur les lois qui la contredisent.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/le-projet/",
+          "outlet": "Équinoxe",
+          "title": "Parti Équinoxe - Programme 2027",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose de remplacer les départements et les intercommunalités par « 350 pays de France » dessinés en commun, avec une taxe territoriale unique et progressive.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/le-projet/",
+          "outlet": "Équinoxe",
+          "title": "Parti Équinoxe - Programme 2027",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
       "theme": "sante",
       "text": "Propose une taxe « santé » sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés identifiés par le Nutri-Score, rendu obligatoire.",
       "sources": [
@@ -119,5 +143,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-14"
+  "lastChecked": "2026-12-15"
 }
