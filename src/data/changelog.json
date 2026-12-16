@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-16",
+    "summary": "Réunion publique ajoutée pour Éric Zemmour ; propositions ajoutées pour Natacha Polony à partir de son site officiel.",
+    "changes": [
+      {
+        "candidate": "eric-zemmour",
+        "text": "Réunion publique annoncée le 16 décembre 2026 à Port-Saint-Père (Loire-Atlantique)."
+      },
+      {
+        "candidate": "natacha-polony",
+        "text": "Programme (site officiel) : encadrement et gel des loyers plafonnés pendant cinq ans ; service territorial obligatoire de trois ans pour les nouveaux médecins ; peines planchers de prison ferme dès la première condamnation pour violence ou narcotrafic."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lejdd.fr/politique/marine-le-pen-zelensky-a-paris-sortie-de-dune-3-les-4-infos-dont-vous-allez-entendre-parler-demain-191431",
+        "outlet": "Le JDD",
+        "title": "Marine Le Pen, Zelensky à Paris, sortie de Dune 3… Les 4 infos dont vous allez entendre parler demain",
+        "date": "2026-12-15"
+      },
+      {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/le-candidat-a-la-presidentielle-eric-zemmour-en-reunion-publique-dans-cette-commune-au-sud-de-nantes-be836796-f8a6-11f1-bc35-f5b0b2963f67",
+        "outlet": "Ouest-France",
+        "title": "Le candidat à la présidentielle Éric Zemmour en réunion publique dans cette commune au sud de Nantes",
+        "date": "2026-12-15"
+      },
+      {
+        "url": "https://natachapolony2027.fr/projet/mesures",
+        "outlet": "Natacha Polony 2027 (site officiel)",
+        "title": "Les 15 mesures",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "summary": "Gabriel Attal prend acte de l'absence de primaire de la droite et du centre et maintient sa candidature ; réunions publiques ajoutées pour Bruno Retailleau et Édouard Philippe ; propositions ajoutées pour Florian Philippot et Antoine Mikolajczak.",
     "changes": [
