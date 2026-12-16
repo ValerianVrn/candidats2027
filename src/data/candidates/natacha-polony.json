@@ -56,6 +56,42 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "logement",
+      "text": "Propose d'encadrer les loyers par un système national de points inspiré du modèle néerlandais et de geler pendant cinq ans les loyers nouvellement plafonnés, sauf amélioration du logement.",
+      "sources": [
+        {
+          "url": "https://natachapolony2027.fr/projet/mesures",
+          "outlet": "Natacha Polony 2027 (site officiel)",
+          "title": "Les 15 mesures",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "theme": "sante",
+      "text": "Propose un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension, afin de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés, et l'ouverture de 4 000 places supplémentaires par an en médecine.",
+      "sources": [
+        {
+          "url": "https://natachapolony2027.fr/projet/mesures",
+          "outlet": "Natacha Polony 2027 (site officiel)",
+          "title": "Les 15 mesures",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "theme": "securite",
+      "text": "Propose des peines planchers de prison ferme, courtes, immédiates et incompressibles dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic.",
+      "sources": [
+        {
+          "url": "https://natachapolony2027.fr/projet/mesures",
+          "outlet": "Natacha Polony 2027 (site officiel)",
+          "title": "Les 15 mesures",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
       "theme": "economie",
       "text": "Propose un « New Deal productif » financé par un fonds souverain de 400 milliards d’euros alimenté par l’épargne des ménages, avec l’objectif de créer un million d’emplois industriels d’ici 2037.",
       "sources": [
@@ -168,5 +204,5 @@
     }
   ],
   "risques": [],
-  "lastChecked": "2026-12-15"
+  "lastChecked": "2026-12-16"
 }
