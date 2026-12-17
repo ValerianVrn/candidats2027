@@ -187,6 +187,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-15",
+      "city": "Échirolles",
+      "title": "Réunion publique",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/auvergne-rhone-alpes/isere-38/grenoble/fabien-roussel-en-isere-je-m-en-fous-des-sondages-mon-combat-je-ne-le-deleguerai-a-personne-3467137",
+          "outlet": "ICI",
+          "title": "Présidentielle 2027 : Fabien Roussel en Isère, \"Je m'en fous des sondages, mon combat je ne le déléguerai à personne\"",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "city": "Avion",
       "title": "Premier meeting de campagne",
@@ -232,5 +245,5 @@
       "updatedAt": "2026-11-16"
     }
   ],
-  "lastChecked": "2026-12-16"
+  "lastChecked": "2026-12-17"
 }
