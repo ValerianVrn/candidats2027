@@ -48,7 +48,44 @@
       }
     ]
   },
-  "programme": [],
+  "programme": [
+    {
+      "theme": "europe",
+      "text": "Propose une « triple libération » : sortie de l'Union européenne, de l'euro et de l'OTAN.",
+      "sources": [
+        {
+          "url": "https://www.upr.fr/",
+          "outlet": "Union populaire républicaine (site officiel)",
+          "title": "Union Populaire Républicaine",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose la reconnaissance du vote blanc, le référendum d'initiative citoyenne et de « grands référendums » sur l'immigration, la dette et le nucléaire.",
+      "sources": [
+        {
+          "url": "https://www.upr.fr/",
+          "outlet": "Union populaire républicaine (site officiel)",
+          "title": "Union Populaire Républicaine",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "theme": "defense",
+      "text": "Propose le « retrait des organisations mondiales » et l'« incessibilité de l'arme nucléaire et du siège permanent ».",
+      "sources": [
+        {
+          "url": "https://www.upr.fr/",
+          "outlet": "Union populaire républicaine (site officiel)",
+          "title": "Union Populaire Républicaine",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ],
   "meetings": [],
   "risques": [
     {
@@ -76,5 +113,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-16"
+  "lastChecked": "2026-12-17"
 }

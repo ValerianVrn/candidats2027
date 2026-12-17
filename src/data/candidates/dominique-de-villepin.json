@@ -153,8 +153,14 @@
     },
     {
       "theme": "fiscalite",
-      "text": "Propose de restaurer l’impôt de solidarité sur la fortune (ISF), supprimé en 2018.",
+      "text": "Propose de rétablir l'impôt de solidarité sur la fortune (ISF), supprimé en 2018, « suivant un barème proche de celui de 2016 ».",
       "sources": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "outlet": "La France humaniste (programme « Réussir à nouveau »)",
+          "title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027",
+          "date": "2026-12-17"
+        },
         {
           "url": "https://www.publicsenat.fr/actualites/politique/dominique-de-villepin-annonce-sa-candidature-a-lelection-presidentielle-une-decision-lourde-et-difficile-declare-t-il",
           "outlet": "Public Sénat",
@@ -227,5 +233,5 @@
       "updatedAt": "2026-12-05"
     }
   ],
-  "lastChecked": "2026-12-16"
+  "lastChecked": "2026-12-17"
 }
