@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-17",
+    "summary": "Procédure de Marine Le Pen mise à jour après le refus de la Cour de cassation de transmettre ses QPC ; réunion publique ajoutée pour Fabien Roussel ; propositions ajoutées ou précisées pour François Asselineau et Dominique de Villepin à partir de leurs sites officiels.",
+    "changes": [
+      {
+        "candidate": "marine-le-pen",
+        "text": "Affaire des assistants d’eurodéputés : le 16 décembre 2026, la Cour de cassation n’a pas transmis les onze QPC au Conseil constitutionnel ; l’examen du pourvoi aura lieu le 4 mars 2027, la décision étant attendue environ quatre semaines plus tard."
+      },
+      {
+        "candidate": "fabien-roussel",
+        "text": "Réunion publique du 15 décembre 2026 à Échirolles (Isère) ajoutée."
+      },
+      {
+        "candidate": "francois-asselineau",
+        "text": "Programme (site officiel) : sortie de l’Union européenne, de l’euro et de l’OTAN ; vote blanc, référendum d’initiative citoyenne et référendums sur l’immigration, la dette et le nucléaire ; retrait des organisations mondiales."
+      },
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Programme (site officiel) : rétablissement de l’ISF précisé, « suivant un barème proche de celui de 2016 »."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html",
+        "outlet": "franceinfo",
+        "title": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel",
+        "date": "2026-12-16"
+      },
+      {
+        "url": "https://www.ici.fr/infos/faits-divers-justice/marine-le-pen-la-cour-de-cassation-refuse-de-transmettre-sa-qpc-son-pourvoi-examine-le-4-mars-7258090",
+        "outlet": "ICI",
+        "title": "Marine Le Pen : la Cour de cassation refuse de transmettre sa QPC, son pourvoi examiné le 4 mars 2027",
+        "date": "2026-12-16"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-marine-le-pen-sera-fixee-sur-son-sort-judiciaire-avant-le-scrutin",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
+        "date": "2026-12-16"
+      },
+      {
+        "url": "https://www.ici.fr/auvergne-rhone-alpes/isere-38/grenoble/fabien-roussel-en-isere-je-m-en-fous-des-sondages-mon-combat-je-ne-le-deleguerai-a-personne-3467137",
+        "outlet": "ICI",
+        "title": "Présidentielle 2027 : Fabien Roussel en Isère, \"Je m'en fous des sondages, mon combat je ne le déléguerai à personne\"",
+        "date": "2026-12-15"
+      },
+      {
+        "url": "https://www.upr.fr/",
+        "outlet": "Union populaire républicaine (site officiel)",
+        "title": "Union Populaire Républicaine",
+        "date": "2026-12-17"
+      },
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+        "outlet": "La France humaniste (programme « Réussir à nouveau »)",
+        "title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "summary": "Réunion publique ajoutée pour Éric Zemmour ; propositions ajoutées pour Natacha Polony à partir de son site officiel.",
     "changes": [
