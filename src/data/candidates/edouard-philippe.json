@@ -190,6 +190,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-16",
+      "city": "Pessac (Gironde)",
+      "title": "Réunion publique",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
+          "outlet": "franceinfo",
+          "title": "\"Un discours très difficile à transformer en vote\" : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "city": "Château-Gontier-sur-Mayenne",
       "title": "Déplacement de campagne",
@@ -392,5 +405,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-17"
+  "lastChecked": "2026-12-18"
 }

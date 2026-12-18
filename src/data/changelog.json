@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-18",
+    "summary": "Réunion publique ajoutée pour Édouard Philippe ; propositions sur la justice ajoutées pour Nicolas Dupont-Aignan à partir de son site officiel.",
+    "changes": [
+      {
+        "candidate": "edouard-philippe",
+        "text": "Réunion publique du 16 décembre 2026 à Pessac (Gironde) ajoutée."
+      },
+      {
+        "candidate": "nicolas-dupont-aignan",
+        "text": "Programme (site officiel) : perpétuité réelle, peines planchers élargies, majorité pénale à 16 ans et référendum sur la peine de mort pour les meurtres d’enfants."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
+        "outlet": "franceinfo",
+        "title": "\"Un discours très difficile à transformer en vote\" : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+        "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "outlet": "Debout la France (site officiel)",
+        "title": "Justice",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "summary": "Procédure de Marine Le Pen mise à jour après le refus de la Cour de cassation de transmettre ses QPC ; réunion publique ajoutée pour Fabien Roussel ; propositions ajoutées ou précisées pour François Asselineau et Dominique de Villepin à partir de leurs sites officiels.",
     "changes": [
