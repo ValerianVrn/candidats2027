@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-19",
+    "summary": "Propositions ajoutées pour Dominique de Villepin sur les Outre-mer et pour Jean-Luc Mélenchon sur l'eau en Guadeloupe.",
+    "changes": [
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Programme : secrétariat d'État et conseil des Outre-mer, préfet maritime à Fort-de-France, statuts « à la carte » et lois de programmation sur quinze ans."
+      },
+      {
+        "candidate": "jean-luc-melenchon",
+        "text": "Programme : plan de 2,3 milliards d'euros pour l'eau en Guadeloupe, dont 670 millions d'euros dès la première année."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://la1ere.franceinfo.fr/martinique/dominique-de-villepin-en-martinique-evolution-institutionnelle-sargasses-prefet-maritime-le-candidat-presente-ses-premieres-orientations-ultramarines-1768757.html",
+        "outlet": "Outre-mer La 1ère (franceinfo)",
+        "title": "Dominique de Villepin en Martinique : évolution institutionnelle, sargasses, préfet maritime...Le candidat présente ses premières orientations ultramarines",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "summary": "Réunion publique ajoutée pour Édouard Philippe ; propositions sur la justice ajoutées pour Nicolas Dupont-Aignan à partir de son site officiel.",
     "changes": [

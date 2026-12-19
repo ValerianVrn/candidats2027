@@ -50,6 +50,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "institutions",
+      "text": "Propose, pour les Outre-mer, de créer un secrétariat d'État aux Outre-mer, un conseil des Outre-mer et un poste de préfet maritime à Fort-de-France, d'adapter les statuts des territoires « à la carte » et d'adopter des lois de programmation sur quinze ans.",
+      "sources": [
+        {
+          "url": "https://la1ere.franceinfo.fr/martinique/dominique-de-villepin-en-martinique-evolution-institutionnelle-sargasses-prefet-maritime-le-candidat-presente-ses-premieres-orientations-ultramarines-1768757.html",
+          "outlet": "Outre-mer La 1ère (franceinfo)",
+          "title": "Dominique de Villepin en Martinique : évolution institutionnelle, sargasses, préfet maritime...Le candidat présente ses premières orientations ultramarines",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
       "theme": "logement",
       "text": "Propose de créer une « Banque publique du logement », une « Garantie Locative Universelle » pour l'accès à la location privée, et d'accélérer la production et la rénovation de logements sociaux.",
       "sources": [
@@ -233,5 +245,5 @@
       "updatedAt": "2026-12-05"
     }
   ],
-  "lastChecked": "2026-12-18"
+  "lastChecked": "2026-12-19"
 }
