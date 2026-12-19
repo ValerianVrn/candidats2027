@@ -59,6 +59,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "ecologie",
+      "text": "Propose un plan de 2,3 milliards d'euros pour l'eau en Guadeloupe, dont 670 millions d'euros dès la première année, dans le cadre d'une « opération d'intérêt national de sept ans ».",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html",
+          "outlet": "franceinfo",
+          "title": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
       "theme": "institutions",
       "text": "Propose d'instaurer le droit de vote à 16 ans.",
       "sources": [
@@ -327,5 +339,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-18"
+  "lastChecked": "2026-12-19"
 }
