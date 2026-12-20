@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-20",
+    "summary": "Banquet de Noël du 18 décembre 2026 à Colmar ajouté pour Marine Le Pen ; proposition sur les autoroutes ajoutée pour Dominique de Villepin.",
+    "changes": [
+      {
+        "candidate": "marine-le-pen",
+        "text": "Banquet de Noël du Rassemblement national du 18 décembre 2026 à Colmar ajouté aux réunions publiques."
+      },
+      {
+        "candidate": "dominique-de-villepin",
+        "text": "Programme : reprise des autoroutes en régie directe."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
+        "outlet": "franceinfo",
+        "title": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
+        "date": "2026-12-19"
+      },
+      {
+        "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+        "outlet": "LCP",
+        "title": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "summary": "Propositions ajoutées pour Dominique de Villepin sur les Outre-mer et pour Jean-Luc Mélenchon sur l'eau en Guadeloupe.",
     "changes": [
