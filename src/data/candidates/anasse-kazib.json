@@ -63,7 +63,7 @@
     },
     {
       "theme": "travail",
-      "text": "Propose d'interdire les licenciements et de répartir le travail sur une semaine de 28 heures sans baisse de salaire.",
+      "text": "Propose d'interdire les licenciements, de supprimer les aides publiques aux grandes entreprises et de répartir le travail sur une semaine de 28 heures sans baisse de salaire.",
       "sources": [
         {
           "url": "https://anasse2027.fr/programme",
@@ -135,7 +135,7 @@
     },
     {
       "theme": "defense",
-      "text": "Propose « pas un euro pour la guerre » et le « démantèlement de la machine de guerre française ».",
+      "text": "Propose « pas un euro pour la guerre », le « démantèlement de la machine de guerre française » et le retrait des troupes françaises à l'étranger.",
       "sources": [
         {
           "url": "https://anasse2027.fr/programme",
@@ -147,7 +147,7 @@
     },
     {
       "theme": "education",
-      "text": "Propose un revenu étudiant à hauteur du Smic, financé par le patronat.",
+      "text": "Propose un revenu étudiant à hauteur du Smic, financé par le patronat, et l'abrogation de Parcoursup.",
       "sources": [
         {
           "url": "https://anasse2027.fr/programme",
@@ -203,5 +203,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-20"
+  "lastChecked": "2026-12-21"
 }
