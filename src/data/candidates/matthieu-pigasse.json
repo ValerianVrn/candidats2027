@@ -3,19 +3,19 @@
   "firstName": "Matthieu",
   "lastName": "Pigasse",
   "genre": "m",
-  "status": "potentiel",
+  "status": "retire",
   "statusSources": [
     {
-      "url": "https://www.france24.com/fr/info-en-continu/20260924-vacances-luxueuses-primaire-les-ambitions-pr%C3%A9sidentielles-de-pigasse-contrari%C3%A9es",
+      "url": "https://www.france24.com/fr/info-en-continu/20261220-pr%C3%A9sidentielle-matthieu-pigasse-pr%C3%B4ne-une-coalition-autour-de-m%C3%A9lenchon",
       "outlet": "France 24",
-      "title": "Vacances luxueuses, primaire: les ambitions présidentielles de Pigasse contrariées",
-      "date": "2026-09-24"
+      "title": "Présidentielle: Matthieu Pigasse prône une \"coalition\" autour de Mélenchon",
+      "date": "2026-12-20"
     },
     {
-      "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-      "outlet": "LCP",
-      "title": "Présidentielle 2027: la liste des candidats déclarés et potentiels",
-      "date": "2026-11-10"
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
+      "outlet": "franceinfo",
+      "title": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+      "date": "2026-12-20"
     }
   ],
   "party": null,
@@ -28,10 +28,27 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurocks2026_TDM_MP_NathanFabry.jpg"
   },
   "declaration": null,
+  "withdrawal": {
+    "date": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.france24.com/fr/info-en-continu/20261220-pr%C3%A9sidentielle-matthieu-pigasse-pr%C3%B4ne-une-coalition-autour-de-m%C3%A9lenchon",
+        "outlet": "France 24",
+        "title": "Présidentielle: Matthieu Pigasse prône une \"coalition\" autour de Mélenchon",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+        "date": "2026-12-20"
+      }
+    ]
+  },
   "qualified2022": null,
   "parrainages": null,
   "programme": [],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-20"
+  "lastChecked": "2026-12-21"
 }

@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-21",
+    "summary": "Matthieu Pigasse a déclaré le 20 décembre 2026 ne pas être candidat ; propositions ajoutées pour Anasse Kazib et Clara Egger à partir de leurs sites officiels.",
+    "changes": [
+      {
+        "candidate": "matthieu-pigasse",
+        "text": "Statut passé à « A renoncé » : le 20 décembre 2026, sur Sud Radio, Matthieu Pigasse a déclaré ne pas être candidat et a appelé à une « coalition » autour de Jean-Luc Mélenchon."
+      },
+      {
+        "candidate": "anasse-kazib",
+        "text": "Programme (site officiel) : suppression des aides publiques aux grandes entreprises, abrogation de Parcoursup et retrait des troupes françaises à l'étranger."
+      },
+      {
+        "candidate": "clara-egger",
+        "text": "Programme (site officiel) : référendums sur les traités, le nucléaire, les retraites, les politiques environnementales et les lois touchant au pouvoir judiciaire ; position sur une sortie de l'Union européenne."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
+        "outlet": "franceinfo",
+        "title": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.france24.com/fr/info-en-continu/20261220-pr%C3%A9sidentielle-matthieu-pigasse-pr%C3%B4ne-une-coalition-autour-de-m%C3%A9lenchon",
+        "outlet": "France 24",
+        "title": "Présidentielle: Matthieu Pigasse prône une \"coalition\" autour de Mélenchon",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://anasse2027.fr/programme",
+        "outlet": "anasse2027.fr",
+        "title": "Programme — Anasse Kazib 2027",
+        "date": "2026-12-07"
+      },
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "outlet": "solutiondemocratique.fr",
+        "title": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "date": "2026-12-07"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "summary": "Banquet de Noël du 18 décembre 2026 à Colmar ajouté pour Marine Le Pen ; proposition sur les autoroutes ajoutée pour Dominique de Villepin.",
     "changes": [
