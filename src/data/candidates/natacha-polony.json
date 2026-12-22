@@ -56,6 +56,30 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "immigration",
+      "text": "Propose de conditionner le regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à deux Smic bruts, de rétablir le délit de séjour irrégulier, de renégocier les accords de Schengen, d'externaliser les demandes d'asile et de conditionner la délivrance des visas et l'aide publique au développement à la coopération des pays d'origine sur les retours.",
+      "sources": [
+        {
+          "url": "https://natachapolony2027.fr/projet/mesures",
+          "outlet": "Natacha Polony 2027 (site officiel)",
+          "title": "Les 15 mesures",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose d'instaurer le référendum d'initiative citoyenne : un million de signatures en dix-huit mois pour réviser la Constitution, 500 000 signatures en un an pour proposer une loi et 500 000 signatures en cent jours pour abroger une loi récemment votée.",
+      "sources": [
+        {
+          "url": "https://natachapolony2027.fr/projet/mesures",
+          "outlet": "Natacha Polony 2027 (site officiel)",
+          "title": "Les 15 mesures",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
       "theme": "logement",
       "text": "Propose d'encadrer les loyers par un système national de points inspiré du modèle néerlandais et de geler pendant cinq ans les loyers nouvellement plafonnés, sauf amélioration du logement.",
       "sources": [
@@ -152,18 +176,6 @@
       ]
     },
     {
-      "theme": "travail",
-      "text": "Veut « augmenter les salaires de 20 à 30 % ».",
-      "sources": [
-        {
-          "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
-          "outlet": "LCP",
-          "title": "Natacha Polony annonce sa candidature à l'élection présidentielle",
-          "date": "2026-10-14"
-        }
-      ]
-    },
-    {
       "theme": "economie",
       "text": "Propose « un état d'urgence de la production », avec une priorité à la production française dans la commande publique et la fin des aides aux entreprises non liées à une production sur le territoire national.",
       "sources": [
@@ -204,5 +216,5 @@
     }
   ],
   "risques": [],
-  "lastChecked": "2026-12-21"
+  "lastChecked": "2026-12-22"
 }
