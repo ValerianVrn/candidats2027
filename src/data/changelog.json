@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-22",
+    "summary": "Propositions ajoutées pour Natacha Polony et Antoine Mikolajczak à partir de leurs sites officiels.",
+    "changes": [
+      {
+        "candidate": "natacha-polony",
+        "text": "Programme (site officiel) : plan sur l'immigration (regroupement familial, délit de séjour irrégulier, Schengen, asile, visas) et référendum d'initiative citoyenne ; une proposition moins précise sur les salaires est retirée."
+      },
+      {
+        "candidate": "antoine-mikolajczak",
+        "text": "Programme (site officiel) : priorité à la souveraineté dans la commande publique, aides aux entreprises sous conditions, droit constitutionnel à une alimentation durable et sécurité sociale de l'alimentation."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://natachapolony2027.fr/projet/mesures",
+        "outlet": "Natacha Polony 2027 (site officiel)",
+        "title": "Les 15 mesures",
+        "date": "2026-12-22"
+      },
+      {
+        "url": "https://parti-equinoxe.fr/le-projet/",
+        "outlet": "Équinoxe",
+        "title": "Parti Équinoxe - Programme 2027",
+        "date": "2026-12-22"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "summary": "Matthieu Pigasse a déclaré le 20 décembre 2026 ne pas être candidat ; propositions ajoutées pour Anasse Kazib et Clara Egger à partir de leurs sites officiels.",
     "changes": [

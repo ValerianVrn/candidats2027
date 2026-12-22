@@ -45,6 +45,30 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "economie",
+      "text": "Propose que la commande publique française et européenne privilégie la souveraineté, notamment dans la défense, l'énergie et le numérique, et d'accorder les aides aux entreprises sous conditions.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/le-projet/",
+          "outlet": "Équinoxe",
+          "title": "Parti Équinoxe - Programme 2027",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "theme": "agriculture",
+      "text": "Propose d'inscrire dans la Constitution l'alimentation durable comme un droit et de poursuivre les expérimentations territoriales de sécurité sociale de l'alimentation.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/le-projet/",
+          "outlet": "Équinoxe",
+          "title": "Parti Équinoxe - Programme 2027",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
       "theme": "ecologie",
       "text": "Propose une Chambre citoyenne pour l'écologie, permanente et organisée par le CESE, de 150 personnes tirées au sort, avec un droit de veto sur les lois qui la contredisent.",
       "sources": [
@@ -143,5 +167,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-21"
+  "lastChecked": "2026-12-22"
 }
