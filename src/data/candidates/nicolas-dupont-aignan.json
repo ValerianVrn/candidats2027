@@ -65,6 +65,18 @@
   },
   "programme": [
     {
+      "theme": "agriculture",
+      "text": "Propose de sortir de la Politique agricole commune pour rétablir une politique agricole nationale, de rompre les accords de libre-échange signés par la Commission européenne, de supprimer les cotisations sociales agricoles et tout droit de succession sur les 100 premiers hectares transmis, et de réserver aux producteurs français 50 % puis progressivement 80 % des commandes publiques.",
+      "sources": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/agriculture/",
+          "outlet": "Debout la France (site officiel)",
+          "title": "Agriculture",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
       "theme": "securite",
       "text": "Propose d'instaurer une peine de perpétuité réelle et non modifiable, de réinstaurer et d'élargir les peines planchers pour toute agression contre policiers, gendarmes, pompiers, enseignants et soignants, de baisser la majorité pénale à 16 ans et de soumettre à référendum le rétablissement de la peine de mort pour les meurtres d'enfants.",
       "sources": [
@@ -187,5 +199,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-23"
+  "lastChecked": "2026-12-24"
 }

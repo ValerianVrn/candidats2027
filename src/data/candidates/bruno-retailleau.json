@@ -172,6 +172,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-22",
+      "city": "Belfort",
+      "title": "Meeting à la salle des fêtes",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-belfort-montbeliard/presidentielle-2027-a-belfort-bruno-retailleau-affiche-ses-soutiens-mais-la-droite-locale-est-partagee-3471307",
+          "outlet": "ICI Belfort-Montbéliard",
+          "title": "Présidentielle 2027 : à Belfort, Bruno Retailleau affiche ses soutiens, mais la droite locale est partagée",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "city": "Nîmes",
       "title": "Réunion publique « À vous la parole ! » à la Maison des professions libérales et de santé",
@@ -181,6 +194,19 @@
           "outlet": "ICI",
           "title": "Présidentielle 2027 : le candidat LR Bruno Retailleau en campagne à Nîmes",
           "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "city": "Valence",
+      "title": "Réunion publique « À vous la parole » au stade Pompidou",
+      "sources": [
+        {
+          "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341",
+          "outlet": "ICI Drôme Ardèche",
+          "title": "\"Je prendrai ma responsabilité\" : à Valence, Bruno Retailleau n’exclut pas de renoncer à la présidentielle",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -305,5 +331,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-23"
+  "lastChecked": "2026-12-24"
 }
