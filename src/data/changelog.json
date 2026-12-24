@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-24",
+    "summary": "Réunions publiques de Valence et Belfort ajoutées pour Bruno Retailleau ; propositions sur l’agriculture ajoutées pour Nicolas Dupont-Aignan à partir de son site officiel.",
+    "changes": [
+      {
+        "candidate": "bruno-retailleau",
+        "text": "Réunions publiques du 17 décembre 2026 à Valence (Drôme) et du 22 décembre 2026 à Belfort ajoutées."
+      },
+      {
+        "candidate": "nicolas-dupont-aignan",
+        "text": "Programme (site officiel) : sortie de la Politique agricole commune, suppression des cotisations sociales agricoles et des droits de succession sur les 100 premiers hectares, part des commandes publiques réservée aux producteurs français."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341",
+        "outlet": "ICI Drôme Ardèche",
+        "title": "\"Je prendrai ma responsabilité\" : à Valence, Bruno Retailleau n’exclut pas de renoncer à la présidentielle",
+        "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-belfort-montbeliard/presidentielle-2027-a-belfort-bruno-retailleau-affiche-ses-soutiens-mais-la-droite-locale-est-partagee-3471307",
+        "outlet": "ICI Belfort-Montbéliard",
+        "title": "Présidentielle 2027 : à Belfort, Bruno Retailleau affiche ses soutiens, mais la droite locale est partagée",
+        "date": "2026-12-23"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "outlet": "Debout la France (site officiel)",
+        "title": "Agriculture",
+        "date": "2026-12-24"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "summary": "Propositions ajoutées pour Natacha Polony et Antoine Mikolajczak à partir de leurs sites officiels.",
     "changes": [
