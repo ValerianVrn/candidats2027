@@ -44,6 +44,30 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "education",
+      "text": "Propose de repenser la formation des enseignants et de revaloriser leur salaire, et de créer un prêt garanti par l’État pour les étudiants.",
+      "sources": [
+        {
+          "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sociale/",
+          "outlet": "Site de campagne d'Olivier Becht",
+          "title": "La refondation sociale",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "theme": "retraites",
+      "text": "Propose des « Maisons de Vie » animées par les collectivités sur la base du bénévolat, où les bénévoles gagneraient des points pour leur retraite.",
+      "sources": [
+        {
+          "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sociale/",
+          "outlet": "Site de campagne d'Olivier Becht",
+          "title": "La refondation sociale",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
       "theme": "economie",
       "text": "Propose de ne pas modifier le taux des impôts, d’appliquer un « rabot » de 3 % sur toutes les dépenses publiques (environ 50 milliards d’euros d’économies) et de revenir à l’équilibre budgétaire en moins de sept ans.",
       "sources": [
@@ -142,5 +166,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-24"
+  "lastChecked": "2026-12-25"
 }

@@ -116,7 +116,27 @@
       ]
     }
   ],
-  "meetings": [],
+  "meetings": [
+    {
+      "date": "2026-12-26",
+      "city": "Le Gosier (Guadeloupe)",
+      "title": "Meeting public à l’espace An Fon La (Bouliqui)",
+      "sources": [
+        {
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-1770383.html",
+          "outlet": "Guadeloupe La 1ère (franceinfo)",
+          "title": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
+          "date": "2026-12-24"
+        },
+        {
+          "url": "https://la1ere.franceinfo.fr/presidentielle-2027-teddy-riner-attendu-en-guadeloupe-pour-son-premier-meeting-de-campagne-1770344.html",
+          "outlet": "Outre-mer La 1ère (franceinfo)",
+          "title": "Présidentielle 2027 : Teddy Riner attendu en Guadeloupe pour son premier meeting de campagne",
+          "date": "2026-12-24"
+        }
+      ]
+    }
+  ],
   "risques": [
     {
       "id": "redressement-fiscal-voitures-de-luxe",
@@ -203,5 +223,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-24"
+  "lastChecked": "2026-12-25"
 }
