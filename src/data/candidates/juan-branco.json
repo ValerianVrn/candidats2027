@@ -44,6 +44,42 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "economie",
+      "text": "Propose la nationalisation du marché de l’électricité, de l’eau, de la santé, des télécoms et des autoroutes.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-priorites",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "theme": "travail",
+      "text": "Propose une « déconcentration » du SMIC, avec un seuil minimal national relevé à 1 500 euros net.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-economie",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "theme": "institutions",
+      "text": "Propose de supprimer le poste de Premier ministre et de porter le mandat présidentiel à sept ans, limité à trois mandats.",
+      "sources": [
+        {
+          "url": "https://ruches.org/le-projet#sec-democratie",
+          "outlet": "Les Ruches (site officiel)",
+          "title": "Le projet",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
       "theme": "europe",
       "text": "Propose des référendums sur la sortie de l'Union européenne, de l'euro, du Conseil de l'Europe et/ou de l'espace Schengen, ainsi que sur la sortie de l'OTAN (commandement intégré ou traité).",
       "sources": [
@@ -100,18 +136,6 @@
           "outlet": "Les Ruches (site officiel)",
           "title": "Le Projet 2027 — Programme en 6 piliers",
           "date": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "theme": "institutions",
-      "text": "Défend davantage de démocratie directe et une refonte du rapport entre citoyens et pouvoir politique.",
-      "sources": [
-        {
-          "url": "https://www.cnews.fr/france/2026-10-04/presidentielle-2027-qui-sont-ces-candidats-etonnants-qui-veulent-se-lancer-dans",
-          "outlet": "CNews",
-          "title": "Présidentielle 2027 : qui sont ces candidats étonnants qui veulent se lancer dans la course à l'Élysée ?",
-          "date": "2026-10-04"
         }
       ]
     },
@@ -173,5 +197,5 @@
       "updatedAt": "2026-12-13"
     }
   ],
-  "lastChecked": "2026-12-24"
+  "lastChecked": "2026-12-25"
 }
