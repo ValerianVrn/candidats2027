@@ -39,6 +39,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "economie",
+      "text": "Défend le « contrôle des travailleurs » sur les comptes des entreprises (« Sortez les comptes et on vérifie »).",
+      "sources": [
+        {
+          "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+          "outlet": "NPA-Révolutionnaires",
+          "title": "Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre [vidéo et texte]",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
       "theme": "travail",
       "text": "Propose l'interdiction de tous les licenciements et le partage du temps de travail sans perte de salaire.",
       "sources": [
@@ -77,5 +89,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-26"
+  "lastChecked": "2026-12-27"
 }
