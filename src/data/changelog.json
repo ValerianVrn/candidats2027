@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-27",
+    "summary": "Proposition ajoutée pour Selma Labib à partir du site officiel du NPA-Révolutionnaires.",
+    "changes": [
+      {
+        "candidate": "selma-labib",
+        "text": "Programme (site officiel) : « contrôle des travailleurs » sur les comptes des entreprises."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+        "outlet": "NPA-Révolutionnaires",
+        "title": "Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre [vidéo et texte]",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "summary": "Meeting du 26 décembre 2026 au Gosier ajouté pour Teddy Riner ; propositions ajoutées pour Juan Branco et Olivier Becht à partir de leurs sites officiels.",
     "changes": [
