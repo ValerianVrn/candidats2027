@@ -190,6 +190,19 @@
   ],
   "meetings": [
     {
+      "date": "2026-12-19",
+      "city": "Templeuve-en-Pévèle (Nord)",
+      "title": "Réunion publique",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261219-pr%C3%A9sidentielle-dans-le-nord-%C3%A9douard-philippe-d%C3%A9roule-sa-campagne-sans-renverser-la-table",
+          "outlet": "France 24 (AFP)",
+          "title": "Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans \"renverser la table\"",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "city": "Pessac (Gironde)",
       "title": "Réunion publique",
@@ -405,5 +418,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-27"
+  "lastChecked": "2026-12-28"
 }
