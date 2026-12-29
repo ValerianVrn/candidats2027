@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-29",
+    "summary": "Deux propositions de programme ajoutées pour Delphine Batho.",
+    "changes": [
+      {
+        "candidate": "delphine-batho",
+        "text": "Programme : interdiction des pesticides cancérogènes (première mesure annoncée) et « décroissance différenciée », selon une dépêche AFP du 24 décembre 2026."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.france24.com/fr/info-en-continu/20261224-seule-candidate-%C3%A9cologiste-batho-assure-que-ses-parrainages-avancent-pas-mal",
+        "outlet": "France 24 (AFP)",
+        "title": "\"Seule candidate\" écologiste, Batho assure que ses parrainages \"avancent pas mal\"",
+        "date": "2026-12-24"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "summary": "Réunions publiques du 19 décembre 2026 ajoutées pour Édouard Philippe et Bruno Retailleau ; guide de l'électeur mis à jour avec les nouvelles dates limites d'inscription sur les listes électorales.",
     "changes": [
