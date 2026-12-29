@@ -50,6 +50,30 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "agriculture",
+      "text": "Promet, comme première mesure si elle est élue, l'interdiction des pesticides cancérogènes.",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261224-seule-candidate-%C3%A9cologiste-batho-assure-que-ses-parrainages-avancent-pas-mal",
+          "outlet": "France 24 (AFP)",
+          "title": "\"Seule candidate\" écologiste, Batho assure que ses parrainages \"avancent pas mal\"",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "theme": "economie",
+      "text": "Propose une « décroissance différenciée » et de fonder le budget de l'État sur des objectifs d'état de santé de la France plutôt que sur des objectifs de croissance du PIB.",
+      "sources": [
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261224-seule-candidate-%C3%A9cologiste-batho-assure-que-ses-parrainages-avancent-pas-mal",
+          "outlet": "France 24 (AFP)",
+          "title": "\"Seule candidate\" écologiste, Batho assure que ses parrainages \"avancent pas mal\"",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
       "theme": "securite",
       "text": "Propose une brigade des mineurs spécialisée dans tous les départements et un dispositif exceptionnel pour réexaminer 70 000 plaintes.",
       "sources": [
@@ -64,5 +88,5 @@
   ],
   "meetings": [],
   "risques": [],
-  "lastChecked": "2026-12-28"
+  "lastChecked": "2026-12-29"
 }
