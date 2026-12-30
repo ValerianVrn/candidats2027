@@ -39,6 +39,18 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "institutions",
+      "text": "Propose de rétablir un septennat « renouvelable une fois » et de gouverner « largement par ordonnances » dès l'été 2027 ; veut réviser l'article 11 de la Constitution pour que toute loi puisse être soumise à référendum.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+          "outlet": "LCP",
+          "title": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
       "theme": "retraites",
       "text": "Propose d'ajouter au socle de retraite par répartition un « étage de capitalisation obligatoire et individuel », pour que chacun puisse choisir son âge de départ en fonction de ce qu'il aura capitalisé.",
       "sources": [
@@ -290,5 +302,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2026-12-29"
+  "lastChecked": "2026-12-30"
 }

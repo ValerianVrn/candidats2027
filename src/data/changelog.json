@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-30",
+    "summary": "Propositions de programme ajoutées pour David Lisnard et Teddy Riner.",
+    "changes": [
+      {
+        "candidate": "david-lisnard",
+        "text": "Programme : septennat renouvelable une fois, recours aux ordonnances dès l'été 2027 et révision de l'article 11 de la Constitution, selon un entretien publié le 28 décembre 2026."
+      },
+      {
+        "candidate": "teddy-riner",
+        "text": "Programme : plan de l'eau sur cinq ans dans les Outre-mer et négociation des prix de dix produits essentiels, annoncés lors de son meeting du 26 décembre 2026 en Guadeloupe."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+        "outlet": "LCP",
+        "title": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
+        "date": "2026-12-28"
+      },
+      {
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "outlet": "LCP",
+        "title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "summary": "Deux propositions de programme ajoutées pour Delphine Batho.",
     "changes": [

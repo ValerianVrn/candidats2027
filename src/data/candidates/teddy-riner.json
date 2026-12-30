@@ -50,6 +50,30 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "ecologie",
+      "text": "Propose de lancer dès le début du quinquennat « un grand plan de l'eau sur cinq ans, avec un partenariat public-privé » dans les Outre-mer.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+          "outlet": "LCP",
+          "title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "theme": "economie",
+      "text": "Propose, contre la vie chère, de demander aux associations de consommateurs de choisir « dix produits essentiels » dont les préfets négocieraient les prix avec les enseignes de distribution.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+          "outlet": "LCP",
+          "title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
       "theme": "defense",
       "text": "Veut arrêter l’aide financière de la France à l’Ukraine, estimant que la France « n’a plus les moyens », et se dit prêt à « s’asseoir avec la Russie et Zelensky ».",
       "sources": [
@@ -223,5 +247,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-29"
+  "lastChecked": "2026-12-30"
 }
