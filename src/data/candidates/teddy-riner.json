@@ -50,6 +50,30 @@
   "parrainages": null,
   "programme": [
     {
+      "theme": "securite",
+      "text": "Propose de « sécuriser les frontières » en Guyane avec des « moyens terrestres, maritimes et aériens », le recours aux drones et aux scanners pour renforcer les contrôles, et une coopération avec le Brésil et le Suriname.",
+      "sources": [
+        {
+          "url": "https://la1ere.franceinfo.fr/guyane/contenu-sans-titre-30-12-2026-1771862.html",
+          "outlet": "Outre-mer La 1ère (franceinfo)",
+          "title": "Teddy Riner en Guyane : sécurité, économie et développement au cœur de son programme présidentiel",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "theme": "economie",
+      "text": "Propose la création d'un fonds de développement consacré aux territoires ultramarins.",
+      "sources": [
+        {
+          "url": "https://la1ere.franceinfo.fr/guyane/contenu-sans-titre-30-12-2026-1771862.html",
+          "outlet": "Outre-mer La 1ère (franceinfo)",
+          "title": "Teddy Riner en Guyane : sécurité, économie et développement au cœur de son programme présidentiel",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
       "theme": "ecologie",
       "text": "Propose de lancer dès le début du quinquennat « un grand plan de l'eau sur cinq ans, avec un partenariat public-privé » dans les Outre-mer.",
       "sources": [
@@ -247,5 +271,5 @@
       "updatedAt": "2026-11-17"
     }
   ],
-  "lastChecked": "2026-12-30"
+  "lastChecked": "2026-12-31"
 }

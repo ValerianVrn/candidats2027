@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-31",
+    "summary": "Deux propositions de programme ajoutées pour Teddy Riner.",
+    "changes": [
+      {
+        "candidate": "teddy-riner",
+        "text": "Programme : sécurisation des frontières en Guyane (moyens terrestres, maritimes et aériens, drones et scanners, coopération avec le Brésil et le Suriname) et fonds de développement consacré aux territoires ultramarins, présentés lors de son déplacement en Guyane le 29 décembre 2026."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://la1ere.franceinfo.fr/guyane/contenu-sans-titre-30-12-2026-1771862.html",
+        "outlet": "Outre-mer La 1ère (franceinfo)",
+        "title": "Teddy Riner en Guyane : sécurité, économie et développement au cœur de son programme présidentiel",
+        "date": "2026-12-30"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "summary": "Propositions de programme ajoutées pour David Lisnard et Teddy Riner.",
     "changes": [
