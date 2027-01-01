@@ -1,5 +1,29 @@
 [
   {
+    "date": "2027-01-01",
+    "summary": "Meeting du 16 janvier 2027 à Vannes ajouté pour Marine Le Pen.",
+    "changes": [
+      {
+        "candidate": "marine-le-pen",
+        "text": "Meeting : Vannes (parc des expositions Chorus), samedi 16 janvier 2027 à 15 h, avec Jordan Bardella."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/vannes/marine-le-pen-en-meeting-a-vannes-en-janvier-2027-3466397.html",
+        "outlet": "France 3 Régions (franceinfo)",
+        "title": "Marine Le Pen en meeting à Vannes en janvier 2027",
+        "date": "2026-12-15"
+      },
+      {
+        "url": "https://www.ici.fr/infos/politique/marine-le-pen-tiendra-son-premier-meeting-de-campagne-de-2027-a-vannes-5112780",
+        "outlet": "ICI",
+        "title": "Marine Le Pen tiendra son premier meeting de campagne de 2027 à Vannes",
+        "date": "2026-12-15"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "summary": "Deux propositions de programme ajoutées pour Teddy Riner.",
     "changes": [
