@@ -190,6 +190,25 @@
   ],
   "meetings": [
     {
+      "date": "2027-01-24",
+      "city": "Arras (Pas-de-Calais)",
+      "title": "Grande réunion publique de campagne",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+          "outlet": "LCP",
+          "title": "Présidentielle 2027: Édouard Philippe promet \"des réformes radicales\" pour relancer sa campagne, loin des discussions sur la primaire",
+          "date": "2026-11-18"
+        },
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261118-pr%C3%A9sidentielle-en-recul-dans-les-sondages-philippe-mise-sur-un-projet-radical-et-s%C3%A9rieux",
+          "outlet": "France 24 (AFP)",
+          "title": "Présidentielle : en recul dans les sondages, Philippe mise sur un projet \"radical\" et \"sérieux\"",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "city": "Templeuve-en-Pévèle (Nord)",
       "title": "Réunion publique",
@@ -418,5 +437,5 @@
       "updatedAt": "2026-12-08"
     }
   ],
-  "lastChecked": "2027-01-01"
+  "lastChecked": "2027-01-02"
 }
