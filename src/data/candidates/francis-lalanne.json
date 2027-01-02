@@ -76,6 +76,25 @@
   ],
   "meetings": [
     {
+      "date": "2027-01-24",
+      "city": "Clermont-Ferrand",
+      "title": "Meeting avec Dieudonné",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/societe/justice/dieudonne/la-prefecture-de-l-allier-interdit-toute-representation-de-dieudonne-jeudi-dans-le-departement_8300310.html",
+          "outlet": "franceinfo",
+          "title": "La préfecture de l'Allier interdit toute représentation de Dieudonné jeudi dans le département",
+          "date": "2026-11-25"
+        },
+        {
+          "url": "https://www.ici.fr/auvergne-rhone-alpes/allier-03/la-prefecture-de-l-allier-prend-un-arrete-pour-interdire-toute-representation-de-dieudonne-ce-jeudi-dans-le-departement-1059258",
+          "outlet": "ICI",
+          "title": "La préfecture de l'Allier prend un arrêté pour interdire toute représentation de Dieudonné ce jeudi dans le département",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "city": "Toulouse",
       "title": "Meeting de campagne avec Dieudonné",
@@ -90,5 +109,5 @@
     }
   ],
   "risques": [],
-  "lastChecked": "2027-01-01"
+  "lastChecked": "2027-01-02"
 }

@@ -1,5 +1,45 @@
 [
   {
+    "date": "2027-01-02",
+    "summary": "Réunions publiques du 24 janvier 2027 ajoutées pour Édouard Philippe et Francis Lalanne.",
+    "changes": [
+      {
+        "candidate": "edouard-philippe",
+        "text": "Réunion publique : Arras (Pas-de-Calais), 24 janvier 2027, « grande réunion publique de campagne »."
+      },
+      {
+        "candidate": "francis-lalanne",
+        "text": "Meeting : Clermont-Ferrand, dimanche 24 janvier 2027, avec Dieudonné."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+        "outlet": "LCP",
+        "title": "Présidentielle 2027: Édouard Philippe promet \"des réformes radicales\" pour relancer sa campagne, loin des discussions sur la primaire",
+        "date": "2026-11-18"
+      },
+      {
+        "url": "https://www.france24.com/fr/info-en-continu/20261118-pr%C3%A9sidentielle-en-recul-dans-les-sondages-philippe-mise-sur-un-projet-radical-et-s%C3%A9rieux",
+        "outlet": "France 24 (AFP)",
+        "title": "Présidentielle : en recul dans les sondages, Philippe mise sur un projet \"radical\" et \"sérieux\"",
+        "date": "2026-11-18"
+      },
+      {
+        "url": "https://www.franceinfo.fr/societe/justice/dieudonne/la-prefecture-de-l-allier-interdit-toute-representation-de-dieudonne-jeudi-dans-le-departement_8300310.html",
+        "outlet": "franceinfo",
+        "title": "La préfecture de l'Allier interdit toute représentation de Dieudonné jeudi dans le département",
+        "date": "2026-11-25"
+      },
+      {
+        "url": "https://www.ici.fr/auvergne-rhone-alpes/allier-03/la-prefecture-de-l-allier-prend-un-arrete-pour-interdire-toute-representation-de-dieudonne-ce-jeudi-dans-le-departement-1059258",
+        "outlet": "ICI",
+        "title": "La préfecture de l'Allier prend un arrêté pour interdire toute représentation de Dieudonné ce jeudi dans le département",
+        "date": "2026-11-25"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "summary": "Meeting du 16 janvier 2027 à Vannes ajouté pour Marine Le Pen.",
     "changes": [
